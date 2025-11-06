@@ -1,0 +1,28 @@
+{
+  "id": "systematic-debugging",
+  "name": "Systematic Debugging",
+  "summary": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes - four-phase framework (root cause investigation, pattern...",
+  "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes -...",
+  "category": "Code Quality",
+  "tags": [
+    "Code Quality"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Unknown",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/obra/superpowers/tree/main/skills/systematic-debugging",
+    "owner": "obra",
+    "repository": "superpowers",
+    "path": "skills/systematic-debugging"
+  },
+  "updatedAt": "2025-11-06T06:05:48.353Z"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "content-creator",
+  "name": "Content Creator",
+  "summary": "Create SEO-optimized marketing content with consistent brand voice. Includes brand voice analyzer, SEO optimizer, content frameworks, and social media...",
+  "description": "Create SEO-optimized marketing content with consistent brand voice.",
+  "category": "Product",
+  "tags": [
+    "Product"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/content-creator",
+    "owner": "alirezarezvani",
+    "repository": "claude-skills",
+    "path": "marketing-skill/content-creator"
+  },
+  "updatedAt": "2025-11-06T06:05:48.270Z"
+}

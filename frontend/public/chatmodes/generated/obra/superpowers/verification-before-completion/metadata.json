@@ -1,0 +1,28 @@
+{
+  "id": "verification-before-completion",
+  "name": "Verification Before Completion",
+  "summary": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output...",
+  "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs -...",
+  "category": "Testing",
+  "tags": [
+    "Testing"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Unknown",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/obra/superpowers/tree/main/skills/verification-before-completion",
+    "owner": "obra",
+    "repository": "superpowers",
+    "path": "skills/verification-before-completion"
+  },
+  "updatedAt": "2025-11-06T06:05:48.365Z"
+}

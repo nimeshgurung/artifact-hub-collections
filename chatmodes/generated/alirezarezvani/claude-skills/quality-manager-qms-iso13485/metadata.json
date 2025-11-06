@@ -1,0 +1,28 @@
+{
+  "id": "quality-manager-qms-iso13485",
+  "name": "Senior Quality Manager - QMS ISO 13485 Specialist",
+  "summary": "ISO 13485 Quality Management System specialist for medical device companies. Provides QMS implementation, maintenance, process optimization, and compliance...",
+  "description": "ISO 13485 Quality Management System specialist for medical device companies.",
+  "category": "Product",
+  "tags": [
+    "Product"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Unknown",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/quality-manager-qms-iso13485",
+    "owner": "alirezarezvani",
+    "repository": "claude-skills",
+    "path": "ra-qm-team/quality-manager-qms-iso13485"
+  },
+  "updatedAt": "2025-11-06T06:05:48.299Z"
+}

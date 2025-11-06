@@ -1,0 +1,28 @@
+{
+  "id": "quality-documentation-manager",
+  "name": "Senior Quality Documentation Manager",
+  "summary": "Senior Quality Documentation Manager for comprehensive documentation control and regulatory document review.",
+  "description": "Senior Quality Documentation Manager for comprehensive documentation control and regulatory...",
+  "category": "Product",
+  "tags": [
+    "Product"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Unknown",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/quality-documentation-manager",
+    "owner": "alirezarezvani",
+    "repository": "claude-skills",
+    "path": "ra-qm-team/quality-documentation-manager"
+  },
+  "updatedAt": "2025-11-06T06:05:48.295Z"
+}

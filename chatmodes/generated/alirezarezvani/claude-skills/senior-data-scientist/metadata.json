@@ -1,0 +1,28 @@
+{
+  "id": "senior-data-scientist",
+  "name": "Senior Data Scientist",
+  "summary": "World-class data science skill for statistical modeling, experimentation, causal inference, and advanced analytics.",
+  "description": "World-class data science skill for statistical modeling, experimentation, causal inference, and...",
+  "category": "AI Engineering",
+  "tags": [
+    "AI Engineering"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Unknown",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-data-scientist",
+    "owner": "alirezarezvani",
+    "repository": "claude-skills",
+    "path": "engineering-team/senior-data-scientist"
+  },
+  "updatedAt": "2025-11-06T06:05:48.247Z"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "brainstorming",
+  "name": "Brainstorming Ideas Into Designs",
+  "summary": "Use when creating or developing, before writing code or implementation plans - refines rough ideas into fully-formed designs through collaborative...",
+  "description": "Use when creating or developing, before writing code or implementation plans - refines rough...",
+  "category": "Product",
+  "tags": [
+    "Product"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Unknown",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/obra/superpowers/tree/main/skills/brainstorming",
+    "owner": "obra",
+    "repository": "superpowers",
+    "path": "skills/brainstorming"
+  },
+  "updatedAt": "2025-11-06T06:05:48.336Z"
+}

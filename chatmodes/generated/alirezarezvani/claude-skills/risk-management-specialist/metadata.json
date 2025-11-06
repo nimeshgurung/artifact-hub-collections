@@ -1,0 +1,28 @@
+{
+  "id": "risk-management-specialist",
+  "name": "Senior Risk Management Specialist",
+  "summary": "Senior Risk Management specialist for medical device companies implementing ISO 14971 risk management throughout product lifecycle.",
+  "description": "Senior Risk Management specialist for medical device companies implementing ISO 14971 risk...",
+  "category": "Product",
+  "tags": [
+    "Product"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Unknown",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/risk-management-specialist",
+    "owner": "alirezarezvani",
+    "repository": "claude-skills",
+    "path": "ra-qm-team/risk-management-specialist"
+  },
+  "updatedAt": "2025-11-06T06:05:48.305Z"
+}

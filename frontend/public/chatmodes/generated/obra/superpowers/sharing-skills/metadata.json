@@ -1,0 +1,28 @@
+{
+  "id": "sharing-skills",
+  "name": "Sharing Skills",
+  "summary": "Use when you've developed a broadly useful skill and want to contribute it upstream via pull request - guides process of branching, committing, pushing, and...",
+  "description": "Use when you've developed a broadly useful skill and want to contribute it upstream via pull...",
+  "category": "CI CD Pipeline",
+  "tags": [
+    "CI CD Pipeline"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Unknown",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/obra/superpowers/tree/main/skills/sharing-skills",
+    "owner": "obra",
+    "repository": "superpowers",
+    "path": "skills/sharing-skills"
+  },
+  "updatedAt": "2025-11-06T06:05:48.349Z"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "ui-design-system",
+  "name": "UI Design System",
+  "summary": "UI design system toolkit for Senior UI Designer including design token generation, component documentation, responsive design calculations, and developer...",
+  "description": "UI design system toolkit for Senior UI Designer including design token generation, component...",
+  "category": "Product",
+  "tags": [
+    "Product"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Unknown",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/ui-design-system",
+    "owner": "alirezarezvani",
+    "repository": "claude-skills",
+    "path": "product-team/ui-design-system"
+  },
+  "updatedAt": "2025-11-06T06:05:48.283Z"
+}

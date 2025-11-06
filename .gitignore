@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+coverage/
+package-lock.json
+**/*.spec.js
+**/*.spec.js.map
+**/*.spec.d.ts
+**/*.spec.d.ts.map
+**/vitest.config.js
+**/vitest.config.js.map
+**/vitest.config.d.ts
+**/vitest.config.d.ts.map
+**/*.tsbuildinfo
+

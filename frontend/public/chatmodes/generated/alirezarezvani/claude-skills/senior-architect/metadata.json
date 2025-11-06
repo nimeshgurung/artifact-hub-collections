@@ -1,0 +1,28 @@
+{
+  "id": "senior-architect",
+  "name": "Senior Architect",
+  "summary": "Comprehensive software architecture skill for designing scalable, maintainable systems using ReactJS, NextJS, NodeJS, Express, React Native, Swift, Kotlin,...",
+  "description": "Comprehensive software architecture skill for designing scalable, maintainable systems using...",
+  "category": "Code Quality",
+  "tags": [
+    "Code Quality"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Unknown",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-architect",
+    "owner": "alirezarezvani",
+    "repository": "claude-skills",
+    "path": "engineering-team/senior-architect"
+  },
+  "updatedAt": "2025-11-06T06:05:48.240Z"
+}

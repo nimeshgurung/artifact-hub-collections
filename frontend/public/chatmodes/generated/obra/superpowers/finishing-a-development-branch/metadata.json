@@ -1,0 +1,28 @@
+{
+  "id": "finishing-a-development-branch",
+  "name": "Finishing a Development Branch",
+  "summary": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work - guides completion of development work by presenting...",
+  "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the...",
+  "category": "CI CD Pipeline",
+  "tags": [
+    "CI CD Pipeline"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Unknown",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/obra/superpowers/tree/main/skills/finishing-a-development-branch",
+    "owner": "obra",
+    "repository": "superpowers",
+    "path": "skills/finishing-a-development-branch"
+  },
+  "updatedAt": "2025-11-06T06:05:48.343Z"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "senior-ml-engineer",
+  "name": "Senior ML/AI Engineer",
+  "summary": "World-class ML engineering skill for productionizing ML models, MLOps, and building scalable ML systems.",
+  "description": "World-class ML engineering skill for productionizing ML models, MLOps, and building scalable ML...",
+  "category": "AI Engineering",
+  "tags": [
+    "AI Engineering"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Unknown",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-ml-engineer",
+    "owner": "alirezarezvani",
+    "repository": "claude-skills",
+    "path": "engineering-team/senior-ml-engineer"
+  },
+  "updatedAt": "2025-11-06T06:05:48.258Z"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "defense-in-depth",
+  "name": "Defense-in-Depth Validation",
+  "summary": "Use when invalid data causes failures deep in execution, requiring validation at multiple system layers - validates at every layer data passes through to...",
+  "description": "Use when invalid data causes failures deep in execution, requiring validation at multiple system...",
+  "category": "Code Quality",
+  "tags": [
+    "Code Quality"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Unknown",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/obra/superpowers/tree/main/skills/defense-in-depth",
+    "owner": "obra",
+    "repository": "superpowers",
+    "path": "skills/defense-in-depth"
+  },
+  "updatedAt": "2025-11-06T06:05:48.339Z"
+}

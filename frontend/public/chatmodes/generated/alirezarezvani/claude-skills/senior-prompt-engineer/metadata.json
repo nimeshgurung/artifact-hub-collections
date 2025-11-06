@@ -1,0 +1,28 @@
+{
+  "id": "senior-prompt-engineer",
+  "name": "Senior Prompt Engineer",
+  "summary": "World-class prompt engineering skill for LLM optimization, prompt patterns, structured outputs, and AI product development.",
+  "description": "World-class prompt engineering skill for LLM optimization, prompt patterns, structured outputs,...",
+  "category": "AI Engineering",
+  "tags": [
+    "AI Engineering"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Unknown",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-prompt-engineer",
+    "owner": "alirezarezvani",
+    "repository": "claude-skills",
+    "path": "engineering-team/senior-prompt-engineer"
+  },
+  "updatedAt": "2025-11-06T06:05:48.261Z"
+}

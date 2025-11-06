@@ -1,0 +1,28 @@
+{
+  "id": "internal-comms",
+  "name": "Chatmode Skill",
+  "summary": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use.",
+  "description": "A set of resources to help me write all kinds of internal communications, using the formats that...",
+  "category": "Product",
+  "tags": [
+    "Product"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Complete terms in LICENSE.txt",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/anthropics/skills/tree/main/internal-comms",
+    "owner": "anthropics",
+    "repository": "skills",
+    "path": "internal-comms"
+  },
+  "updatedAt": "2025-11-06T06:05:48.326Z"
+}

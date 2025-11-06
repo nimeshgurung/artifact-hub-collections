@@ -1,0 +1,28 @@
+{
+  "id": "template-skill",
+  "name": "Insert instructions below",
+  "summary": "Replace with description of the skill and when Claude should use it.",
+  "description": "Replace with description of the skill and when Claude should use it.",
+  "category": "AI Engineering",
+  "tags": [
+    "AI Engineering"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Unknown",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/anthropics/skills/tree/main/template-skill",
+    "owner": "anthropics",
+    "repository": "skills",
+    "path": "template-skill"
+  },
+  "updatedAt": "2025-11-06T06:05:48.333Z"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "theme-factory",
+  "name": "Theme Factory Skill",
+  "summary": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc.",
+  "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML...",
+  "category": "Product",
+  "tags": [
+    "Product"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Complete terms in LICENSE.txt",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/anthropics/skills/tree/main/theme-factory",
+    "owner": "anthropics",
+    "repository": "skills",
+    "path": "theme-factory"
+  },
+  "updatedAt": "2025-11-06T06:05:48.334Z"
+}

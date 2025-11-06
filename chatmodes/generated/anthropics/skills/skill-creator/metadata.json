@@ -1,0 +1,28 @@
+{
+  "id": "skill-creator",
+  "name": "Skill Creator",
+  "summary": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Claude's...",
+  "description": "Guide for creating effective skills. This skill should be used when users want to create a new...",
+  "category": "AI Engineering",
+  "tags": [
+    "AI Engineering"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Complete terms in LICENSE.txt",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/anthropics/skills/tree/main/skill-creator",
+    "owner": "anthropics",
+    "repository": "skills",
+    "path": "skill-creator"
+  },
+  "updatedAt": "2025-11-06T06:05:48.330Z"
+}

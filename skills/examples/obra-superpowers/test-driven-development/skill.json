@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "id": "test-driven-development",
+    "name": "Test Driven Development",
+    "shortName": "TDD",
+    "version": "1.0.0",
+    "description": "When implementing features or writing code, always follow test-driven development. Write tests first, then implementation. Never skip the RED phase.",
+    "category": "testing",
+    "tags": [
+      "tdd",
+      "testing",
+      "red-green-refactor"
+    ],
+    "license": "MIT",
+    "author": "Adapted from obra/superpowers",
+    "links": {
+      "source": "https://github.com/obra/superpowers/tree/main/skills/testing/test-driven-development"
+    }
+  },
+  "prompt": {
+    "overview": "When implementing features or writing code, always follow test-driven development. Write tests first, then implementation. Never skip the RED phase.",
+    "instructions": "# Test-Driven Development\n\n## Mandatory Process\n\nWhen implementing ANY feature or writing ANY code:\n\n### RED Phase (Test First)\n1. Write a failing test that captures the desired behavior\n2. Run the test and confirm it fails for the right reason\n3. Do NOT implement ANY functionality yet\n\n### GREEN Phase (Make It Pass)\n1. Write the minimal code needed to make the test pass\n2. Run the test and confirm it passes\n3. Do NOT add extra features or optimize yet\n\n### REFACTOR Phase (Improve)\n1. Clean up the implementation\n2. Keep all tests passing\n3. Remove duplication\n4. Improve names and structure\n\n## Non-Negotiable Rules\n\n1. **Tests come first** - No implementation before tests\n2. **Red before green** - Test must fail before implementation\n3. **Minimal implementation** - Only enough to pass tests\n4. **Continuous verification** - Run tests after each change\n5. **Commit at green** - Commit when tests pass\n\n## Common Failures\n\n❌ **Writing implementation first**\n- \"I'll just quickly implement this...\"\n- NO. Tests first, always.\n\n❌ **Skipping the red phase**\n- \"The test would obviously fail...\"\n- NO. Run it and confirm.\n\n❌ **Over-implementing**\n- \"While I'm here, I'll also add...\"\n- NO. Minimal code only.\n\n## Integration with Other Skills\n\n- Works with: systematic-debugging, verification-before-completion\n- Required for: All feature implementation\n- Blocks: Direct implementation without tests",
+    "triggers": {
+      "keywords": {
+        "strong": [
+          "test driven development",
+          "red green refactor",
+          "write tests first"
+        ],
+        "medium": [
+          "implement feature",
+          "add functionality",
+          "create module"
+        ],
+        "weak": [
+          "tdd",
+          "testing",
+          "red green refactor"
+        ]
+      }
+    }
+  }
+}

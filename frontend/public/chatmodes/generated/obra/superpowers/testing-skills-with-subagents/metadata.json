@@ -1,0 +1,28 @@
+{
+  "id": "testing-skills-with-subagents",
+  "name": "Testing Skills With Subagents",
+  "summary": "Use when creating or editing skills, before deployment, to verify they work under pressure and resist rationalization - applies RED-GREEN-REFACTOR cycle to...",
+  "description": "Use when creating or editing skills, before deployment, to verify they work under pressure and...",
+  "category": "Testing",
+  "tags": [
+    "Testing"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Unknown",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/obra/superpowers/tree/main/skills/testing-skills-with-subagents",
+    "owner": "obra",
+    "repository": "superpowers",
+    "path": "skills/testing-skills-with-subagents"
+  },
+  "updatedAt": "2025-11-06T06:05:48.360Z"
+}

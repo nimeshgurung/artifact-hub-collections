@@ -1,0 +1,28 @@
+{
+  "id": "product-manager-toolkit",
+  "name": "Product Manager Toolkit",
+  "summary": "Comprehensive toolkit for product managers including RICE prioritization, customer interview analysis, PRD templates, discovery frameworks, and go-to-market...",
+  "description": "Comprehensive toolkit for product managers including RICE prioritization, customer interview...",
+  "category": "Product",
+  "tags": [
+    "Product"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Unknown",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/product-manager-toolkit",
+    "owner": "alirezarezvani",
+    "repository": "claude-skills",
+    "path": "product-team/product-manager-toolkit"
+  },
+  "updatedAt": "2025-11-06T06:05:48.280Z"
+}

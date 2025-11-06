@@ -1,0 +1,32 @@
+{
+  "name": "chatmode-collection",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@9.12.2",
+  "scripts": {
+    "bootstrap": "pnpm install",
+    "lint": "pnpm exec eslint . --ext .ts,.tsx",
+    "format": "pnpm exec prettier --check .",
+    "format:write": "pnpm exec prettier --write .",
+    "typecheck": "pnpm exec tsc --build tsconfig.base.json",
+    "build": "pnpm exec tsc --build tsconfig.base.json",
+    "generate": "pnpm --filter \"@chatmode/scripts\" run generate",
+    "test": "pnpm run -r test"
+  },
+  "devDependencies": {
+    "@types/node": "^20.16.5",
+    "@typescript-eslint/eslint-plugin": "^8.46.0",
+    "@typescript-eslint/parser": "^8.46.0",
+    "@vitest/coverage-v8": "^1.6.1",
+    "eslint": "^9.11.1",
+    "eslint-import-resolver-typescript": "^3.6.1",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-import": "^2.29.1",
+    "prettier": "^3.3.3",
+    "tsx": "^4.16.2",
+    "typescript": "^5.4.5",
+    "typescript-eslint": "^8.46.0",
+    "vitest": "^1.6.0"
+  }
+}
+

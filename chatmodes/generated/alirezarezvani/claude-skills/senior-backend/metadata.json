@@ -1,0 +1,28 @@
+{
+  "id": "senior-backend",
+  "name": "Senior Backend",
+  "summary": "Comprehensive backend development skill for building scalable backend systems using NodeJS, Express, Go, Python, Postgres, GraphQL, REST APIs.",
+  "description": "Comprehensive backend development skill for building scalable backend systems using NodeJS,...",
+  "category": "Code Quality",
+  "tags": [
+    "Code Quality"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Unknown",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-backend",
+    "owner": "alirezarezvani",
+    "repository": "claude-skills",
+    "path": "engineering-team/senior-backend"
+  },
+  "updatedAt": "2025-11-06T06:05:48.242Z"
+}

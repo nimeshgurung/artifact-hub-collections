@@ -1,0 +1,28 @@
+{
+  "id": "artifacts-builder",
+  "name": "Artifacts Builder",
+  "summary": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui).",
+  "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern...",
+  "category": "AI Engineering",
+  "tags": [
+    "AI Engineering"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Complete terms in LICENSE.txt",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/anthropics/skills/tree/main/artifacts-builder",
+    "owner": "anthropics",
+    "repository": "skills",
+    "path": "artifacts-builder"
+  },
+  "updatedAt": "2025-11-06T06:05:48.310Z"
+}

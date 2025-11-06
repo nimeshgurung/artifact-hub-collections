@@ -1,0 +1,28 @@
+{
+  "id": "pdf",
+  "name": "PDF Processing Guide",
+  "summary": "Comprehensive PDF manipulation toolkit for extracting text and tables, creating new PDFs, merging/splitting documents, and handling forms.",
+  "description": "Comprehensive PDF manipulation toolkit for extracting text and tables, creating new PDFs,...",
+  "category": "Product",
+  "tags": [
+    "Product"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Proprietary. LICENSE.txt has complete terms",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/anthropics/skills/tree/main/document-skills/pdf",
+    "owner": "anthropics",
+    "repository": "skills",
+    "path": "document-skills/pdf"
+  },
+  "updatedAt": "2025-11-06T06:05:48.319Z"
+}

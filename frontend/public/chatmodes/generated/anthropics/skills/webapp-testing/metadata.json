@@ -1,0 +1,28 @@
+{
+  "id": "webapp-testing",
+  "name": "Web Application Testing",
+  "summary": "Toolkit for interacting with and testing local web applications using Playwright.",
+  "description": "Toolkit for interacting with and testing local web applications using Playwright.",
+  "category": "Testing",
+  "tags": [
+    "Testing"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Complete terms in LICENSE.txt",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/anthropics/skills/tree/main/webapp-testing",
+    "owner": "anthropics",
+    "repository": "skills",
+    "path": "webapp-testing"
+  },
+  "updatedAt": "2025-11-06T06:05:48.335Z"
+}

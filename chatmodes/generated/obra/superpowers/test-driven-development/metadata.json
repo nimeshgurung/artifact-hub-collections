@@ -1,0 +1,28 @@
+{
+  "id": "test-driven-development",
+  "name": "Test-Driven Development (TDD)",
+  "summary": "Use when implementing any feature or bugfix, before writing implementation code - write the test first, watch it fail, write minimal code to pass; ensures...",
+  "description": "Use when implementing any feature or bugfix, before writing implementation code - write the test...",
+  "category": "Testing",
+  "tags": [
+    "Testing"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Unknown",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/obra/superpowers/tree/main/skills/test-driven-development",
+    "owner": "obra",
+    "repository": "superpowers",
+    "path": "skills/test-driven-development"
+  },
+  "updatedAt": "2025-11-06T06:05:48.356Z"
+}

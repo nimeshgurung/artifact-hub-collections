@@ -1,0 +1,28 @@
+{
+  "id": "slack-gif-creator",
+  "name": "Slack GIF Creator - Flexible Toolkit",
+  "summary": "Toolkit for creating animated GIFs optimized for Slack, with validators for size constraints and composable animation primitives.",
+  "description": "Toolkit for creating animated GIFs optimized for Slack, with validators for size constraints and...",
+  "category": "Product",
+  "tags": [
+    "Product"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Complete terms in LICENSE.txt",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/anthropics/skills/tree/main/slack-gif-creator",
+    "owner": "anthropics",
+    "repository": "skills",
+    "path": "slack-gif-creator"
+  },
+  "updatedAt": "2025-11-06T06:05:48.331Z"
+}

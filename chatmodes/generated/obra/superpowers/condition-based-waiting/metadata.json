@@ -1,0 +1,28 @@
+{
+  "id": "condition-based-waiting",
+  "name": "Condition-Based Waiting",
+  "summary": "Use when tests have race conditions, timing dependencies, or inconsistent pass/fail behavior - replaces arbitrary timeouts with condition polling to wait for...",
+  "description": "Use when tests have race conditions, timing dependencies, or inconsistent pass/fail behavior -...",
+  "category": "Testing",
+  "tags": [
+    "Testing"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Unknown",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/obra/superpowers/tree/main/skills/condition-based-waiting",
+    "owner": "obra",
+    "repository": "superpowers",
+    "path": "skills/condition-based-waiting"
+  },
+  "updatedAt": "2025-11-06T06:05:48.338Z"
+}

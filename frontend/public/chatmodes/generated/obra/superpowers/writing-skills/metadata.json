@@ -1,0 +1,28 @@
+{
+  "id": "writing-skills",
+  "name": "Writing Skills",
+  "summary": "Use when creating new skills, editing existing skills, or verifying skills work before deployment - applies TDD to process documentation by testing with...",
+  "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment...",
+  "category": "AI Engineering",
+  "tags": [
+    "AI Engineering"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Unknown",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/obra/superpowers/tree/main/skills/writing-skills",
+    "owner": "obra",
+    "repository": "superpowers",
+    "path": "skills/writing-skills"
+  },
+  "updatedAt": "2025-11-06T06:05:48.369Z"
+}

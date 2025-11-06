@@ -1,0 +1,28 @@
+{
+  "id": "ceo-advisor",
+  "name": "CEO Advisor",
+  "summary": "Executive leadership guidance for strategic decision-making, organizational development, and stakeholder management.",
+  "description": "Executive leadership guidance for strategic decision-making, organizational development, and...",
+  "category": "Product",
+  "tags": [
+    "Product"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/ceo-advisor",
+    "owner": "alirezarezvani",
+    "repository": "claude-skills",
+    "path": "c-level-advisor/ceo-advisor"
+  },
+  "updatedAt": "2025-11-06T06:05:48.233Z"
+}

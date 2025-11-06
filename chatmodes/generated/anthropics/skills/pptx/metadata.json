@@ -1,0 +1,28 @@
+{
+  "id": "pptx",
+  "name": "PPTX creation, editing, and analysis",
+  "summary": "\"Presentation creation, editing, and analysis. When Claude needs to work with presentations (.pptx files) for: (1) Creating new presentations, (2) Modifying...",
+  "description": "\"Presentation creation, editing, and analysis. When Claude needs to work with presentations...",
+  "category": "Product",
+  "tags": [
+    "Product"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Proprietary. LICENSE.txt has complete terms",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/anthropics/skills/tree/main/document-skills/pptx",
+    "owner": "anthropics",
+    "repository": "skills",
+    "path": "document-skills/pptx"
+  },
+  "updatedAt": "2025-11-06T06:05:48.321Z"
+}

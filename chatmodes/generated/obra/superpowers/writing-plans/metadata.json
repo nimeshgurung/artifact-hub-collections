@@ -1,0 +1,28 @@
+{
+  "id": "writing-plans",
+  "name": "Writing Plans",
+  "summary": "Use when design is complete and you need detailed implementation tasks for engineers with zero codebase context - creates comprehensive implementation plans...",
+  "description": "Use when design is complete and you need detailed implementation tasks for engineers with zero...",
+  "category": "Product",
+  "tags": [
+    "Product"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Unknown",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/obra/superpowers/tree/main/skills/writing-plans",
+    "owner": "obra",
+    "repository": "superpowers",
+    "path": "skills/writing-plans"
+  },
+  "updatedAt": "2025-11-06T06:05:48.367Z"
+}

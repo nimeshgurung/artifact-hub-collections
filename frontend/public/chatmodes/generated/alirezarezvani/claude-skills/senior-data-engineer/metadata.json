@@ -1,0 +1,28 @@
+{
+  "id": "senior-data-engineer",
+  "name": "Senior Data Engineer",
+  "summary": "World-class data engineering skill for building scalable data pipelines, ETL/ELT systems, and data infrastructure.",
+  "description": "World-class data engineering skill for building scalable data pipelines, ETL/ELT systems, and...",
+  "category": "AI Engineering",
+  "tags": [
+    "AI Engineering"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Unknown",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-data-engineer",
+    "owner": "alirezarezvani",
+    "repository": "claude-skills",
+    "path": "engineering-team/senior-data-engineer"
+  },
+  "updatedAt": "2025-11-06T06:05:48.245Z"
+}

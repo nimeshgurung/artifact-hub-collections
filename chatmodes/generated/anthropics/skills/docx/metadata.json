@@ -1,0 +1,28 @@
+{
+  "id": "docx",
+  "name": "DOCX creation, editing, and analysis",
+  "summary": "\"Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extraction.",
+  "description": "\"Comprehensive document creation, editing, and analysis with support for tracked changes,...",
+  "category": "Product",
+  "tags": [
+    "Product"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Proprietary. LICENSE.txt has complete terms",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/anthropics/skills/tree/main/document-skills/docx",
+    "owner": "anthropics",
+    "repository": "skills",
+    "path": "document-skills/docx"
+  },
+  "updatedAt": "2025-11-06T06:05:48.316Z"
+}

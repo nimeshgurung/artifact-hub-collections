@@ -1,0 +1,28 @@
+{
+  "id": "product-strategist",
+  "name": "Product Strategist",
+  "summary": "Strategic product leadership toolkit for Head of Product including OKR cascade generation, market analysis, vision setting, and team scaling.",
+  "description": "Strategic product leadership toolkit for Head of Product including OKR cascade generation, market...",
+  "category": "Product",
+  "tags": [
+    "Product"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Unknown",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/product-strategist",
+    "owner": "alirezarezvani",
+    "repository": "claude-skills",
+    "path": "product-team/product-strategist"
+  },
+  "updatedAt": "2025-11-06T06:05:48.281Z"
+}

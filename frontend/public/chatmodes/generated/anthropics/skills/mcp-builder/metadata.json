@@ -1,0 +1,28 @@
+{
+  "id": "mcp-builder",
+  "name": "MCP Server Development Guide",
+  "summary": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools.",
+  "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact...",
+  "category": "AI Engineering",
+  "tags": [
+    "AI Engineering"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Complete terms in LICENSE.txt",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/anthropics/skills/tree/main/mcp-builder",
+    "owner": "anthropics",
+    "repository": "skills",
+    "path": "mcp-builder"
+  },
+  "updatedAt": "2025-11-06T06:05:48.328Z"
+}

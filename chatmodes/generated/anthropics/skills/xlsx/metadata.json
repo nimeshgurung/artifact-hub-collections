@@ -1,0 +1,28 @@
+{
+  "id": "xlsx",
+  "name": "Requirements for Outputs",
+  "summary": "\"Comprehensive spreadsheet creation, editing, and analysis with support for formulas, formatting, data analysis, and visualization.",
+  "description": "\"Comprehensive spreadsheet creation, editing, and analysis with support for formulas, formatting,...",
+  "category": "Product",
+  "tags": [
+    "Product"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Proprietary. LICENSE.txt has complete terms",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/anthropics/skills/tree/main/document-skills/xlsx",
+    "owner": "anthropics",
+    "repository": "skills",
+    "path": "document-skills/xlsx"
+  },
+  "updatedAt": "2025-11-06T06:05:48.324Z"
+}

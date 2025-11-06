@@ -1,0 +1,28 @@
+{
+  "id": "dispatching-parallel-agents",
+  "name": "Dispatching Parallel Agents",
+  "summary": "Use when facing 3+ independent failures that can be investigated without shared state or dependencies - dispatches multiple Claude agents to investigate and...",
+  "description": "Use when facing 3+ independent failures that can be investigated without shared state or...",
+  "category": "Code Quality",
+  "tags": [
+    "Code Quality"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Unknown",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/obra/superpowers/tree/main/skills/dispatching-parallel-agents",
+    "owner": "obra",
+    "repository": "superpowers",
+    "path": "skills/dispatching-parallel-agents"
+  },
+  "updatedAt": "2025-11-06T06:05:48.340Z"
+}

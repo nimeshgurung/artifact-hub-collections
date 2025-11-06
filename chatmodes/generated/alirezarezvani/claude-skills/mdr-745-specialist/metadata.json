@@ -1,0 +1,28 @@
+{
+  "id": "mdr-745-specialist",
+  "name": "Senior MDR 2017/745 Specialist and Consultant",
+  "summary": "EU MDR 2017/745 regulation specialist and consultant for medical device requirement management.",
+  "description": "EU MDR 2017/745 regulation specialist and consultant for medical device requirement management.",
+  "category": "Product",
+  "tags": [
+    "Product"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Unknown",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/mdr-745-specialist",
+    "owner": "alirezarezvani",
+    "repository": "claude-skills",
+    "path": "ra-qm-team/mdr-745-specialist"
+  },
+  "updatedAt": "2025-11-06T06:05:48.292Z"
+}

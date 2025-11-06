@@ -1,0 +1,8 @@
+packages:
+  - frontend
+  - backend
+  - tools/*
+  - packages/*
+  - scripts
+  - scripts/*
+

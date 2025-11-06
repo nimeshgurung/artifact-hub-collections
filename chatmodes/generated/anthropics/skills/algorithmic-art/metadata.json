@@ -1,0 +1,28 @@
+{
+  "id": "algorithmic-art",
+  "name": "Chatmode Skill",
+  "summary": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration.",
+  "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter...",
+  "category": "AI Engineering",
+  "tags": [
+    "AI Engineering"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Complete terms in LICENSE.txt",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/anthropics/skills/tree/main/algorithmic-art",
+    "owner": "anthropics",
+    "repository": "skills",
+    "path": "algorithmic-art"
+  },
+  "updatedAt": "2025-11-06T06:05:48.307Z"
+}

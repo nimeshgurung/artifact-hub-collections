@@ -1,0 +1,28 @@
+{
+  "id": "receiving-code-review",
+  "name": "Code Review Reception",
+  "summary": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires...",
+  "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback...",
+  "category": "Code Quality",
+  "tags": [
+    "Code Quality"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Unknown",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/obra/superpowers/tree/main/skills/receiving-code-review",
+    "owner": "obra",
+    "repository": "superpowers",
+    "path": "skills/receiving-code-review"
+  },
+  "updatedAt": "2025-11-06T06:05:48.344Z"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "ux-researcher-designer",
+  "name": "UX Researcher & Designer",
+  "summary": "UX research and design toolkit for Senior UX Designer/Researcher including data-driven persona generation, journey mapping, usability testing frameworks, and...",
+  "description": "UX research and design toolkit for Senior UX Designer/Researcher including data-driven persona...",
+  "category": "Product",
+  "tags": [
+    "Product"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Unknown",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/ux-researcher-designer",
+    "owner": "alirezarezvani",
+    "repository": "claude-skills",
+    "path": "product-team/ux-researcher-designer"
+  },
+  "updatedAt": "2025-11-06T06:05:48.284Z"
+}

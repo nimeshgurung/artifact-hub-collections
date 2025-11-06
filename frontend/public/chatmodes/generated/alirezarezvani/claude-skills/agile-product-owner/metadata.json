@@ -1,0 +1,28 @@
+{
+  "id": "agile-product-owner",
+  "name": "Agile Product Owner",
+  "summary": "Agile product ownership toolkit for Senior Product Owner including INVEST-compliant user story generation, sprint planning, backlog management, and velocity...",
+  "description": "Agile product ownership toolkit for Senior Product Owner including INVEST-compliant user story...",
+  "category": "Product",
+  "tags": [
+    "Product"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "Unknown",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/agile-product-owner",
+    "owner": "alirezarezvani",
+    "repository": "claude-skills",
+    "path": "product-team/agile-product-owner"
+  },
+  "updatedAt": "2025-11-06T06:05:48.278Z"
+}

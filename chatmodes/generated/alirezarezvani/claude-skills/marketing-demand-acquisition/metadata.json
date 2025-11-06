@@ -1,0 +1,28 @@
+{
+  "id": "marketing-demand-acquisition",
+  "name": "Marketing Demand & Acquisition",
+  "summary": "Multi-channel demand generation, paid media optimization, SEO strategy, and partnership programs for Series A+ startups.",
+  "description": "Multi-channel demand generation, paid media optimization, SEO strategy, and partnership programs...",
+  "category": "Product",
+  "tags": [
+    "Product"
+  ],
+  "difficulty": "introductory",
+  "tools": [
+    "codebase",
+    "editFiles",
+    "terminal",
+    "search"
+  ],
+  "model": "gpt-4o",
+  "author": "Adapted from obra/superpowers",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": {
+    "url": "https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/marketing-demand-acquisition",
+    "owner": "alirezarezvani",
+    "repository": "claude-skills",
+    "path": "marketing-skill/marketing-demand-acquisition"
+  },
+  "updatedAt": "2025-11-06T06:05:48.273Z"
+}
