@@ -1,7 +1,7 @@
 import fs from 'fs';
+import { dirname } from 'path';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { dirname } from 'path';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
@@ -80,12 +80,34 @@ const tagMapping: Record<string, string> = {
   'algorithmic-art': 'AI Engineering',
 };
 
-function updateMetadataFile(filePath: string) {
-  const content = fs.readFileSync(filePath, 'utf-8');
-  const metadata = JSON.parse(content);
+interface ChatmodeMetadata {
+  id: string;
+  tags: string[];
+  category: string;
+  [key: string]: unknown;
+}
 
-  const chatmodeId = metadata.id;
-  const newTag = tagMapping[chatmodeId];
+function isChatmodeMetadata(obj: unknown): obj is ChatmodeMetadata {
+  return (
+    typeof obj === 'object' &&
+    obj !== null &&
+    'id' in obj &&
+    typeof obj.id === 'string'
+  );
+}
+
+function updateMetadataFile(filePath: string): void {
+  const content = fs.readFileSync(filePath, 'utf-8');
+  const parsed: unknown = JSON.parse(content);
+
+  if (!isChatmodeMetadata(parsed)) {
+    console.error(`⚠ Invalid metadata in ${filePath}`);
+    return;
+  }
+
+  const metadata = parsed;
+  const chatmodeId: string = metadata.id;
+  const newTag: string | undefined = tagMapping[chatmodeId];
 
   if (newTag) {
     metadata.tags = [newTag];

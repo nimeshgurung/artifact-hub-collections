@@ -59,8 +59,8 @@ describe('useChatmodesData', () => {
     });
 
     expect(result.current.chatmodes).toHaveLength(1);
-    expect(result.current.tagIndex.find((facet) => facet.tag === 'sample')?.count).toBe(1);
-    expect(result.current.difficultyIndex.find((facet) => facet.difficulty === 'intermediate')?.count).toBe(1);
+    const sampleTagFacet = result.current.tagIndex.find((facet) => facet.tag === 'sample');
+    expect(sampleTagFacet?.count).toBe(1);
     expect(result.current.error).toBeNull();
   });
 

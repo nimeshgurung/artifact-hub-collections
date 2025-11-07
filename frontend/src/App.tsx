@@ -164,7 +164,7 @@ export function App(): ReactElement {
 
     const existingIndex = filteredChatmodes.findIndex((item) => item.id === selectedChatmode?.id);
     if (existingIndex === -1) {
-      setSelectedChatmode(filteredChatmodes[0]);
+      setSelectedChatmode(filteredChatmodes[0] ?? null);
       setActiveIndex(0);
       return;
     }

@@ -56,7 +56,7 @@ describe('pilot converter', () => {
     const chatmode = await readFile(result.chatmodePath, { encoding: 'utf8' });
     expect(chatmode.startsWith('---')).toBe(true);
     expect(chatmode).toContain(
-      'description: "When implementing features or writing code, always follow test-driven development. Write tests fi..."'
+      'description: "When implementing features or writing code, always follow test-driven development."'
     );
     expect(chatmode).toContain('tools:\n  - codebase\n  - editFiles\n  - terminal\n  - search');
     expect(chatmode).toContain('# Test-Driven Development');

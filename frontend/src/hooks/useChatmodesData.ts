@@ -19,7 +19,7 @@ interface UseChatmodesDataResult {
 }
 
 async function fetchChatmodeIndex(): Promise<ReadonlyArray<ChatmodeEntry>> {
-  const cacheBuster = `?v=${Date.now()}`;
+  const cacheBuster = `?v=${Date.now().toString()}`;
   const response = await fetch(`/chatmodes/index.json${cacheBuster}`, {
     cache: 'no-cache',
     headers: {

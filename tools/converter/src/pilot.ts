@@ -182,14 +182,6 @@ function readOptionalScalar(map: Map<string, string | string[]>, key: string): s
   return undefined;
 }
 
-function readList(map: Map<string, string | string[]>, key: string): string[] {
-  const value = map.get(key);
-  if (Array.isArray(value) && value.every((item) => item.trim() !== '')) {
-    return value.map((item) => item.trim());
-  }
-  throw new Error(`Missing or invalid list for "${key}".`);
-}
-
 function readOptionalList(map: Map<string, string | string[]>, key: string): string[] | undefined {
   const value = map.get(key);
   if (Array.isArray(value) && value.every((item) => item.trim() !== '')) {
@@ -511,20 +503,23 @@ function buildFallbackSourceLink(inputPath: string): string | null {
     return null;
   }
 
-  const owner = segments[rawIndex + 1];
-  const repository = segments[rawIndex + 2];
-  if (!owner || !repository) {
+  const ownerValue = segments[rawIndex + 1];
+  const repositoryValue = segments[rawIndex + 2];
+  if (!ownerValue || !repositoryValue) {
     return null;
   }
+
+  const owner: string = ownerValue;
+  const repository: string = repositoryValue;
 
   const relativeSegments = segments.slice(rawIndex + 3, segments.length - 1);
   const relativePath = relativeSegments.join('/');
 
   if (relativePath === '') {
-    return `https://github.com/${owner as string}/${repository as string}`;
+    return `https://github.com/${owner}/${repository}`;
   }
 
-  return `https://github.com/${owner as string}/${repository as string}/tree/main/${relativePath}`;
+  return `https://github.com/${owner}/${repository}/tree/main/${relativePath}`;
 }
 
 interface CliArguments {

@@ -87,7 +87,8 @@ export function ChatmodeDetail({
     if (!content) {
       return '<p>Chatmode content available on demand.</p>';
     }
-    const html = marked.parse(content, { async: false }) as string;
+    const result = marked.parse(content, { async: false });
+    const html = typeof result === 'string' ? result : '';
     return DOMPurify.sanitize(html, {
       ALLOWED_TAGS,
       ALLOWED_ATTR,

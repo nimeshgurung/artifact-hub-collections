@@ -5,13 +5,13 @@ import tseslint from 'typescript-eslint';
 
 export default tseslint.config(
   {
-    ignores: ['**/dist/**', '**/*.spec.js', '**/*.spec.js.map', 'node_modules/**', 'eslint.config.js']
+    ignores: ['**/dist/**', '**/*.spec.js', '**/*.spec.js.map', 'node_modules/**', 'eslint.config.mjs', 'skills/raw/**']
   },
   js.configs.recommended,
   eslintConfigPrettier,
-  ...tseslint.configs.strictTypeChecked,
   {
     files: ['**/*.{ts,tsx}'],
+    extends: tseslint.configs.strictTypeChecked,
     languageOptions: {
       parserOptions: {
         projectService: true,
