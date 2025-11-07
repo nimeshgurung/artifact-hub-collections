@@ -21,6 +21,7 @@ cache:
 default:
   before_script:
     - corepack enable
+    - corepack prepare pnpm@9.12.2 --activate
     - pnpm config set store-dir "$PNPM_CACHE_DIR"
     - pnpm install --frozen-lockfile
 
