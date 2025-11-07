@@ -1,48 +1,3 @@
-stages:
-  - test
-  - deploy
-
-.pnpm-job:
-  &pnpm-job
-  image: node:20
-  variables:
-    PNPM_HOME: /root/.local/share/pnpm
-    PATH: $PNPM_HOME:$PATH
-  cache:
-    key: ${CI_COMMIT_REF_SLUG}
-    paths:
-      - .pnpm-store
-  before_script:
-    - corepack enable
-    - pnpm config set store-dir .pnpm-store
-    - pnpm install --frozen-lockfile
-
-lint_and_test:
-  stage: test
-  extends: *pnpm-job
-  script:
-    - pnpm run lint
-    - pnpm run typecheck
-    - pnpm run test
-
-pages:
-  stage: deploy
-  extends: *pnpm-job
-  needs:
-    - job: lint_and_test
-      optional: false
-  script:
-    - pnpm run generate
-    - pnpm --filter frontend build
-    - rm -rf public
-    - mkdir -p public
-    - cp -r frontend/dist/* public/
-  artifacts:
-    paths:
-      - public
-    expire_in: 1 week
-  only:
-    - main
 image: node:20.18.0
 
 stages:
@@ -95,56 +50,23 @@ build:
     expire_in: 1 week
     paths:
       - tools/converter/dist/
+      - tools/indexer/dist/
 
 pages:
   stage: deploy
   needs: ["build"]
   script:
-    - test -d skills/pilot || (echo "skills/pilot dataset missing" && exit 1)
-    - test -d tools/converter/dist || (echo "converter build output missing" && exit 1)
-    - mkdir -p public/docs
-    - cp -R docs/* public/docs/
-    - mkdir -p public/skills
-    - cp -R skills/pilot public/skills/pilot
-    - |
-      if [ -d skills/batch ]; then
-        cp -R skills/batch public/skills/batch
-      else
-        echo "skills/batch dataset not found; skipping batch mirror"
-      fi
-    - mkdir -p public/artifacts/converter
-    - cp -R tools/converter/dist public/artifacts/converter
-    - |
-      cat <<'EOF' > public/index.html
-      <!doctype html>
-      <html lang="en">
-        <head>
-          <meta charset="utf-8" />
-          <title>Chatmode Collection Docs</title>
-          <meta name="viewport" content="width=device-width, initial-scale=1" />
-          <style>
-            body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 800px; line-height: 1.6; }
-            h1 { font-size: 2rem; margin-bottom: 0.5rem; }
-            ul { padding-left: 1.5rem; }
-            a { color: #2a62ff; }
-          </style>
-        </head>
-        <body>
-          <h1>Chatmode Collection Documentation</h1>
-          <p>The published artifacts below mirror the repository's documentation and pilot skill datasets.</p>
-          <ul>
-            <li><a href="docs/architecture/typing.md">Architecture & Typing Standards</a></li>
-            <li><a href="docs/">Browse all documentation</a></li>
-            <li><a href="skills/pilot/">Pilot skill bundle</a></li>
-            <li><a href="artifacts/converter/">Converter build output</a></li>
-          </ul>
-        </body>
-      </html>
-      EOF
+    # Generate chatmodes from skills
+    - pnpm run generate
+    # Build the frontend with generated chatmodes
+    - pnpm --filter frontend build
+    # Prepare public directory for GitLab Pages
+    - rm -rf public
+    - mkdir -p public
+    - cp -r frontend/dist/* public/
   artifacts:
     expire_in: 1 week
     paths:
       - public
   rules:
     - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
-
