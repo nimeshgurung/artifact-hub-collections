@@ -52,19 +52,18 @@ export function ChatmodeDetail({
   onRetry,
   isOpen,
   onClose,
-  resolvedPath
 }: ChatmodeDetailProps): ReactElement | null {
   const getVSCodeInstallUrl = useCallback(() => {
-    if (!resolvedPath) {
+    if (!chatmode) {
       return '#';
     }
 
-    const origin = typeof window !== 'undefined' ? window.location.origin : '';
-    const absolutePath = resolvedPath.startsWith('http://') || resolvedPath.startsWith('https://') ? resolvedPath : `${origin}${resolvedPath}`;
-    const encodedUrl = encodeURIComponent(absolutePath);
+    // Convert to GitLab raw URL
+    const gitlabRawUrl = `https://gitlab.com/ai8994945/chatmode/-/raw/main/${chatmode.paths.chatmode}`;
+    const encodedUrl = encodeURIComponent(gitlabRawUrl);
 
     return `https://vscode.dev/redirect?url=vscode%3Achat-mode%2Finstall%3Furl%3D${encodedUrl}`;
-  }, [resolvedPath]);
+  }, [chatmode]);
 
   useEffect(() => {
     if (!isOpen) {
