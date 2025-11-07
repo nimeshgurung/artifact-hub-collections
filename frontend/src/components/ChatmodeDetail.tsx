@@ -16,19 +16,6 @@ interface ChatmodeDetailProps {
   readonly resolvedPath: string | null;
 }
 
-function encodeBase64(content: string): string {
-  if (typeof window === 'undefined' || typeof window.btoa !== 'function') {
-    throw new Error('Base64 encoding is not supported in this environment.');
-  }
-  const encoder = new TextEncoder();
-  const bytes = encoder.encode(content);
-  let binary = '';
-  for (const byte of bytes) {
-    binary += String.fromCharCode(byte);
-  }
-  return window.btoa(binary);
-}
-
 const ALLOWED_TAGS = [
   'a',
   'blockquote',
@@ -67,55 +54,17 @@ export function ChatmodeDetail({
   onClose,
   resolvedPath
 }: ChatmodeDetailProps): ReactElement | null {
-  const installViaDownload = useCallback(async () => {
-    if (!chatmode || !resolvedPath) {
-      return;
-    }
-
-    const resolvedContent = content ?? (await fetch(resolvedPath).then((response) => response.text()));
-    const blob = new Blob([resolvedContent], { type: 'text/markdown' });
-    const url = URL.createObjectURL(blob);
-
-    const anchor = document.createElement('a');
-    anchor.href = url;
-    anchor.download = `${chatmode.id}.chatmode.md`;
-    anchor.click();
-    URL.revokeObjectURL(url);
-  }, [chatmode, content, resolvedPath]);
-
-  const copyInstallCommand = useCallback(async () => {
-    if (!chatmode || typeof navigator.clipboard === 'undefined' || !resolvedPath) {
-      return;
+  const getVSCodeInstallUrl = useCallback(() => {
+    if (!resolvedPath) {
+      return '#';
     }
 
     const origin = typeof window !== 'undefined' ? window.location.origin : '';
     const absolutePath = resolvedPath.startsWith('http://') || resolvedPath.startsWith('https://') ? resolvedPath : `${origin}${resolvedPath}`;
-    const command = `mkdir -p .github/chatmodes && \
- curl -o .github/chatmodes/${chatmode.id}.chatmode.md \
-   ${absolutePath}`;
+    const encodedUrl = encodeURIComponent(absolutePath);
 
-    await navigator.clipboard.writeText(command);
-  }, [chatmode, resolvedPath]);
-
-  const openGitHubInstaller = useCallback(async () => {
-    if (!chatmode || !resolvedPath) {
-      return;
-    }
-    const resolvedContent = content ?? (await fetch(resolvedPath).then((response) => response.text()));
-    const encodedContent = encodeBase64(resolvedContent);
-    const branch = `add-chatmode-${chatmode.id}`;
-    const filePath = `.github/chatmodes/${chatmode.id}.chatmode.md`;
-    const message = `Add ${chatmode.name} chatmode`;
-
-    const params = new URLSearchParams({
-      filename: filePath,
-      value: encodedContent,
-      message,
-      branch
-    });
-
-    window.open(`https://github.com/new?${params.toString()}`, '_blank');
-  }, [chatmode, content, resolvedPath]);
+    return `https://vscode.dev/redirect?url=vscode%3Achat-mode%2Finstall%3Furl%3D${encodedUrl}`;
+  }, [resolvedPath]);
 
   useEffect(() => {
     if (!isOpen) {
@@ -138,7 +87,7 @@ export function ChatmodeDetail({
     if (!content) {
       return '<p>Chatmode content available on demand.</p>';
     }
-    const html = marked.parse(content, { async: false });
+    const html = marked.parse(content, { async: false }) as string;
     return DOMPurify.sanitize(html, {
       ALLOWED_TAGS,
       ALLOWED_ATTR,
@@ -190,40 +139,16 @@ export function ChatmodeDetail({
         )}
 
         <div className="chatmode-detail__actions" role="group" aria-label="Chatmode installation options">
-          <button
-            type="button"
-            onClick={() => {
-              void installViaDownload();
-            }}
-            className="chatmode-detail__button"
-          >
-            Quick Download
-          </button>
-          <button
-            type="button"
-            onClick={() => {
-              void copyInstallCommand();
-            }}
-            className="chatmode-detail__button"
-          >
-            Copy Install Command
-          </button>
-          <button
-            type="button"
-            onClick={() => {
-              void openGitHubInstaller();
-            }}
-            className="chatmode-detail__button"
-          >
-            Install via GitHub
-          </button>
           <a
-            className="chatmode-detail__button chatmode-detail__button--link"
-            href={resolvedPath ?? chatmode?.paths.chatmode}
+            className="chatmode-detail__button chatmode-detail__button--link chatmode-detail__button--vscode"
+            href={getVSCodeInstallUrl()}
             target="_blank"
             rel="noreferrer"
           >
-            View Raw
+            <img
+              src="https://img.shields.io/badge/Install-VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode"
+              alt="Install in VS Code"
+            />
           </a>
         </div>
       </div>

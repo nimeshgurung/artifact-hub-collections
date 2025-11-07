@@ -8,10 +8,11 @@ interface ChatmodeCardProps {
   readonly isActive: boolean;
   readonly onFocus: () => void;
   readonly onClick?: () => void;
+  readonly resolvedPath?: string;
 }
 
 export const ChatmodeCard = forwardRef<HTMLDivElement, ChatmodeCardProps>(function ChatmodeCard(
-  { chatmode, isActive, onFocus, onClick }: ChatmodeCardProps,
+  { chatmode, isActive, onFocus, onClick, resolvedPath }: ChatmodeCardProps,
   ref
 ): ReactElement {
   const className = isActive ? 'chatmode-card chatmode-card--active' : 'chatmode-card';
@@ -32,6 +33,18 @@ export const ChatmodeCard = forwardRef<HTMLDivElement, ChatmodeCardProps>(functi
       return 'Source';
     }
   })();
+
+  const getVSCodeInstallUrl = () => {
+    if (!resolvedPath) {
+      return '#';
+    }
+
+    const origin = typeof window !== 'undefined' ? window.location.origin : '';
+    const absolutePath = resolvedPath.startsWith('http://') || resolvedPath.startsWith('https://') ? resolvedPath : `${origin}${resolvedPath}`;
+    const encodedUrl = encodeURIComponent(absolutePath);
+
+    return `https://vscode.dev/redirect?url=vscode%3Achat-mode%2Finstall%3Furl%3D${encodedUrl}`;
+  };
 
   return (
     <article
@@ -67,15 +80,34 @@ export const ChatmodeCard = forwardRef<HTMLDivElement, ChatmodeCardProps>(functi
       </ul>
 
       <footer className="chatmode-card__footer">
-        <span>{sourceLabel}</span>
-        <time dateTime={chatmode.updatedAt} className="chatmode-card__timestamp">
-          Updated{' '}
-          {new Date(chatmode.updatedAt).toLocaleDateString(undefined, {
-            month: 'short',
-            day: 'numeric',
-            year: 'numeric'
-          })}
-        </time>
+        <div className="chatmode-card__footer-info">
+          <span>{sourceLabel}</span>
+          <time dateTime={chatmode.updatedAt} className="chatmode-card__timestamp">
+            Updated{' '}
+            {new Date(chatmode.updatedAt).toLocaleDateString(undefined, {
+              month: 'short',
+              day: 'numeric',
+              year: 'numeric'
+            })}
+          </time>
+        </div>
+        {resolvedPath && (
+          <a
+            href={getVSCodeInstallUrl()}
+            target="_blank"
+            rel="noreferrer"
+            className="chatmode-card__install-button"
+            onClick={(e) => {
+              e.stopPropagation();
+            }}
+            aria-label="Install in VS Code"
+          >
+            <img
+              src="https://img.shields.io/badge/Install-VS%20Code-007ACC?logo=visualstudiocode"
+              alt="Install in VS Code"
+            />
+          </a>
+        )}
       </footer>
     </article>
   );

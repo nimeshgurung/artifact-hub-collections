@@ -350,9 +350,34 @@ body {
   font-size: 0.9rem;
 }
 
+.chatmode-card__footer-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
 .chatmode-card__footer span {
   font-weight: 600;
   color: #f97316;
+}
+
+.chatmode-card__install-button {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.chatmode-card__install-button:hover {
+  transform: scale(1.05);
+  opacity: 0.85;
+}
+
+.chatmode-card__install-button img {
+  display: block;
+  height: 20px;
+  width: auto;
 }
 
 .chatmode-modal {
@@ -503,6 +528,23 @@ body {
 
 .chatmode-detail__button--link:hover {
   background: #fff7ed;
+}
+
+.chatmode-detail__button--vscode {
+  border: none;
+  background: transparent;
+  padding: 0;
+}
+
+.chatmode-detail__button--vscode:hover {
+  background: transparent;
+  transform: scale(1.05);
+}
+
+.chatmode-detail__button--vscode img {
+  display: block;
+  height: 28px;
+  width: auto;
 }
 
 .chatmode-detail__status {

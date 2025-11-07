@@ -282,6 +282,7 @@ onClear={handleResetFilters}
                 chatmode={chatmode}
                 ref={registerCardRef(index)}
                 isActive={index === activeIndex}
+                resolvedPath={resolveChatmodeAssetPath(chatmode.paths.chatmode)}
                 onFocus={() => {
                   handleCardFocus(index);
                 }}
