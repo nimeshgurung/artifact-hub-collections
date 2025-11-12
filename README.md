@@ -134,6 +134,14 @@ You are a specialized assistant for [task].
 [How to operate]
 ```
 
+## 📋 Catalog Format
+
+The `copilot-catalog.json` follows the Artifact Hub schema with:
+- **Required fields**: `id`, `type`, `name`, `description`, `path`, `version`
+- **Optional fields**: `author`, `category`, `tags`, `keywords`, `dependencies`, `metadata`
+- **Repository**: GitLab with proper URL structure
+- **Artifacts**: All 71 chatmodes with complete metadata
+
 ## 🤝 Contributing
 
 Contributions welcome! To add a chatmode:

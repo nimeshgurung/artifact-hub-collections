@@ -109,7 +109,7 @@ function transformChatmodeToArtifact(chatmode: ChatmodeIndexEntry): CatalogArtif
     category: chatmode.category,
     tags: chatmode.tags || [],
     keywords: chatmode.tags || [],
-    difficulty: chatmode.difficulty,
+    ...(chatmode.difficulty && { difficulty: chatmode.difficulty }),
     estimatedTime: 'Immediate',
     dependencies: [],
     metadata: {
