@@ -4,7 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "generate": "tsx index.ts"
+    "generate": "tsx index.ts",
+    "generate:catalog": "tsx generate-catalog.ts"
   },
   "dependencies": {
     "@chatmode/indexer": "workspace:*",
@@ -15,4 +16,7 @@
     "typescript": "^5.4.5"
   }
 }
+
+
+
 

@@ -1,0 +1,2379 @@
+{
+  "$schema": "https://raw.githubusercontent.com/artifact-hub/schema/v1/catalog.schema.json",
+  "version": "1.0.0",
+  "catalog": {
+    "id": "chatmode-collection",
+    "name": "Chatmode Collection",
+    "description": "Comprehensive collection of GitHub Copilot chatmodes converted from high-quality Claude skills",
+    "author": {
+      "name": "Chatmode Collection",
+      "url": "https://gitlab.com/ai8994945/chatmode"
+    },
+    "repository": {
+      "type": "gitlab",
+      "url": "https://gitlab.com/ai8994945/chatmode",
+      "branch": "main"
+    },
+    "license": "MIT",
+    "homepage": "https://gitlab.com/ai8994945/chatmode",
+    "tags": [
+      "Product",
+      "AI Engineering",
+      "Code Quality",
+      "Testing",
+      "CI CD Pipeline"
+    ],
+    "categories": [
+      "Product",
+      "AI Engineering",
+      "Code Quality",
+      "Testing",
+      "CI CD Pipeline"
+    ]
+  },
+  "artifacts": [
+    {
+      "id": "agile-product-owner",
+      "type": "chatmode",
+      "name": "Agile Product Owner",
+      "description": "Agile product ownership toolkit for Senior Product Owner including INVEST-compliant user story...",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/agile-product-owner/agile-product-owner.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/agile-product-owner"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.278Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/agile-product-owner"
+      }
+    },
+    {
+      "id": "brand-guidelines",
+      "type": "chatmode",
+      "name": "Anthropic Brand Styling",
+      "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit...",
+      "path": "chatmodes/generated/anthropics/skills/brand-guidelines/brand-guidelines.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/anthropics/skills/tree/main/brand-guidelines"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.312Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/anthropics/skills/tree/main/brand-guidelines"
+      }
+    },
+    {
+      "id": "artifacts-builder",
+      "type": "chatmode",
+      "name": "Artifacts Builder",
+      "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern...",
+      "path": "chatmodes/generated/anthropics/skills/artifacts-builder/artifacts-builder.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/anthropics/skills/tree/main/artifacts-builder"
+      },
+      "category": "AI Engineering",
+      "tags": [
+        "AI Engineering"
+      ],
+      "keywords": [
+        "AI Engineering"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.310Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/anthropics/skills/tree/main/artifacts-builder"
+      }
+    },
+    {
+      "id": "brainstorming",
+      "type": "chatmode",
+      "name": "Brainstorming Ideas Into Designs",
+      "description": "Use when creating or developing, before writing code or implementation plans - refines rough...",
+      "path": "chatmodes/generated/obra/superpowers/brainstorming/brainstorming.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/main/skills/brainstorming"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.336Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/brainstorming"
+      }
+    },
+    {
+      "id": "ceo-advisor",
+      "type": "chatmode",
+      "name": "CEO Advisor",
+      "description": "Executive leadership guidance for strategic decision-making, organizational development, and...",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/ceo-advisor/ceo-advisor.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/ceo-advisor"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.233Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/ceo-advisor"
+      }
+    },
+    {
+      "id": "algorithmic-art",
+      "type": "chatmode",
+      "name": "Chatmode Skill",
+      "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter...",
+      "path": "chatmodes/generated/anthropics/skills/algorithmic-art/algorithmic-art.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/anthropics/skills/tree/main/algorithmic-art"
+      },
+      "category": "AI Engineering",
+      "tags": [
+        "AI Engineering"
+      ],
+      "keywords": [
+        "AI Engineering"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.307Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/anthropics/skills/tree/main/algorithmic-art"
+      }
+    },
+    {
+      "id": "canvas-design",
+      "type": "chatmode",
+      "name": "Chatmode Skill",
+      "description": "Create beautiful visual art in .png and .pdf documents using design philosophy.",
+      "path": "chatmodes/generated/anthropics/skills/canvas-design/canvas-design.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/anthropics/skills/tree/main/canvas-design"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.314Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/anthropics/skills/tree/main/canvas-design"
+      }
+    },
+    {
+      "id": "internal-comms",
+      "type": "chatmode",
+      "name": "Chatmode Skill",
+      "description": "A set of resources to help me write all kinds of internal communications, using the formats that...",
+      "path": "chatmodes/generated/anthropics/skills/internal-comms/internal-comms.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/anthropics/skills/tree/main/internal-comms"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.326Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/anthropics/skills/tree/main/internal-comms"
+      }
+    },
+    {
+      "id": "using-superpowers",
+      "type": "chatmode",
+      "name": "Chatmode Skill",
+      "description": "Use when starting any conversation - establishes mandatory workflows for finding and using...",
+      "path": "chatmodes/generated/obra/superpowers/using-superpowers/using-superpowers.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/main/skills/using-superpowers"
+      },
+      "category": "Code Quality",
+      "tags": [
+        "Code Quality"
+      ],
+      "keywords": [
+        "Code Quality"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.363Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/using-superpowers"
+      }
+    },
+    {
+      "id": "receiving-code-review",
+      "type": "chatmode",
+      "name": "Code Review Reception",
+      "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback...",
+      "path": "chatmodes/generated/obra/superpowers/receiving-code-review/receiving-code-review.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/main/skills/receiving-code-review"
+      },
+      "category": "Code Quality",
+      "tags": [
+        "Code Quality"
+      ],
+      "keywords": [
+        "Code Quality"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.344Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/receiving-code-review"
+      }
+    },
+    {
+      "id": "code-reviewer",
+      "type": "chatmode",
+      "name": "Code Reviewer",
+      "description": "Comprehensive code review skill for TypeScript, JavaScript, Python, Swift, Kotlin, Go.",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/code-reviewer/code-reviewer.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/code-reviewer"
+      },
+      "category": "Code Quality",
+      "tags": [
+        "Code Quality"
+      ],
+      "keywords": [
+        "Code Quality"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.238Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/code-reviewer"
+      }
+    },
+    {
+      "id": "condition-based-waiting",
+      "type": "chatmode",
+      "name": "Condition-Based Waiting",
+      "description": "Use when tests have race conditions, timing dependencies, or inconsistent pass/fail behavior -...",
+      "path": "chatmodes/generated/obra/superpowers/condition-based-waiting/condition-based-waiting.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/main/skills/condition-based-waiting"
+      },
+      "category": "Testing",
+      "tags": [
+        "Testing"
+      ],
+      "keywords": [
+        "Testing"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.338Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/condition-based-waiting"
+      }
+    },
+    {
+      "id": "content-creator",
+      "type": "chatmode",
+      "name": "Content Creator",
+      "description": "Create SEO-optimized marketing content with consistent brand voice.",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/content-creator/content-creator.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/content-creator"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.270Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/content-creator"
+      }
+    },
+    {
+      "id": "cto-advisor",
+      "type": "chatmode",
+      "name": "CTO Advisor",
+      "description": "Technical leadership guidance for engineering teams, architecture decisions, and technology...",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/cto-advisor/cto-advisor.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/cto-advisor"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.236Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/cto-advisor"
+      }
+    },
+    {
+      "id": "defense-in-depth",
+      "type": "chatmode",
+      "name": "Defense-in-Depth Validation",
+      "description": "Use when invalid data causes failures deep in execution, requiring validation at multiple system...",
+      "path": "chatmodes/generated/obra/superpowers/defense-in-depth/defense-in-depth.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/main/skills/defense-in-depth"
+      },
+      "category": "Code Quality",
+      "tags": [
+        "Code Quality"
+      ],
+      "keywords": [
+        "Code Quality"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.339Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/defense-in-depth"
+      }
+    },
+    {
+      "id": "dispatching-parallel-agents",
+      "type": "chatmode",
+      "name": "Dispatching Parallel Agents",
+      "description": "Use when facing 3+ independent failures that can be investigated without shared state or...",
+      "path": "chatmodes/generated/obra/superpowers/dispatching-parallel-agents/dispatching-parallel-agents.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/main/skills/dispatching-parallel-agents"
+      },
+      "category": "Code Quality",
+      "tags": [
+        "Code Quality"
+      ],
+      "keywords": [
+        "Code Quality"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.340Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/dispatching-parallel-agents"
+      }
+    },
+    {
+      "id": "docx",
+      "type": "chatmode",
+      "name": "DOCX creation, editing, and analysis",
+      "description": "\"Comprehensive document creation, editing, and analysis with support for tracked changes,...",
+      "path": "chatmodes/generated/anthropics/skills/docx/docx.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/anthropics/skills/tree/main/document-skills/docx"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.316Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/anthropics/skills/tree/main/document-skills/docx"
+      }
+    },
+    {
+      "id": "executing-plans",
+      "type": "chatmode",
+      "name": "Executing Plans",
+      "description": "Use when partner provides a complete implementation plan to execute in controlled batches with...",
+      "path": "chatmodes/generated/obra/superpowers/executing-plans/executing-plans.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/main/skills/executing-plans"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.341Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/executing-plans"
+      }
+    },
+    {
+      "id": "finishing-a-development-branch",
+      "type": "chatmode",
+      "name": "Finishing a Development Branch",
+      "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the...",
+      "path": "chatmodes/generated/obra/superpowers/finishing-a-development-branch/finishing-a-development-branch.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/main/skills/finishing-a-development-branch"
+      },
+      "category": "CI CD Pipeline",
+      "tags": [
+        "CI CD Pipeline"
+      ],
+      "keywords": [
+        "CI CD Pipeline"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.343Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/finishing-a-development-branch"
+      }
+    },
+    {
+      "id": "template-skill",
+      "type": "chatmode",
+      "name": "Insert instructions below",
+      "description": "Replace with description of the skill and when Claude should use it.",
+      "path": "chatmodes/generated/anthropics/skills/template-skill/template-skill.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/anthropics/skills/tree/main/template-skill"
+      },
+      "category": "AI Engineering",
+      "tags": [
+        "AI Engineering"
+      ],
+      "keywords": [
+        "AI Engineering"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.333Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/anthropics/skills/tree/main/template-skill"
+      }
+    },
+    {
+      "id": "marketing-demand-acquisition",
+      "type": "chatmode",
+      "name": "Marketing Demand & Acquisition",
+      "description": "Multi-channel demand generation, paid media optimization, SEO strategy, and partnership programs...",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/marketing-demand-acquisition/marketing-demand-acquisition.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/marketing-demand-acquisition"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.273Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/marketing-demand-acquisition"
+      }
+    },
+    {
+      "id": "marketing-strategy-pmm",
+      "type": "chatmode",
+      "name": "Marketing Strategy & Product Marketing",
+      "description": "Product marketing, positioning, GTM strategy, and competitive intelligence.",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/marketing-strategy-pmm/marketing-strategy-pmm.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/marketing-strategy-pmm"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.276Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/marketing-strategy-pmm"
+      }
+    },
+    {
+      "id": "mcp-builder",
+      "type": "chatmode",
+      "name": "MCP Server Development Guide",
+      "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact...",
+      "path": "chatmodes/generated/anthropics/skills/mcp-builder/mcp-builder.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/anthropics/skills/tree/main/mcp-builder"
+      },
+      "category": "AI Engineering",
+      "tags": [
+        "AI Engineering"
+      ],
+      "keywords": [
+        "AI Engineering"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.328Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/anthropics/skills/tree/main/mcp-builder"
+      }
+    },
+    {
+      "id": "pdf",
+      "type": "chatmode",
+      "name": "PDF Processing Guide",
+      "description": "Comprehensive PDF manipulation toolkit for extracting text and tables, creating new PDFs,...",
+      "path": "chatmodes/generated/anthropics/skills/pdf/pdf.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/anthropics/skills/tree/main/document-skills/pdf"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.319Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/anthropics/skills/tree/main/document-skills/pdf"
+      }
+    },
+    {
+      "id": "pptx",
+      "type": "chatmode",
+      "name": "PPTX creation, editing, and analysis",
+      "description": "\"Presentation creation, editing, and analysis. When Claude needs to work with presentations...",
+      "path": "chatmodes/generated/anthropics/skills/pptx/pptx.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/anthropics/skills/tree/main/document-skills/pptx"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.321Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/anthropics/skills/tree/main/document-skills/pptx"
+      }
+    },
+    {
+      "id": "product-manager-toolkit",
+      "type": "chatmode",
+      "name": "Product Manager Toolkit",
+      "description": "Comprehensive toolkit for product managers including RICE prioritization, customer interview...",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/product-manager-toolkit/product-manager-toolkit.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/product-manager-toolkit"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.280Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/product-manager-toolkit"
+      }
+    },
+    {
+      "id": "product-strategist",
+      "type": "chatmode",
+      "name": "Product Strategist",
+      "description": "Strategic product leadership toolkit for Head of Product including OKR cascade generation, market...",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/product-strategist/product-strategist.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/product-strategist"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.281Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/product-strategist"
+      }
+    },
+    {
+      "id": "requesting-code-review",
+      "type": "chatmode",
+      "name": "Requesting Code Review",
+      "description": "Use when completing tasks, implementing major features, or before merging to verify work meets...",
+      "path": "chatmodes/generated/obra/superpowers/requesting-code-review/requesting-code-review.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/main/skills/requesting-code-review"
+      },
+      "category": "Code Quality",
+      "tags": [
+        "Code Quality"
+      ],
+      "keywords": [
+        "Code Quality"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.345Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/requesting-code-review"
+      }
+    },
+    {
+      "id": "xlsx",
+      "type": "chatmode",
+      "name": "Requirements for Outputs",
+      "description": "\"Comprehensive spreadsheet creation, editing, and analysis with support for formulas, formatting,...",
+      "path": "chatmodes/generated/anthropics/skills/xlsx/xlsx.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/anthropics/skills/tree/main/document-skills/xlsx"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.324Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/anthropics/skills/tree/main/document-skills/xlsx"
+      }
+    },
+    {
+      "id": "root-cause-tracing",
+      "type": "chatmode",
+      "name": "Root Cause Tracing",
+      "description": "Use when errors occur deep in execution and you need to trace back to find the original trigger -...",
+      "path": "chatmodes/generated/obra/superpowers/root-cause-tracing/root-cause-tracing.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/main/skills/root-cause-tracing"
+      },
+      "category": "Code Quality",
+      "tags": [
+        "Code Quality"
+      ],
+      "keywords": [
+        "Code Quality"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.347Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/root-cause-tracing"
+      }
+    },
+    {
+      "id": "senior-architect",
+      "type": "chatmode",
+      "name": "Senior Architect",
+      "description": "Comprehensive software architecture skill for designing scalable, maintainable systems using...",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/senior-architect/senior-architect.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-architect"
+      },
+      "category": "Code Quality",
+      "tags": [
+        "Code Quality"
+      ],
+      "keywords": [
+        "Code Quality"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.240Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-architect"
+      }
+    },
+    {
+      "id": "senior-backend",
+      "type": "chatmode",
+      "name": "Senior Backend",
+      "description": "Comprehensive backend development skill for building scalable backend systems using NodeJS,...",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/senior-backend/senior-backend.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-backend"
+      },
+      "category": "Code Quality",
+      "tags": [
+        "Code Quality"
+      ],
+      "keywords": [
+        "Code Quality"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.242Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-backend"
+      }
+    },
+    {
+      "id": "capa-officer",
+      "type": "chatmode",
+      "name": "Senior CAPA Officer",
+      "description": "Senior CAPA Officer specialist for managing Corrective and Preventive Actions within Quality...",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/capa-officer/capa-officer.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/capa-officer"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.285Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/capa-officer"
+      }
+    },
+    {
+      "id": "senior-computer-vision",
+      "type": "chatmode",
+      "name": "Senior Computer Vision Engineer",
+      "description": "World-class computer vision skill for image/video processing, object detection, segmentation, and...",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/senior-computer-vision/senior-computer-vision.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-computer-vision"
+      },
+      "category": "AI Engineering",
+      "tags": [
+        "AI Engineering"
+      ],
+      "keywords": [
+        "AI Engineering"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.243Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-computer-vision"
+      }
+    },
+    {
+      "id": "senior-data-engineer",
+      "type": "chatmode",
+      "name": "Senior Data Engineer",
+      "description": "World-class data engineering skill for building scalable data pipelines, ETL/ELT systems, and...",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/senior-data-engineer/senior-data-engineer.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-data-engineer"
+      },
+      "category": "AI Engineering",
+      "tags": [
+        "AI Engineering"
+      ],
+      "keywords": [
+        "AI Engineering"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.245Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-data-engineer"
+      }
+    },
+    {
+      "id": "senior-data-scientist",
+      "type": "chatmode",
+      "name": "Senior Data Scientist",
+      "description": "World-class data science skill for statistical modeling, experimentation, causal inference, and...",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/senior-data-scientist/senior-data-scientist.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-data-scientist"
+      },
+      "category": "AI Engineering",
+      "tags": [
+        "AI Engineering"
+      ],
+      "keywords": [
+        "AI Engineering"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.247Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-data-scientist"
+      }
+    },
+    {
+      "id": "senior-devops",
+      "type": "chatmode",
+      "name": "Senior Devops",
+      "description": "Comprehensive DevOps skill for CI/CD, infrastructure automation, containerization, and cloud...",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/senior-devops/senior-devops.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-devops"
+      },
+      "category": "CI CD Pipeline",
+      "tags": [
+        "CI CD Pipeline"
+      ],
+      "keywords": [
+        "CI CD Pipeline"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.249Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-devops"
+      }
+    },
+    {
+      "id": "fda-consultant-specialist",
+      "type": "chatmode",
+      "name": "Senior FDA Consultant and Specialist",
+      "description": "Senior FDA consultant and specialist for medical device companies including HIPAA compliance and...",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/fda-consultant-specialist/fda-consultant-specialist.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/fda-consultant-specialist"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.287Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/fda-consultant-specialist"
+      }
+    },
+    {
+      "id": "senior-frontend",
+      "type": "chatmode",
+      "name": "Senior Frontend",
+      "description": "Comprehensive frontend development skill for building modern, performant web applications using...",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/senior-frontend/senior-frontend.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-frontend"
+      },
+      "category": "Code Quality",
+      "tags": [
+        "Code Quality"
+      ],
+      "keywords": [
+        "Code Quality"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.252Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-frontend"
+      }
+    },
+    {
+      "id": "senior-fullstack",
+      "type": "chatmode",
+      "name": "Senior Fullstack",
+      "description": "Comprehensive fullstack development skill for building complete web applications with React,...",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/senior-fullstack/senior-fullstack.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-fullstack"
+      },
+      "category": "Code Quality",
+      "tags": [
+        "Code Quality"
+      ],
+      "keywords": [
+        "Code Quality"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.255Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-fullstack"
+      }
+    },
+    {
+      "id": "gdpr-dsgvo-expert",
+      "type": "chatmode",
+      "name": "Senior GDPR/DSGVO Expert and Auditor",
+      "description": "Senior GDPR/DSGVO expert and internal/external auditor for data protection compliance.",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/gdpr-dsgvo-expert/gdpr-dsgvo-expert.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/gdpr-dsgvo-expert"
+      },
+      "category": "Code Quality",
+      "tags": [
+        "Code Quality"
+      ],
+      "keywords": [
+        "Code Quality"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.288Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/gdpr-dsgvo-expert"
+      }
+    },
+    {
+      "id": "information-security-manager-iso27001",
+      "type": "chatmode",
+      "name": "Senior Information Security Manager - ISO 27001/27002 Specialist",
+      "description": "Senior Information Security Manager specializing in ISO 27001 and ISO 27002 implementation for...",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/information-security-manager-iso27001/information-security-manager-iso27001.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/information-security-manager-iso27001"
+      },
+      "category": "Code Quality",
+      "tags": [
+        "Code Quality"
+      ],
+      "keywords": [
+        "Code Quality"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.290Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/information-security-manager-iso27001"
+      }
+    },
+    {
+      "id": "isms-audit-expert",
+      "type": "chatmode",
+      "name": "Senior ISMS Audit Expert",
+      "description": "Senior ISMS Audit Expert for internal and external information security management system...",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/isms-audit-expert/isms-audit-expert.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/isms-audit-expert"
+      },
+      "category": "Code Quality",
+      "tags": [
+        "Code Quality"
+      ],
+      "keywords": [
+        "Code Quality"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.291Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/isms-audit-expert"
+      }
+    },
+    {
+      "id": "mdr-745-specialist",
+      "type": "chatmode",
+      "name": "Senior MDR 2017/745 Specialist and Consultant",
+      "description": "EU MDR 2017/745 regulation specialist and consultant for medical device requirement management.",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/mdr-745-specialist/mdr-745-specialist.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/mdr-745-specialist"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.292Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/mdr-745-specialist"
+      }
+    },
+    {
+      "id": "senior-ml-engineer",
+      "type": "chatmode",
+      "name": "Senior ML/AI Engineer",
+      "description": "World-class ML engineering skill for productionizing ML models, MLOps, and building scalable ML...",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/senior-ml-engineer/senior-ml-engineer.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-ml-engineer"
+      },
+      "category": "AI Engineering",
+      "tags": [
+        "AI Engineering"
+      ],
+      "keywords": [
+        "AI Engineering"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.258Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-ml-engineer"
+      }
+    },
+    {
+      "id": "senior-prompt-engineer",
+      "type": "chatmode",
+      "name": "Senior Prompt Engineer",
+      "description": "World-class prompt engineering skill for LLM optimization, prompt patterns, structured outputs,...",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/senior-prompt-engineer/senior-prompt-engineer.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-prompt-engineer"
+      },
+      "category": "AI Engineering",
+      "tags": [
+        "AI Engineering"
+      ],
+      "keywords": [
+        "AI Engineering"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.261Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-prompt-engineer"
+      }
+    },
+    {
+      "id": "senior-qa",
+      "type": "chatmode",
+      "name": "Senior Qa",
+      "description": "Comprehensive QA and testing skill for quality assurance, test automation, and testing strategies...",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/senior-qa/senior-qa.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-qa"
+      },
+      "category": "Testing",
+      "tags": [
+        "Testing"
+      ],
+      "keywords": [
+        "Testing"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.263Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-qa"
+      }
+    },
+    {
+      "id": "qms-audit-expert",
+      "type": "chatmode",
+      "name": "Senior QMS Audit Expert",
+      "description": "Senior QMS Audit Expert for internal and external quality management system auditing.",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/qms-audit-expert/qms-audit-expert.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/qms-audit-expert"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.294Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/qms-audit-expert"
+      }
+    },
+    {
+      "id": "quality-documentation-manager",
+      "type": "chatmode",
+      "name": "Senior Quality Documentation Manager",
+      "description": "Senior Quality Documentation Manager for comprehensive documentation control and regulatory...",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/quality-documentation-manager/quality-documentation-manager.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/quality-documentation-manager"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.295Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/quality-documentation-manager"
+      }
+    },
+    {
+      "id": "quality-manager-qms-iso13485",
+      "type": "chatmode",
+      "name": "Senior Quality Manager - QMS ISO 13485 Specialist",
+      "description": "ISO 13485 Quality Management System specialist for medical device companies.",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/quality-manager-qms-iso13485/quality-manager-qms-iso13485.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/quality-manager-qms-iso13485"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.299Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/quality-manager-qms-iso13485"
+      }
+    },
+    {
+      "id": "quality-manager-qmr",
+      "type": "chatmode",
+      "name": "Senior Quality Manager Responsible Person (QMR)",
+      "description": "Senior Quality Manager Responsible Person (QMR) for HealthTech and MedTech companies.",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/quality-manager-qmr/quality-manager-qmr.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/quality-manager-qmr"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.297Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/quality-manager-qmr"
+      }
+    },
+    {
+      "id": "regulatory-affairs-head",
+      "type": "chatmode",
+      "name": "Senior Regulatory Affairs Manager (Head of Regulatory Affairs)",
+      "description": "Senior Regulatory Affairs Manager expertise for HealthTech and MedTech companies.",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/regulatory-affairs-head/regulatory-affairs-head.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/regulatory-affairs-head"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.301Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/regulatory-affairs-head"
+      }
+    },
+    {
+      "id": "risk-management-specialist",
+      "type": "chatmode",
+      "name": "Senior Risk Management Specialist",
+      "description": "Senior Risk Management specialist for medical device companies implementing ISO 14971 risk...",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/risk-management-specialist/risk-management-specialist.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/risk-management-specialist"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.305Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/risk-management-specialist"
+      }
+    },
+    {
+      "id": "senior-secops",
+      "type": "chatmode",
+      "name": "Senior Secops",
+      "description": "Comprehensive SecOps skill for application security, vulnerability management, compliance, and...",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/senior-secops/senior-secops.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-secops"
+      },
+      "category": "Code Quality",
+      "tags": [
+        "Code Quality"
+      ],
+      "keywords": [
+        "Code Quality"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.265Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-secops"
+      }
+    },
+    {
+      "id": "senior-security",
+      "type": "chatmode",
+      "name": "Senior Security",
+      "description": "Comprehensive security engineering skill for application security, penetration testing, security...",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/senior-security/senior-security.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-security"
+      },
+      "category": "Code Quality",
+      "tags": [
+        "Code Quality"
+      ],
+      "keywords": [
+        "Code Quality"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.268Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-security"
+      }
+    },
+    {
+      "id": "sharing-skills",
+      "type": "chatmode",
+      "name": "Sharing Skills",
+      "description": "Use when you've developed a broadly useful skill and want to contribute it upstream via pull...",
+      "path": "chatmodes/generated/obra/superpowers/sharing-skills/sharing-skills.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/main/skills/sharing-skills"
+      },
+      "category": "CI CD Pipeline",
+      "tags": [
+        "CI CD Pipeline"
+      ],
+      "keywords": [
+        "CI CD Pipeline"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.349Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/sharing-skills"
+      }
+    },
+    {
+      "id": "skill-creator",
+      "type": "chatmode",
+      "name": "Skill Creator",
+      "description": "Guide for creating effective skills. This skill should be used when users want to create a new...",
+      "path": "chatmodes/generated/anthropics/skills/skill-creator/skill-creator.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/anthropics/skills/tree/main/skill-creator"
+      },
+      "category": "AI Engineering",
+      "tags": [
+        "AI Engineering"
+      ],
+      "keywords": [
+        "AI Engineering"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.330Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/anthropics/skills/tree/main/skill-creator"
+      }
+    },
+    {
+      "id": "slack-gif-creator",
+      "type": "chatmode",
+      "name": "Slack GIF Creator - Flexible Toolkit",
+      "description": "Toolkit for creating animated GIFs optimized for Slack, with validators for size constraints and...",
+      "path": "chatmodes/generated/anthropics/skills/slack-gif-creator/slack-gif-creator.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/anthropics/skills/tree/main/slack-gif-creator"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.331Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/anthropics/skills/tree/main/slack-gif-creator"
+      }
+    },
+    {
+      "id": "subagent-driven-development",
+      "type": "chatmode",
+      "name": "Subagent-Driven Development",
+      "description": "Use when executing implementation plans with independent tasks in the current session -...",
+      "path": "chatmodes/generated/obra/superpowers/subagent-driven-development/subagent-driven-development.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/main/skills/subagent-driven-development"
+      },
+      "category": "Code Quality",
+      "tags": [
+        "Code Quality"
+      ],
+      "keywords": [
+        "Code Quality"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.351Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/subagent-driven-development"
+      }
+    },
+    {
+      "id": "systematic-debugging",
+      "type": "chatmode",
+      "name": "Systematic Debugging",
+      "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes -...",
+      "path": "chatmodes/generated/obra/superpowers/systematic-debugging/systematic-debugging.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/main/skills/systematic-debugging"
+      },
+      "category": "Code Quality",
+      "tags": [
+        "Code Quality"
+      ],
+      "keywords": [
+        "Code Quality"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.353Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/systematic-debugging"
+      }
+    },
+    {
+      "id": "test-driven-development",
+      "type": "chatmode",
+      "name": "Test-Driven Development (TDD)",
+      "description": "Use when implementing any feature or bugfix, before writing implementation code - write the test...",
+      "path": "chatmodes/generated/obra/superpowers/test-driven-development/test-driven-development.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/main/skills/test-driven-development"
+      },
+      "category": "Testing",
+      "tags": [
+        "Testing"
+      ],
+      "keywords": [
+        "Testing"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.356Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/test-driven-development"
+      }
+    },
+    {
+      "id": "testing-anti-patterns",
+      "type": "chatmode",
+      "name": "Testing Anti-Patterns",
+      "description": "Use when writing or changing tests, adding mocks, or tempted to add test-only methods to...",
+      "path": "chatmodes/generated/obra/superpowers/testing-anti-patterns/testing-anti-patterns.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/main/skills/testing-anti-patterns"
+      },
+      "category": "Testing",
+      "tags": [
+        "Testing"
+      ],
+      "keywords": [
+        "Testing"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.358Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/testing-anti-patterns"
+      }
+    },
+    {
+      "id": "testing-skills-with-subagents",
+      "type": "chatmode",
+      "name": "Testing Skills With Subagents",
+      "description": "Use when creating or editing skills, before deployment, to verify they work under pressure and...",
+      "path": "chatmodes/generated/obra/superpowers/testing-skills-with-subagents/testing-skills-with-subagents.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/main/skills/testing-skills-with-subagents"
+      },
+      "category": "Testing",
+      "tags": [
+        "Testing"
+      ],
+      "keywords": [
+        "Testing"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.360Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/testing-skills-with-subagents"
+      }
+    },
+    {
+      "id": "theme-factory",
+      "type": "chatmode",
+      "name": "Theme Factory Skill",
+      "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML...",
+      "path": "chatmodes/generated/anthropics/skills/theme-factory/theme-factory.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/anthropics/skills/tree/main/theme-factory"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.334Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/anthropics/skills/tree/main/theme-factory"
+      }
+    },
+    {
+      "id": "ui-design-system",
+      "type": "chatmode",
+      "name": "UI Design System",
+      "description": "UI design system toolkit for Senior UI Designer including design token generation, component...",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/ui-design-system/ui-design-system.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/ui-design-system"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.283Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/ui-design-system"
+      }
+    },
+    {
+      "id": "using-git-worktrees",
+      "type": "chatmode",
+      "name": "Using Git Worktrees",
+      "description": "Use when starting feature work that needs isolation from current workspace or before executing...",
+      "path": "chatmodes/generated/obra/superpowers/using-git-worktrees/using-git-worktrees.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/main/skills/using-git-worktrees"
+      },
+      "category": "CI CD Pipeline",
+      "tags": [
+        "CI CD Pipeline"
+      ],
+      "keywords": [
+        "CI CD Pipeline"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.361Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/using-git-worktrees"
+      }
+    },
+    {
+      "id": "ux-researcher-designer",
+      "type": "chatmode",
+      "name": "UX Researcher & Designer",
+      "description": "UX research and design toolkit for Senior UX Designer/Researcher including data-driven persona...",
+      "path": "chatmodes/generated/alirezarezvani/claude-skills/ux-researcher-designer/ux-researcher-designer.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/ux-researcher-designer"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.284Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/ux-researcher-designer"
+      }
+    },
+    {
+      "id": "verification-before-completion",
+      "type": "chatmode",
+      "name": "Verification Before Completion",
+      "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs -...",
+      "path": "chatmodes/generated/obra/superpowers/verification-before-completion/verification-before-completion.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/main/skills/verification-before-completion"
+      },
+      "category": "Testing",
+      "tags": [
+        "Testing"
+      ],
+      "keywords": [
+        "Testing"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.365Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/verification-before-completion"
+      }
+    },
+    {
+      "id": "webapp-testing",
+      "type": "chatmode",
+      "name": "Web Application Testing",
+      "description": "Toolkit for interacting with and testing local web applications using Playwright.",
+      "path": "chatmodes/generated/anthropics/skills/webapp-testing/webapp-testing.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/anthropics/skills/tree/main/webapp-testing"
+      },
+      "category": "Testing",
+      "tags": [
+        "Testing"
+      ],
+      "keywords": [
+        "Testing"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.335Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/anthropics/skills/tree/main/webapp-testing"
+      }
+    },
+    {
+      "id": "writing-plans",
+      "type": "chatmode",
+      "name": "Writing Plans",
+      "description": "Use when design is complete and you need detailed implementation tasks for engineers with zero...",
+      "path": "chatmodes/generated/obra/superpowers/writing-plans/writing-plans.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/main/skills/writing-plans"
+      },
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "keywords": [
+        "Product"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.367Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/writing-plans"
+      }
+    },
+    {
+      "id": "writing-skills",
+      "type": "chatmode",
+      "name": "Writing Skills",
+      "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment...",
+      "path": "chatmodes/generated/obra/superpowers/writing-skills/writing-skills.chatmode.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adapted from obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/main/skills/writing-skills"
+      },
+      "category": "AI Engineering",
+      "tags": [
+        "AI Engineering"
+      ],
+      "keywords": [
+        "AI Engineering"
+      ],
+      "difficulty": "introductory",
+      "estimatedTime": "Immediate",
+      "dependencies": [],
+      "metadata": {
+        "lastUpdated": "2025-11-06T06:05:48.369Z",
+        "tools": [
+          "codebase",
+          "editFiles",
+          "terminal",
+          "search"
+        ],
+        "model": "gpt-4o",
+        "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/writing-skills"
+      }
+    }
+  ]
+}

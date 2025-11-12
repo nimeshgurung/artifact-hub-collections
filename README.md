@@ -1,93 +1,168 @@
-# Chatmode
+# Chatmode Collection
 
+A comprehensive collection of 71+ high-quality GitHub Copilot chatmodes converted from Claude skills. These chatmodes enhance your AI-powered development workflow with specialized expertise across development, testing, product management, and more.
 
+## 🎯 What's Inside
 
-## Getting started
+This repository contains professionally curated chatmodes across multiple categories:
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+- **Code Quality** (16 chatmodes) - Architecture, code review, debugging, security
+- **Testing** (7 chatmodes) - TDD, anti-patterns, web app testing, verification
+- **AI Engineering** (9 chatmodes) - ML/AI, prompt engineering, data science, computer vision
+- **Product** (34 chatmodes) - Product management, UX design, marketing, compliance
+- **CI/CD Pipeline** (5 chatmodes) - DevOps, git workflows, deployment
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+## 🚀 Quick Start with Artifact Hub Extension
 
-## Add your files
+### Option 1: Using the Artifact Hub VS Code Extension (Recommended)
 
-- [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-- [ ] [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+1. **Install the Extension**
+   - Open VS Code
+   - Install the "Artifact Hub" extension from the marketplace
+   - Click the Artifact Hub icon in the Activity Bar
+
+2. **Add This Catalog**
+   - Click "Add Repository" in the Repositories view
+   - Enter the catalog URL:
+     ```
+     https://gitlab.com/ai8994945/chatmode/-/raw/main/copilot-catalog.json
+     ```
+   - Click "Add"
+
+3. **Browse & Install**
+   - Use the Search view to find chatmodes
+   - Click "Preview" to view details
+   - Click "Install" to add to your workspace
+   - Chatmodes are installed to `.github/chatmodes/`
+
+### Option 2: Manual Installation
+
+1. Create the chatmodes directory in your project:
+   ```bash
+   mkdir -p .github/chatmodes
+   ```
+
+2. Download a chatmode:
+   ```bash
+   curl -o .github/chatmodes/test-driven-development.chatmode.md \
+     https://gitlab.com/ai8994945/chatmode/-/raw/main/chatmodes/generated/obra/superpowers/test-driven-development/test-driven-development.chatmode.md
+   ```
+
+3. Reload VS Code and select the chatmode from the Copilot chat dropdown
+
+## 📚 Featured Chatmodes
+
+### Development
+- **Test-Driven Development** - Enforce RED-GREEN-REFACTOR TDD cycle
+- **Systematic Debugging** - Four-phase debugging framework
+- **Code Reviewer** - Comprehensive code review for multiple languages
+- **Senior Architect** - System design and architecture patterns
+
+### Testing
+- **Testing Anti-Patterns** - Prevent common testing mistakes
+- **Verification Before Completion** - Ensure work is actually complete
+- **Condition-Based Waiting** - Handle race conditions in tests
+
+### Product & Design
+- **Product Manager Toolkit** - RICE prioritization, PRDs, discovery
+- **UX Researcher & Designer** - User research and design workflows
+- **Agile Product Owner** - INVEST user stories, sprint planning
+
+### Collaboration
+- **Requesting Code Review** - Systematic review requests
+- **Receiving Code Review** - Handle feedback professionally
+- **Writing Plans** - Create detailed implementation plans
+
+## 🛠️ Development
+
+### Generate Catalog
+
+After adding or updating chatmodes, regenerate the catalog:
+
+```bash
+pnpm run generate:catalog
+```
+
+This reads `chatmodes/index.json` and generates `copilot-catalog.json`.
+
+### Project Structure
 
 ```
-cd existing_repo
-git remote add origin https://gitlab.com/ai8994945/chatmode.git
-git branch -M main
-git push -uf origin main
+chatmode-collection/
+├── copilot-catalog.json          # Artifact Hub catalog
+├── chatmodes/
+│   ├── index.json                # Chatmode metadata index
+│   └── generated/                # Converted chatmodes
+│       ├── obra/superpowers/     # From obra/superpowers repo
+│       ├── anthropics/skills/    # From anthropics/skills repo
+│       └── alirezarezvani/       # From alirezarezvani/claude-skills
+├── scripts/
+│   └── generate-catalog.ts       # Catalog generator
+└── tools/
+    ├── converter/                # Claude skill → Chatmode converter
+    └── indexer/                  # Index generator
 ```
 
-## Integrate with your tools
+### Scripts
 
-- [ ] [Set up project integrations](https://gitlab.com/ai8994945/chatmode/-/settings/integrations)
+- `pnpm run generate` - Generate chatmodes from source repositories
+- `pnpm run generate:catalog` - Generate copilot-catalog.json
+- `pnpm run build` - Build all packages
+- `pnpm run test` - Run tests
+- `pnpm run lint` - Lint code
+- `pnpm run format` - Format code
 
-## Collaborate with your team
+## 📖 Chatmode Format
 
-- [ ] [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
-- [ ] [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
-- [ ] [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
-- [ ] [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
-- [ ] [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+Chatmodes are Markdown files with YAML frontmatter:
 
-## Test and Deploy
+```markdown
+---
+description: Brief description (max 100 chars)
+tools: [codebase, editFiles, terminal]
+model: gpt-4o
+---
 
-Use the built-in continuous integration in GitLab.
+# Chatmode Name
 
-- [ ] [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/)
-- [ ] [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
-- [ ] [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
-- [ ] [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
-- [ ] [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
+You are a specialized assistant for [task].
 
-***
+## Your Capabilities
+[What you can do]
 
-# Editing this README
+## Guidelines
+[How to operate]
+```
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+## 🤝 Contributing
 
-## Suggestions for a good README
+Contributions welcome! To add a chatmode:
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+1. Add the `.chatmode.md` file to `chatmodes/generated/`
+2. Update `chatmodes/index.json` with metadata
+3. Run `pnpm run generate:catalog`
+4. Submit a pull request
 
-## Name
-Choose a self-explaining name for your project.
+## 📜 License
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+MIT License - See LICENSE file for details
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+## 🙏 Acknowledgments
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+Chatmodes converted from high-quality Claude skills from:
+- [obra/superpowers](https://github.com/obra/superpowers)
+- [anthropics/skills](https://github.com/anthropics/skills)
+- [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills)
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+## 🔗 Links
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+- [GitLab Repository](https://gitlab.com/ai8994945/chatmode)
+- [GitHub Copilot Documentation](https://docs.github.com/copilot)
+- [VS Code Custom Chat Modes](https://code.visualstudio.com/docs/copilot/customization/custom-chat-modes)
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+## 📊 Stats
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
-
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
-
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
-
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
-
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
-
-## License
-For open source projects, say how it is licensed.
-
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+- **71** Total chatmodes
+- **5** Categories
+- **3** Source repositories
+- **100%** Open source

@@ -11,6 +11,7 @@
     "typecheck": "pnpm exec tsc --build tsconfig.base.json",
     "build": "pnpm exec tsc --build tsconfig.base.json",
     "generate": "pnpm --filter \"@chatmode/scripts\" run generate",
+    "generate:catalog": "pnpm exec tsx scripts/generate-catalog.ts",
     "test": "pnpm run -r test"
   },
   "devDependencies": {

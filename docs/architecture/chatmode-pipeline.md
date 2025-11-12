@@ -49,3 +49,6 @@ The explorer has been refactored to load `chatmodes/index.json` at runtime and l
 - Use `CHATMODE_SKIP_DOWNLOAD=1 pnpm --filter @chatmode/scripts generate` to reconvert existing raw skills without cloning.
 - The frontend automatically refreshes when `chatmodes/index.json` updates; no additional bundler configuration is required.
 
+
+
+

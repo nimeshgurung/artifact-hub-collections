@@ -133,3 +133,6 @@ View results at: `http://localhost:5173` (after `npm run dev`)
   - Claude Skill Description: **1024 chars max**
   - Summary Field (internal): **160 chars max**
 
+
+
+

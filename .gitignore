@@ -60,3 +60,4 @@ vite.config.*.timestamp-*
 
 # TypeScript
 *.tsbuildinfo
+extension

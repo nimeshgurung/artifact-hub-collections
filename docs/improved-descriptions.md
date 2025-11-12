@@ -220,3 +220,6 @@ Or keep the smart truncation and accept that some context is lost.
 - We're optimizing for clarity within constraints
 - Each description follows the pattern: `[action verb] + [what it does] + [when/how]`
 
+
+
+
