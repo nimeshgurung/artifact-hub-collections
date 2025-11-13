@@ -1,0 +1,120 @@
+{
+  "$schema": "https://raw.githubusercontent.com/artifact-hub/schema/v1/catalog.schema.json",
+  "version": "1.0.0",
+  "catalog": {
+    "id": "sample-catalog",
+    "name": "Sample Artifact Catalog",
+    "description": "Example catalog demonstrating the Artifact Hub format",
+    "author": {
+      "name": "Artifact Hub",
+      "email": "hello@artifact-hub.dev",
+      "url": "https://artifact-hub.dev"
+    },
+    "repository": {
+      "type": "github",
+      "url": "https://github.com/artifact-hub/sample-catalog",
+      "branch": "main"
+    },
+    "license": "MIT",
+    "homepage": "https://artifact-hub.dev",
+    "tags": ["sample", "demo"],
+    "categories": ["Development", "Testing"]
+  },
+  "artifacts": [
+    {
+      "id": "typescript-expert",
+      "type": "chatmode",
+      "name": "TypeScript Expert",
+      "description": "Expert assistant for TypeScript development with focus on type safety and architecture patterns",
+      "path": "chatmodes/typescript-expert.chatmode.md",
+      "version": "1.2.0",
+      "author": {
+        "name": "John Doe",
+        "url": "https://github.com/johndoe"
+      },
+      "category": "Development",
+      "tags": ["typescript", "expert", "architecture", "types"],
+      "keywords": ["typescript", "type-safety", "patterns", "best-practices"],
+      "language": ["TypeScript", "JavaScript"],
+      "framework": ["Node", "React", "Vue", "Angular"],
+      "difficulty": "advanced",
+      "estimatedTime": "Immediate",
+      "compatibility": {
+        "vscode": ">=1.95.0",
+        "copilot": ">=1.200.0"
+      },
+      "dependencies": [],
+      "metadata": {
+        "downloads": 2134,
+        "rating": 4.9,
+        "lastUpdated": "2025-01-15T10:00:00Z",
+        "featured": true
+      }
+    },
+    {
+      "id": "api-design-standards",
+      "type": "instructions",
+      "name": "API Design Standards",
+      "description": "Company standards for RESTful API design and documentation",
+      "path": "instructions/api-design-standards.md",
+      "version": "2.0.0",
+      "category": "Standards",
+      "tags": ["api", "rest", "standards", "documentation"],
+      "keywords": ["api", "rest", "openapi", "swagger"],
+      "language": ["TypeScript", "Python", "Java"],
+      "difficulty": "intermediate",
+      "dependencies": [],
+      "metadata": {
+        "downloads": 856,
+        "rating": 4.7,
+        "lastUpdated": "2025-01-10T14:30:00Z"
+      }
+    },
+    {
+      "id": "test-generator",
+      "type": "prompt",
+      "name": "Test Generator",
+      "description": "Generate comprehensive unit tests with edge cases and mocks",
+      "path": "prompts/test-generator.md",
+      "version": "1.0.0",
+      "category": "Testing",
+      "tags": ["testing", "jest", "tdd", "unit-tests"],
+      "keywords": ["test", "testing", "jest", "vitest", "mocha"],
+      "language": ["TypeScript", "JavaScript"],
+      "framework": ["Jest", "Vitest", "Mocha"],
+      "difficulty": "beginner",
+      "dependencies": [],
+      "metadata": {
+        "downloads": 1542,
+        "rating": 4.6,
+        "lastUpdated": "2025-01-08T09:15:00Z"
+      }
+    }
+  ],
+  "profiles": [
+    {
+      "id": "fullstack-typescript",
+      "name": "Full Stack TypeScript Developer",
+      "description": "Complete setup for full-stack TypeScript development",
+      "version": "1.0.0",
+      "artifacts": [
+        {
+          "catalogId": "sample-catalog",
+          "artifactId": "typescript-expert",
+          "version": "1.2.0"
+        },
+        {
+          "catalogId": "sample-catalog",
+          "artifactId": "api-design-standards",
+          "version": "2.0.0"
+        },
+        {
+          "catalogId": "sample-catalog",
+          "artifactId": "test-generator",
+          "version": "1.0.0"
+        }
+      ]
+    }
+  ]
+}
+

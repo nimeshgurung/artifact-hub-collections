@@ -54,8 +54,6 @@ interface CatalogArtifact {
   keywords?: string[];
   language?: string[];
   framework?: string[];
-  difficulty?: string;
-  estimatedTime?: string;
   dependencies: string[];
   metadata?: {
     lastUpdated: string;
@@ -90,10 +88,21 @@ interface CopilotCatalog {
   artifacts: CatalogArtifact[];
 }
 
+function isChatmodeIndex(obj: unknown): obj is ChatmodeIndex {
+  if (typeof obj !== 'object' || obj === null) {
+    return false;
+  }
+  if (!('chatmodes' in obj)) {
+    return false;
+  }
+  const record: Record<string, unknown> = obj;
+  return Array.isArray(record['chatmodes']);
+}
+
 function transformChatmodeToArtifact(chatmode: ChatmodeIndexEntry): CatalogArtifact {
   // Parse author info - handle "Adapted from {source}" format
   const authorName = chatmode.author || 'Unknown';
-  const authorUrl = chatmode.source?.url;
+  const authorUrl = chatmode.source.url;
 
   return {
     id: chatmode.id,
@@ -107,16 +116,14 @@ function transformChatmodeToArtifact(chatmode: ChatmodeIndexEntry): CatalogArtif
       ...(authorUrl && { url: authorUrl }),
     },
     category: chatmode.category,
-    tags: chatmode.tags || [],
-    keywords: chatmode.tags || [],
-    ...(chatmode.difficulty && { difficulty: chatmode.difficulty }),
-    estimatedTime: 'Immediate',
+    tags: chatmode.tags,
+    keywords: chatmode.tags,
     dependencies: [],
     metadata: {
       lastUpdated: chatmode.updatedAt,
       tools: chatmode.tools,
       model: chatmode.model,
-      sourceUrl: chatmode.source?.url,
+      sourceUrl: chatmode.source.url,
     },
   };
 }
@@ -126,16 +133,23 @@ function generateCatalog(): void {
 
   const indexPath = resolve(projectRoot, 'chatmodes', 'index.json');
   const indexContent = readFileSync(indexPath, 'utf-8');
-  const index: ChatmodeIndex = JSON.parse(indexContent);
+  const parsed: unknown = JSON.parse(indexContent);
 
-  console.log(`✅ Found ${index.chatmodes.length} chatmodes`);
+  if (!isChatmodeIndex(parsed)) {
+    throw new Error('Invalid chatmodes/index.json format');
+  }
+
+  const index = parsed;
+
+  console.log(`✅ Found ${String(index.chatmodes.length)} chatmodes`)
+
 
   // Transform all chatmodes to catalog artifacts
   const artifacts = index.chatmodes.map(transformChatmodeToArtifact);
 
   // Extract unique categories and tags for catalog metadata
   const categories = [...new Set(index.chatmodes.map(c => c.category))];
-  const allTags = [...new Set(index.chatmodes.flatMap(c => c.tags || []))];
+  const allTags = [...new Set(index.chatmodes.flatMap(c => c.tags))];
 
   // Create the catalog
   const catalog: CopilotCatalog = {
@@ -166,7 +180,7 @@ function generateCatalog(): void {
   const catalogPath = resolve(projectRoot, 'copilot-catalog.json');
   writeFileSync(catalogPath, JSON.stringify(catalog, null, 2) + '\n', 'utf-8');
 
-  console.log(`✅ Generated copilot-catalog.json with ${artifacts.length} artifacts`);
+  console.log(`✅ Generated copilot-catalog.json with ${String(artifacts.length)} artifacts`);
   console.log(`📊 Categories: ${categories.join(', ')}`);
   console.log(`🏷️  Top tags: ${allTags.slice(0, 10).join(', ')}`);
   console.log(`📝 File written to: ${catalogPath}`);

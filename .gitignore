@@ -32,7 +32,10 @@ coverage/
 .nyc_output
 
 # IDE & Editor
-.vscode/
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/extensions.json
 .idea/
 *.swp
 *.swo
@@ -60,4 +63,3 @@ vite.config.*.timestamp-*
 
 # TypeScript
 *.tsbuildinfo
-extension
