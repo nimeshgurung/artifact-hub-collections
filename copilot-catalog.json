@@ -16,20 +16,8 @@
     },
     "license": "MIT",
     "homepage": "https://gitlab.com/ai8994945/chatmode",
-    "tags": [
-      "CI CD Pipeline",
-      "AI Engineering",
-      "Product",
-      "Code Quality",
-      "Testing"
-    ],
-    "categories": [
-      "CI CD Pipeline",
-      "AI Engineering",
-      "Product",
-      "Code Quality",
-      "Testing"
-    ]
+    "tags": ["CI CD Pipeline", "AI Engineering", "Product", "Code Quality", "Testing"],
+    "categories": ["CI CD Pipeline", "AI Engineering", "Product", "Code Quality", "Testing"]
   },
   "artifacts": [
     {
@@ -44,22 +32,14 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/agile-product-owner"
       },
       "category": "CI CD Pipeline",
-      "tags": [
-        "CI CD Pipeline"
-      ],
-      "keywords": [
-        "CI CD Pipeline"
-      ],
+      "tags": ["CI CD Pipeline"],
+      "keywords": ["CI CD Pipeline"],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/.agile-product-owner/.agile-product-owner/scripts/user_story_generator.py"
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.003Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/agile-product-owner"
       }
@@ -76,19 +56,11 @@
         "url": "https://github.com/anthropics/skills/tree/main/brand-guidelines"
       },
       "category": "CI CD Pipeline",
-      "tags": [
-        "CI CD Pipeline"
-      ],
-      "keywords": [
-        "CI CD Pipeline"
-      ],
+      "tags": ["CI CD Pipeline"],
+      "keywords": ["CI CD Pipeline"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.072Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/brand-guidelines"
       }
@@ -105,12 +77,8 @@
         "url": "https://github.com/anthropics/skills/tree/main/artifacts-builder"
       },
       "category": "AI Engineering",
-      "tags": [
-        "AI Engineering"
-      ],
-      "keywords": [
-        "AI Engineering"
-      ],
+      "tags": ["AI Engineering"],
+      "keywords": ["AI Engineering"],
       "supportingFiles": [
         "chatmodes/generated/anthropics/skills/.artifacts-builder/scripts/bundle-artifact.sh",
         "chatmodes/generated/anthropics/skills/.artifacts-builder/scripts/init-artifact.sh",
@@ -118,11 +86,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.068Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/artifacts-builder"
       }
@@ -139,19 +103,11 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/brainstorming"
       },
       "category": "AI Engineering",
-      "tags": [
-        "AI Engineering"
-      ],
-      "keywords": [
-        "AI Engineering"
-      ],
+      "tags": ["AI Engineering"],
+      "keywords": ["AI Engineering"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.140Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/brainstorming"
       }
@@ -168,12 +124,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/ceo-advisor"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/.ceo-advisor/references/board_governance_investor_relations.md",
         "chatmodes/generated/alirezarezvani/claude-skills/.ceo-advisor/references/executive_decision_framework.md",
@@ -183,11 +135,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:58.823Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/ceo-advisor"
       }
@@ -204,19 +152,11 @@
         "url": "https://github.com/anthropics/skills/tree/main/algorithmic-art"
       },
       "category": "Code Quality",
-      "tags": [
-        "Code Quality"
-      ],
-      "keywords": [
-        "Code Quality"
-      ],
+      "tags": ["Code Quality"],
+      "keywords": ["Code Quality"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.066Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/algorithmic-art"
       }
@@ -233,19 +173,11 @@
         "url": "https://github.com/anthropics/skills/tree/main/canvas-design"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.074Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/canvas-design"
       }
@@ -262,12 +194,8 @@
         "url": "https://github.com/anthropics/skills/tree/main/internal-comms"
       },
       "category": "CI CD Pipeline",
-      "tags": [
-        "CI CD Pipeline"
-      ],
-      "keywords": [
-        "CI CD Pipeline"
-      ],
+      "tags": ["CI CD Pipeline"],
+      "keywords": ["CI CD Pipeline"],
       "supportingFiles": [
         "chatmodes/generated/anthropics/skills/.internal-comms/examples/3p-updates.md",
         "chatmodes/generated/anthropics/skills/.internal-comms/examples/company-newsletter.md",
@@ -276,11 +204,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.113Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/internal-comms"
       }
@@ -297,19 +221,11 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/using-superpowers"
       },
       "category": "AI Engineering",
-      "tags": [
-        "AI Engineering"
-      ],
-      "keywords": [
-        "AI Engineering"
-      ],
+      "tags": ["AI Engineering"],
+      "keywords": ["AI Engineering"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.173Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/using-superpowers"
       }
@@ -326,19 +242,11 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/receiving-code-review"
       },
       "category": "CI CD Pipeline",
-      "tags": [
-        "CI CD Pipeline"
-      ],
-      "keywords": [
-        "CI CD Pipeline"
-      ],
+      "tags": ["CI CD Pipeline"],
+      "keywords": ["CI CD Pipeline"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.151Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/receiving-code-review"
       }
@@ -355,12 +263,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/code-reviewer"
       },
       "category": "Code Quality",
-      "tags": [
-        "Code Quality"
-      ],
-      "keywords": [
-        "Code Quality"
-      ],
+      "tags": ["Code Quality"],
+      "keywords": ["Code Quality"],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/.code-reviewer/references/code_review_checklist.md",
         "chatmodes/generated/alirezarezvani/claude-skills/.code-reviewer/references/coding_standards.md",
@@ -371,11 +275,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:58.861Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/code-reviewer"
       }
@@ -392,19 +292,11 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/condition-based-waiting"
       },
       "category": "AI Engineering",
-      "tags": [
-        "AI Engineering"
-      ],
-      "keywords": [
-        "AI Engineering"
-      ],
+      "tags": ["AI Engineering"],
+      "keywords": ["AI Engineering"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.142Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/condition-based-waiting"
       }
@@ -421,12 +313,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/content-creator"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/.content-creator/assets/content_calendar_template.md",
         "chatmodes/generated/alirezarezvani/claude-skills/.content-creator/references/brand_guidelines.md",
@@ -437,11 +325,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:58.986Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/content-creator"
       }
@@ -458,12 +342,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/cto-advisor"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/.cto-advisor/references/architecture_decision_records.md",
         "chatmodes/generated/alirezarezvani/claude-skills/.cto-advisor/references/engineering_metrics.md",
@@ -473,11 +353,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:58.845Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/cto-advisor"
       }
@@ -494,19 +370,11 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/defense-in-depth"
       },
       "category": "AI Engineering",
-      "tags": [
-        "AI Engineering"
-      ],
-      "keywords": [
-        "AI Engineering"
-      ],
+      "tags": ["AI Engineering"],
+      "keywords": ["AI Engineering"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.144Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/defense-in-depth"
       }
@@ -523,19 +391,11 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/dispatching-parallel-agents"
       },
       "category": "AI Engineering",
-      "tags": [
-        "AI Engineering"
-      ],
-      "keywords": [
-        "AI Engineering"
-      ],
+      "tags": ["AI Engineering"],
+      "keywords": ["AI Engineering"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.145Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/dispatching-parallel-agents"
       }
@@ -552,12 +412,8 @@
         "url": "https://github.com/anthropics/skills/tree/main/document-skills/docx"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "supportingFiles": [
         "chatmodes/generated/anthropics/skills/.docx/docx-js.md",
         "chatmodes/generated/anthropics/skills/.docx/ooxml.md",
@@ -572,11 +428,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.075Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/document-skills/docx"
       }
@@ -593,19 +445,11 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/executing-plans"
       },
       "category": "Code Quality",
-      "tags": [
-        "Code Quality"
-      ],
-      "keywords": [
-        "Code Quality"
-      ],
+      "tags": ["Code Quality"],
+      "keywords": ["Code Quality"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.148Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/executing-plans"
       }
@@ -622,19 +466,11 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/finishing-a-development-branch"
       },
       "category": "Testing",
-      "tags": [
-        "Testing"
-      ],
-      "keywords": [
-        "Testing"
-      ],
+      "tags": ["Testing"],
+      "keywords": ["Testing"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.149Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/finishing-a-development-branch"
       }
@@ -651,19 +487,11 @@
         "url": "https://github.com/anthropics/skills/tree/main/template-skill"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.133Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/template-skill"
       }
@@ -680,22 +508,14 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/marketing-demand-acquisition"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/.marketing-demand-acquisition/scripts/calculate_cac.py"
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:58.996Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/marketing-demand-acquisition"
       }
@@ -712,19 +532,11 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/marketing-strategy-pmm"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.001Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/marketing-strategy-pmm"
       }
@@ -741,12 +553,8 @@
         "url": "https://github.com/anthropics/skills/tree/main/mcp-builder"
       },
       "category": "AI Engineering",
-      "tags": [
-        "AI Engineering"
-      ],
-      "keywords": [
-        "AI Engineering"
-      ],
+      "tags": ["AI Engineering"],
+      "keywords": ["AI Engineering"],
       "supportingFiles": [
         "chatmodes/generated/anthropics/skills/.mcp-builder/reference/evaluation.md",
         "chatmodes/generated/anthropics/skills/.mcp-builder/reference/mcp_best_practices.md",
@@ -758,11 +566,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.118Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/mcp-builder"
       }
@@ -779,12 +583,8 @@
         "url": "https://github.com/anthropics/skills/tree/main/document-skills/pdf"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "supportingFiles": [
         "chatmodes/generated/anthropics/skills/.pdf/forms.md",
         "chatmodes/generated/anthropics/skills/.pdf/reference.md",
@@ -799,11 +599,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.086Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/document-skills/pdf"
       }
@@ -820,12 +616,8 @@
         "url": "https://github.com/anthropics/skills/tree/main/document-skills/pptx"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "supportingFiles": [
         "chatmodes/generated/anthropics/skills/.pptx/html2pptx.md",
         "chatmodes/generated/anthropics/skills/.pptx/ooxml.md",
@@ -837,11 +629,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.100Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/document-skills/pptx"
       }
@@ -858,12 +646,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/product-manager-toolkit"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/.product-manager-toolkit/references/prd_templates.md",
         "chatmodes/generated/alirezarezvani/claude-skills/.product-manager-toolkit/scripts/customer_interview_analyzer.py",
@@ -871,11 +655,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.007Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/product-manager-toolkit"
       }
@@ -892,22 +672,14 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/product-strategist"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/.product-strategist/scripts/okr_cascade_generator.py"
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.013Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/product-strategist"
       }
@@ -924,22 +696,14 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/requesting-code-review"
       },
       "category": "AI Engineering",
-      "tags": [
-        "AI Engineering"
-      ],
-      "keywords": [
-        "AI Engineering"
-      ],
+      "tags": ["AI Engineering"],
+      "keywords": ["AI Engineering"],
       "supportingFiles": [
         "chatmodes/generated/obra/superpowers/.requesting-code-review/code-reviewer.md"
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.153Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/requesting-code-review"
       }
@@ -956,19 +720,11 @@
         "url": "https://github.com/anthropics/skills/tree/main/document-skills/xlsx"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.112Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/document-skills/xlsx"
       }
@@ -985,19 +741,11 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/root-cause-tracing"
       },
       "category": "CI CD Pipeline",
-      "tags": [
-        "CI CD Pipeline"
-      ],
-      "keywords": [
-        "CI CD Pipeline"
-      ],
+      "tags": ["CI CD Pipeline"],
+      "keywords": ["CI CD Pipeline"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.155Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/root-cause-tracing"
       }
@@ -1014,12 +762,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-architect"
       },
       "category": "AI Engineering",
-      "tags": [
-        "AI Engineering"
-      ],
-      "keywords": [
-        "AI Engineering"
-      ],
+      "tags": ["AI Engineering"],
+      "keywords": ["AI Engineering"],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/.senior-architect/references/architecture_patterns.md",
         "chatmodes/generated/alirezarezvani/claude-skills/.senior-architect/references/system_design_workflows.md",
@@ -1030,11 +774,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:58.873Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-architect"
       }
@@ -1051,12 +791,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-backend"
       },
       "category": "Code Quality",
-      "tags": [
-        "Code Quality"
-      ],
-      "keywords": [
-        "Code Quality"
-      ],
+      "tags": ["Code Quality"],
+      "keywords": ["Code Quality"],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/.senior-backend/references/api_design_patterns.md",
         "chatmodes/generated/alirezarezvani/claude-skills/.senior-backend/references/backend_security_practices.md",
@@ -1067,11 +803,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:58.882Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-backend"
       }
@@ -1088,19 +820,11 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/capa-officer"
       },
       "category": "CI CD Pipeline",
-      "tags": [
-        "CI CD Pipeline"
-      ],
-      "keywords": [
-        "CI CD Pipeline"
-      ],
+      "tags": ["CI CD Pipeline"],
+      "keywords": ["CI CD Pipeline"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.020Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/capa-officer"
       }
@@ -1117,12 +841,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-computer-vision"
       },
       "category": "AI Engineering",
-      "tags": [
-        "AI Engineering"
-      ],
-      "keywords": [
-        "AI Engineering"
-      ],
+      "tags": ["AI Engineering"],
+      "keywords": ["AI Engineering"],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/.senior-computer-vision/references/computer_vision_architectures.md",
         "chatmodes/generated/alirezarezvani/claude-skills/.senior-computer-vision/references/object_detection_optimization.md",
@@ -1133,11 +853,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:58.890Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-computer-vision"
       }
@@ -1154,12 +870,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-data-engineer"
       },
       "category": "AI Engineering",
-      "tags": [
-        "AI Engineering"
-      ],
-      "keywords": [
-        "AI Engineering"
-      ],
+      "tags": ["AI Engineering"],
+      "keywords": ["AI Engineering"],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/.senior-data-engineer/references/data_modeling_patterns.md",
         "chatmodes/generated/alirezarezvani/claude-skills/.senior-data-engineer/references/data_pipeline_architecture.md",
@@ -1170,11 +882,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:58.906Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-data-engineer"
       }
@@ -1191,12 +899,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-data-scientist"
       },
       "category": "Testing",
-      "tags": [
-        "Testing"
-      ],
-      "keywords": [
-        "Testing"
-      ],
+      "tags": ["Testing"],
+      "keywords": ["Testing"],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/.senior-data-scientist/references/experiment_design_frameworks.md",
         "chatmodes/generated/alirezarezvani/claude-skills/.senior-data-scientist/references/feature_engineering_patterns.md",
@@ -1207,11 +911,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:58.914Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-data-scientist"
       }
@@ -1228,12 +928,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-devops"
       },
       "category": "AI Engineering",
-      "tags": [
-        "AI Engineering"
-      ],
-      "keywords": [
-        "AI Engineering"
-      ],
+      "tags": ["AI Engineering"],
+      "keywords": ["AI Engineering"],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/.senior-devops/references/cicd_pipeline_guide.md",
         "chatmodes/generated/alirezarezvani/claude-skills/.senior-devops/references/deployment_strategies.md",
@@ -1244,11 +940,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:58.922Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-devops"
       }
@@ -1265,19 +957,11 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/fda-consultant-specialist"
       },
       "category": "CI CD Pipeline",
-      "tags": [
-        "CI CD Pipeline"
-      ],
-      "keywords": [
-        "CI CD Pipeline"
-      ],
+      "tags": ["CI CD Pipeline"],
+      "keywords": ["CI CD Pipeline"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.022Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/fda-consultant-specialist"
       }
@@ -1294,12 +978,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-frontend"
       },
       "category": "AI Engineering",
-      "tags": [
-        "AI Engineering"
-      ],
-      "keywords": [
-        "AI Engineering"
-      ],
+      "tags": ["AI Engineering"],
+      "keywords": ["AI Engineering"],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/.senior-frontend/references/frontend_best_practices.md",
         "chatmodes/generated/alirezarezvani/claude-skills/.senior-frontend/references/nextjs_optimization_guide.md",
@@ -1310,11 +990,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:58.929Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-frontend"
       }
@@ -1331,12 +1007,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-fullstack"
       },
       "category": "Code Quality",
-      "tags": [
-        "Code Quality"
-      ],
-      "keywords": [
-        "Code Quality"
-      ],
+      "tags": ["Code Quality"],
+      "keywords": ["Code Quality"],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/.senior-fullstack/references/architecture_patterns.md",
         "chatmodes/generated/alirezarezvani/claude-skills/.senior-fullstack/references/development_workflows.md",
@@ -1347,11 +1019,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:58.936Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-fullstack"
       }
@@ -1368,19 +1036,11 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/gdpr-dsgvo-expert"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.025Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/gdpr-dsgvo-expert"
       }
@@ -1397,19 +1057,11 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/information-security-manager-iso27001"
       },
       "category": "CI CD Pipeline",
-      "tags": [
-        "CI CD Pipeline"
-      ],
-      "keywords": [
-        "CI CD Pipeline"
-      ],
+      "tags": ["CI CD Pipeline"],
+      "keywords": ["CI CD Pipeline"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.028Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/information-security-manager-iso27001"
       }
@@ -1426,19 +1078,11 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/isms-audit-expert"
       },
       "category": "Testing",
-      "tags": [
-        "Testing"
-      ],
-      "keywords": [
-        "Testing"
-      ],
+      "tags": ["Testing"],
+      "keywords": ["Testing"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.030Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/isms-audit-expert"
       }
@@ -1455,19 +1099,11 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/mdr-745-specialist"
       },
       "category": "CI CD Pipeline",
-      "tags": [
-        "CI CD Pipeline"
-      ],
-      "keywords": [
-        "CI CD Pipeline"
-      ],
+      "tags": ["CI CD Pipeline"],
+      "keywords": ["CI CD Pipeline"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.033Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/mdr-745-specialist"
       }
@@ -1484,12 +1120,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-ml-engineer"
       },
       "category": "AI Engineering",
-      "tags": [
-        "AI Engineering"
-      ],
-      "keywords": [
-        "AI Engineering"
-      ],
+      "tags": ["AI Engineering"],
+      "keywords": ["AI Engineering"],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/.senior-ml-engineer/references/llm_integration_guide.md",
         "chatmodes/generated/alirezarezvani/claude-skills/.senior-ml-engineer/references/mlops_production_patterns.md",
@@ -1500,11 +1132,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:58.946Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-ml-engineer"
       }
@@ -1521,12 +1149,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-prompt-engineer"
       },
       "category": "AI Engineering",
-      "tags": [
-        "AI Engineering"
-      ],
-      "keywords": [
-        "AI Engineering"
-      ],
+      "tags": ["AI Engineering"],
+      "keywords": ["AI Engineering"],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/.senior-prompt-engineer/references/agentic_system_design.md",
         "chatmodes/generated/alirezarezvani/claude-skills/.senior-prompt-engineer/references/llm_evaluation_frameworks.md",
@@ -1537,11 +1161,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:58.958Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-prompt-engineer"
       }
@@ -1558,12 +1178,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-qa"
       },
       "category": "Testing",
-      "tags": [
-        "Testing"
-      ],
-      "keywords": [
-        "Testing"
-      ],
+      "tags": ["Testing"],
+      "keywords": ["Testing"],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/.senior-qa/references/qa_best_practices.md",
         "chatmodes/generated/alirezarezvani/claude-skills/.senior-qa/references/test_automation_patterns.md",
@@ -1574,11 +1190,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:58.966Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-qa"
       }
@@ -1595,19 +1207,11 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/qms-audit-expert"
       },
       "category": "Code Quality",
-      "tags": [
-        "Code Quality"
-      ],
-      "keywords": [
-        "Code Quality"
-      ],
+      "tags": ["Code Quality"],
+      "keywords": ["Code Quality"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.036Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/qms-audit-expert"
       }
@@ -1624,19 +1228,11 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/quality-documentation-manager"
       },
       "category": "Code Quality",
-      "tags": [
-        "Code Quality"
-      ],
-      "keywords": [
-        "Code Quality"
-      ],
+      "tags": ["Code Quality"],
+      "keywords": ["Code Quality"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.039Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/quality-documentation-manager"
       }
@@ -1653,19 +1249,11 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/quality-manager-qms-iso13485"
       },
       "category": "AI Engineering",
-      "tags": [
-        "AI Engineering"
-      ],
-      "keywords": [
-        "AI Engineering"
-      ],
+      "tags": ["AI Engineering"],
+      "keywords": ["AI Engineering"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.049Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/quality-manager-qms-iso13485"
       }
@@ -1682,19 +1270,11 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/quality-manager-qmr"
       },
       "category": "Code Quality",
-      "tags": [
-        "Code Quality"
-      ],
-      "keywords": [
-        "Code Quality"
-      ],
+      "tags": ["Code Quality"],
+      "keywords": ["Code Quality"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.044Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/quality-manager-qmr"
       }
@@ -1711,12 +1291,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/regulatory-affairs-head"
       },
       "category": "AI Engineering",
-      "tags": [
-        "AI Engineering"
-      ],
-      "keywords": [
-        "AI Engineering"
-      ],
+      "tags": ["AI Engineering"],
+      "keywords": ["AI Engineering"],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/.regulatory-affairs-head/references/eu-mdr-submission-guide.md",
         "chatmodes/generated/alirezarezvani/claude-skills/.regulatory-affairs-head/references/fda-submission-guide.md",
@@ -1724,11 +1300,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.055Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/regulatory-affairs-head"
       }
@@ -1745,19 +1317,11 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/risk-management-specialist"
       },
       "category": "AI Engineering",
-      "tags": [
-        "AI Engineering"
-      ],
-      "keywords": [
-        "AI Engineering"
-      ],
+      "tags": ["AI Engineering"],
+      "keywords": ["AI Engineering"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.062Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/risk-management-specialist"
       }
@@ -1774,12 +1338,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-secops"
       },
       "category": "Code Quality",
-      "tags": [
-        "Code Quality"
-      ],
-      "keywords": [
-        "Code Quality"
-      ],
+      "tags": ["Code Quality"],
+      "keywords": ["Code Quality"],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/.senior-secops/references/compliance_requirements.md",
         "chatmodes/generated/alirezarezvani/claude-skills/.senior-secops/references/security_standards.md",
@@ -1790,11 +1350,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:58.973Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-secops"
       }
@@ -1811,12 +1367,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-security"
       },
       "category": "Testing",
-      "tags": [
-        "Testing"
-      ],
-      "keywords": [
-        "Testing"
-      ],
+      "tags": ["Testing"],
+      "keywords": ["Testing"],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/.senior-security/references/cryptography_implementation.md",
         "chatmodes/generated/alirezarezvani/claude-skills/.senior-security/references/penetration_testing_guide.md",
@@ -1827,11 +1379,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:58.980Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-security"
       }
@@ -1848,19 +1396,11 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/sharing-skills"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.157Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/sharing-skills"
       }
@@ -1877,23 +1417,15 @@
         "url": "https://github.com/anthropics/skills/tree/main/skill-creator"
       },
       "category": "CI CD Pipeline",
-      "tags": [
-        "CI CD Pipeline"
-      ],
-      "keywords": [
-        "CI CD Pipeline"
-      ],
+      "tags": ["CI CD Pipeline"],
+      "keywords": ["CI CD Pipeline"],
       "supportingFiles": [
         "chatmodes/generated/anthropics/skills/.skill-creator/scripts/package_skill.py",
         "chatmodes/generated/anthropics/skills/.skill-creator/scripts/quick_validate.py"
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.128Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/skill-creator"
       }
@@ -1910,22 +1442,14 @@
         "url": "https://github.com/anthropics/skills/tree/main/slack-gif-creator"
       },
       "category": "AI Engineering",
-      "tags": [
-        "AI Engineering"
-      ],
-      "keywords": [
-        "AI Engineering"
-      ],
+      "tags": ["AI Engineering"],
+      "keywords": ["AI Engineering"],
       "supportingFiles": [
         "chatmodes/generated/anthropics/skills/.slack-gif-creator/requirements.txt"
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.131Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/slack-gif-creator"
       }
@@ -1942,19 +1466,11 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/subagent-driven-development"
       },
       "category": "Code Quality",
-      "tags": [
-        "Code Quality"
-      ],
-      "keywords": [
-        "Code Quality"
-      ],
+      "tags": ["Code Quality"],
+      "keywords": ["Code Quality"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.158Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/subagent-driven-development"
       }
@@ -1971,12 +1487,8 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/systematic-debugging"
       },
       "category": "AI Engineering",
-      "tags": [
-        "AI Engineering"
-      ],
-      "keywords": [
-        "AI Engineering"
-      ],
+      "tags": ["AI Engineering"],
+      "keywords": ["AI Engineering"],
       "supportingFiles": [
         "chatmodes/generated/obra/superpowers/.systematic-debugging/CREATION-LOG.md",
         "chatmodes/generated/obra/superpowers/.systematic-debugging/test-academic.md",
@@ -1986,11 +1498,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.160Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/systematic-debugging"
       }
@@ -2007,19 +1515,11 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/test-driven-development"
       },
       "category": "AI Engineering",
-      "tags": [
-        "AI Engineering"
-      ],
-      "keywords": [
-        "AI Engineering"
-      ],
+      "tags": ["AI Engineering"],
+      "keywords": ["AI Engineering"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.166Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/test-driven-development"
       }
@@ -2036,19 +1536,11 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/testing-anti-patterns"
       },
       "category": "Testing",
-      "tags": [
-        "Testing"
-      ],
-      "keywords": [
-        "Testing"
-      ],
+      "tags": ["Testing"],
+      "keywords": ["Testing"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.168Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/testing-anti-patterns"
       }
@@ -2065,22 +1557,14 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/testing-skills-with-subagents"
       },
       "category": "AI Engineering",
-      "tags": [
-        "AI Engineering"
-      ],
-      "keywords": [
-        "AI Engineering"
-      ],
+      "tags": ["AI Engineering"],
+      "keywords": ["AI Engineering"],
       "supportingFiles": [
         "chatmodes/generated/obra/superpowers/.testing-skills-with-subagents/examples/CLAUDE_MD_TESTING.md"
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.169Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/testing-skills-with-subagents"
       }
@@ -2097,19 +1581,11 @@
         "url": "https://github.com/anthropics/skills/tree/main/theme-factory"
       },
       "category": "AI Engineering",
-      "tags": [
-        "AI Engineering"
-      ],
-      "keywords": [
-        "AI Engineering"
-      ],
+      "tags": ["AI Engineering"],
+      "keywords": ["AI Engineering"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.134Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/theme-factory"
       }
@@ -2126,22 +1602,14 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/ui-design-system"
       },
       "category": "AI Engineering",
-      "tags": [
-        "AI Engineering"
-      ],
-      "keywords": [
-        "AI Engineering"
-      ],
+      "tags": ["AI Engineering"],
+      "keywords": ["AI Engineering"],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/.ui-design-system/scripts/design_token_generator.py"
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.015Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/ui-design-system"
       }
@@ -2158,19 +1626,11 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/using-git-worktrees"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.172Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/using-git-worktrees"
       }
@@ -2187,22 +1647,14 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/ux-researcher-designer"
       },
       "category": "Testing",
-      "tags": [
-        "Testing"
-      ],
-      "keywords": [
-        "Testing"
-      ],
+      "tags": ["Testing"],
+      "keywords": ["Testing"],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/.ux-researcher-designer/scripts/persona_generator.py"
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.017Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/ux-researcher-designer"
       }
@@ -2219,19 +1671,11 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/verification-before-completion"
       },
       "category": "AI Engineering",
-      "tags": [
-        "AI Engineering"
-      ],
-      "keywords": [
-        "AI Engineering"
-      ],
+      "tags": ["AI Engineering"],
+      "keywords": ["AI Engineering"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.175Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/verification-before-completion"
       }
@@ -2248,12 +1692,8 @@
         "url": "https://github.com/anthropics/skills/tree/main/webapp-testing"
       },
       "category": "Testing",
-      "tags": [
-        "Testing"
-      ],
-      "keywords": [
-        "Testing"
-      ],
+      "tags": ["Testing"],
+      "keywords": ["Testing"],
       "supportingFiles": [
         "chatmodes/generated/anthropics/skills/.webapp-testing/examples/console_logging.py",
         "chatmodes/generated/anthropics/skills/.webapp-testing/examples/element_discovery.py",
@@ -2262,11 +1702,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.135Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/webapp-testing"
       }
@@ -2283,19 +1719,11 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/writing-plans"
       },
       "category": "AI Engineering",
-      "tags": [
-        "AI Engineering"
-      ],
-      "keywords": [
-        "AI Engineering"
-      ],
+      "tags": ["AI Engineering"],
+      "keywords": ["AI Engineering"],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.177Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/writing-plans"
       }
@@ -2312,23 +1740,15 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/writing-skills"
       },
       "category": "AI Engineering",
-      "tags": [
-        "AI Engineering"
-      ],
-      "keywords": [
-        "AI Engineering"
-      ],
+      "tags": ["AI Engineering"],
+      "keywords": ["AI Engineering"],
       "supportingFiles": [
         "chatmodes/generated/obra/superpowers/.writing-skills/anthropic-best-practices.md",
         "chatmodes/generated/obra/superpowers/.writing-skills/persuasion-principles.md"
       ],
       "metadata": {
         "lastUpdated": "2025-11-16T17:14:59.178Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/writing-skills"
       }

@@ -7,14 +7,8 @@
       "description": "Agile product ownership toolkit for Senior Product Owner including INVEST-compliant user story...",
       "category": "CI CD Pipeline",
       "difficulty": "introductory",
-      "tags": [
-        "CI CD Pipeline"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["CI CD Pipeline"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -42,14 +36,8 @@
       "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit...",
       "category": "CI CD Pipeline",
       "difficulty": "introductory",
-      "tags": [
-        "CI CD Pipeline"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["CI CD Pipeline"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Complete terms in LICENSE.txt",
@@ -74,14 +62,8 @@
       "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": [
-        "AI Engineering"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["AI Engineering"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Complete terms in LICENSE.txt",
@@ -111,14 +93,8 @@
       "description": "Use when creating or developing, before writing code or implementation plans - refines rough...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": [
-        "AI Engineering"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["AI Engineering"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -143,14 +119,8 @@
       "description": "Executive leadership guidance for strategic decision-making, organizational development, and...",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": [
-        "Product"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Product"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "MIT",
@@ -182,14 +152,8 @@
       "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter...",
       "category": "Code Quality",
       "difficulty": "introductory",
-      "tags": [
-        "Code Quality"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Code Quality"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Complete terms in LICENSE.txt",
@@ -214,14 +178,8 @@
       "description": "Create beautiful visual art in .png and .pdf documents using design philosophy.",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": [
-        "Product"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Product"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Complete terms in LICENSE.txt",
@@ -246,14 +204,8 @@
       "description": "A set of resources to help me write all kinds of internal communications, using the formats that...",
       "category": "CI CD Pipeline",
       "difficulty": "introductory",
-      "tags": [
-        "CI CD Pipeline"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["CI CD Pipeline"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Complete terms in LICENSE.txt",
@@ -284,14 +236,8 @@
       "description": "Use when starting any conversation - establishes mandatory workflows for finding and using...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": [
-        "AI Engineering"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["AI Engineering"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -316,14 +262,8 @@
       "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback...",
       "category": "CI CD Pipeline",
       "difficulty": "introductory",
-      "tags": [
-        "CI CD Pipeline"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["CI CD Pipeline"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -348,14 +288,8 @@
       "description": "Comprehensive code review skill for TypeScript, JavaScript, Python, Swift, Kotlin, Go.",
       "category": "Code Quality",
       "difficulty": "introductory",
-      "tags": [
-        "Code Quality"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Code Quality"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -388,14 +322,8 @@
       "description": "Use when tests have race conditions, timing dependencies, or inconsistent pass/fail behavior -...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": [
-        "AI Engineering"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["AI Engineering"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -420,14 +348,8 @@
       "description": "Create SEO-optimized marketing content with consistent brand voice.",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": [
-        "Product"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Product"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "MIT",
@@ -460,14 +382,8 @@
       "description": "Technical leadership guidance for engineering teams, architecture decisions, and technology...",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": [
-        "Product"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Product"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "MIT",
@@ -499,14 +415,8 @@
       "description": "Use when invalid data causes failures deep in execution, requiring validation at multiple system...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": [
-        "AI Engineering"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["AI Engineering"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -531,14 +441,8 @@
       "description": "Use when facing 3+ independent failures that can be investigated without shared state or...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": [
-        "AI Engineering"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["AI Engineering"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -563,14 +467,8 @@
       "description": "\"Comprehensive document creation, editing, and analysis with support for tracked changes,...",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": [
-        "Product"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Product"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Proprietary. LICENSE.txt has complete terms",
@@ -607,14 +505,8 @@
       "description": "Use when partner provides a complete implementation plan to execute in controlled batches with...",
       "category": "Code Quality",
       "difficulty": "introductory",
-      "tags": [
-        "Code Quality"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Code Quality"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -639,14 +531,8 @@
       "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the...",
       "category": "Testing",
       "difficulty": "introductory",
-      "tags": [
-        "Testing"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Testing"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -671,14 +557,8 @@
       "description": "Replace with description of the skill and when Claude should use it.",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": [
-        "Product"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Product"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -703,14 +583,8 @@
       "description": "Multi-channel demand generation, paid media optimization, SEO strategy, and partnership programs...",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": [
-        "Product"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Product"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "MIT",
@@ -738,14 +612,8 @@
       "description": "Product marketing, positioning, GTM strategy, and competitive intelligence.",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": [
-        "Product"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Product"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "MIT",
@@ -770,14 +638,8 @@
       "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": [
-        "AI Engineering"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["AI Engineering"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Complete terms in LICENSE.txt",
@@ -811,14 +673,8 @@
       "description": "Comprehensive PDF manipulation toolkit for extracting text and tables, creating new PDFs,...",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": [
-        "Product"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Product"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Proprietary. LICENSE.txt has complete terms",
@@ -855,14 +711,8 @@
       "description": "\"Presentation creation, editing, and analysis. When Claude needs to work with presentations...",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": [
-        "Product"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Product"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Proprietary. LICENSE.txt has complete terms",
@@ -896,14 +746,8 @@
       "description": "Comprehensive toolkit for product managers including RICE prioritization, customer interview...",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": [
-        "Product"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Product"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -933,14 +777,8 @@
       "description": "Strategic product leadership toolkit for Head of Product including OKR cascade generation, market...",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": [
-        "Product"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Product"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -968,14 +806,8 @@
       "description": "Use when completing tasks, implementing major features, or before merging to verify work meets...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": [
-        "AI Engineering"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["AI Engineering"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -991,9 +823,7 @@
         "metadata": "generated/obra/superpowers/requesting-code-review/metadata.json",
         "chatmode": "generated/obra/superpowers/requesting-code-review/requesting-code-review.chatmode.md"
       },
-      "supportingFiles": [
-        "generated/obra/superpowers/.requesting-code-review/code-reviewer.md"
-      ],
+      "supportingFiles": ["generated/obra/superpowers/.requesting-code-review/code-reviewer.md"],
       "slug": "generated/obra/superpowers/requesting-code-review"
     },
     {
@@ -1003,14 +833,8 @@
       "description": "\"Comprehensive spreadsheet creation, editing, and analysis with support for formulas, formatting,...",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": [
-        "Product"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Product"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Proprietary. LICENSE.txt has complete terms",
@@ -1035,14 +859,8 @@
       "description": "Use when errors occur deep in execution and you need to trace back to find the original trigger -...",
       "category": "CI CD Pipeline",
       "difficulty": "introductory",
-      "tags": [
-        "CI CD Pipeline"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["CI CD Pipeline"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1067,14 +885,8 @@
       "description": "Comprehensive software architecture skill for designing scalable, maintainable systems using...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": [
-        "AI Engineering"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["AI Engineering"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1107,14 +919,8 @@
       "description": "Comprehensive backend development skill for building scalable backend systems using NodeJS,...",
       "category": "Code Quality",
       "difficulty": "introductory",
-      "tags": [
-        "Code Quality"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Code Quality"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1147,14 +953,8 @@
       "description": "Senior CAPA Officer specialist for managing Corrective and Preventive Actions within Quality...",
       "category": "CI CD Pipeline",
       "difficulty": "introductory",
-      "tags": [
-        "CI CD Pipeline"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["CI CD Pipeline"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1179,14 +979,8 @@
       "description": "World-class computer vision skill for image/video processing, object detection, segmentation, and...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": [
-        "AI Engineering"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["AI Engineering"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1219,14 +1013,8 @@
       "description": "World-class data engineering skill for building scalable data pipelines, ETL/ELT systems, and...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": [
-        "AI Engineering"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["AI Engineering"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1259,14 +1047,8 @@
       "description": "World-class data science skill for statistical modeling, experimentation, causal inference, and...",
       "category": "Testing",
       "difficulty": "introductory",
-      "tags": [
-        "Testing"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Testing"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1299,14 +1081,8 @@
       "description": "Comprehensive DevOps skill for CI/CD, infrastructure automation, containerization, and cloud...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": [
-        "AI Engineering"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["AI Engineering"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1339,14 +1115,8 @@
       "description": "Senior FDA consultant and specialist for medical device companies including HIPAA compliance and...",
       "category": "CI CD Pipeline",
       "difficulty": "introductory",
-      "tags": [
-        "CI CD Pipeline"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["CI CD Pipeline"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1371,14 +1141,8 @@
       "description": "Comprehensive frontend development skill for building modern, performant web applications using...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": [
-        "AI Engineering"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["AI Engineering"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1411,14 +1175,8 @@
       "description": "Comprehensive fullstack development skill for building complete web applications with React,...",
       "category": "Code Quality",
       "difficulty": "introductory",
-      "tags": [
-        "Code Quality"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Code Quality"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1451,14 +1209,8 @@
       "description": "Senior GDPR/DSGVO expert and internal/external auditor for data protection compliance.",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": [
-        "Product"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Product"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1483,14 +1235,8 @@
       "description": "Senior Information Security Manager specializing in ISO 27001 and ISO 27002 implementation for...",
       "category": "CI CD Pipeline",
       "difficulty": "introductory",
-      "tags": [
-        "CI CD Pipeline"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["CI CD Pipeline"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1515,14 +1261,8 @@
       "description": "Senior ISMS Audit Expert for internal and external information security management system...",
       "category": "Testing",
       "difficulty": "introductory",
-      "tags": [
-        "Testing"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Testing"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1547,14 +1287,8 @@
       "description": "EU MDR 2017/745 regulation specialist and consultant for medical device requirement management.",
       "category": "CI CD Pipeline",
       "difficulty": "introductory",
-      "tags": [
-        "CI CD Pipeline"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["CI CD Pipeline"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1579,14 +1313,8 @@
       "description": "World-class ML engineering skill for productionizing ML models, MLOps, and building scalable ML...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": [
-        "AI Engineering"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["AI Engineering"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1619,14 +1347,8 @@
       "description": "World-class prompt engineering skill for LLM optimization, prompt patterns, structured outputs,...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": [
-        "AI Engineering"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["AI Engineering"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1659,14 +1381,8 @@
       "description": "Comprehensive QA and testing skill for quality assurance, test automation, and testing strategies...",
       "category": "Testing",
       "difficulty": "introductory",
-      "tags": [
-        "Testing"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Testing"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1699,14 +1415,8 @@
       "description": "Senior QMS Audit Expert for internal and external quality management system auditing.",
       "category": "Code Quality",
       "difficulty": "introductory",
-      "tags": [
-        "Code Quality"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Code Quality"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1731,14 +1441,8 @@
       "description": "Senior Quality Documentation Manager for comprehensive documentation control and regulatory...",
       "category": "Code Quality",
       "difficulty": "introductory",
-      "tags": [
-        "Code Quality"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Code Quality"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1763,14 +1467,8 @@
       "description": "ISO 13485 Quality Management System specialist for medical device companies.",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": [
-        "AI Engineering"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["AI Engineering"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1795,14 +1493,8 @@
       "description": "Senior Quality Manager Responsible Person (QMR) for HealthTech and MedTech companies.",
       "category": "Code Quality",
       "difficulty": "introductory",
-      "tags": [
-        "Code Quality"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Code Quality"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1827,14 +1519,8 @@
       "description": "Senior Regulatory Affairs Manager expertise for HealthTech and MedTech companies.",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": [
-        "AI Engineering"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["AI Engineering"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1864,14 +1550,8 @@
       "description": "Senior Risk Management specialist for medical device companies implementing ISO 14971 risk...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": [
-        "AI Engineering"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["AI Engineering"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1896,14 +1576,8 @@
       "description": "Comprehensive SecOps skill for application security, vulnerability management, compliance, and...",
       "category": "Code Quality",
       "difficulty": "introductory",
-      "tags": [
-        "Code Quality"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Code Quality"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1936,14 +1610,8 @@
       "description": "Comprehensive security engineering skill for application security, penetration testing, security...",
       "category": "Testing",
       "difficulty": "introductory",
-      "tags": [
-        "Testing"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Testing"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1976,14 +1644,8 @@
       "description": "Use when you've developed a broadly useful skill and want to contribute it upstream via pull...",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": [
-        "Product"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Product"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -2008,14 +1670,8 @@
       "description": "Guide for creating effective skills. This skill should be used when users want to create a new...",
       "category": "CI CD Pipeline",
       "difficulty": "introductory",
-      "tags": [
-        "CI CD Pipeline"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["CI CD Pipeline"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Complete terms in LICENSE.txt",
@@ -2044,14 +1700,8 @@
       "description": "Toolkit for creating animated GIFs optimized for Slack, with validators for size constraints and...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": [
-        "AI Engineering"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["AI Engineering"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Complete terms in LICENSE.txt",
@@ -2067,9 +1717,7 @@
         "metadata": "generated/anthropics/skills/slack-gif-creator/metadata.json",
         "chatmode": "generated/anthropics/skills/slack-gif-creator/slack-gif-creator.chatmode.md"
       },
-      "supportingFiles": [
-        "generated/anthropics/skills/.slack-gif-creator/requirements.txt"
-      ],
+      "supportingFiles": ["generated/anthropics/skills/.slack-gif-creator/requirements.txt"],
       "slug": "generated/anthropics/skills/slack-gif-creator"
     },
     {
@@ -2079,14 +1727,8 @@
       "description": "Use when executing implementation plans with independent tasks in the current session -...",
       "category": "Code Quality",
       "difficulty": "introductory",
-      "tags": [
-        "Code Quality"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Code Quality"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -2111,14 +1753,8 @@
       "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes -...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": [
-        "AI Engineering"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["AI Engineering"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -2150,14 +1786,8 @@
       "description": "Use when implementing any feature or bugfix, before writing implementation code - write the test...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": [
-        "AI Engineering"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["AI Engineering"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -2182,14 +1812,8 @@
       "description": "Use when writing or changing tests, adding mocks, or tempted to add test-only methods to...",
       "category": "Testing",
       "difficulty": "introductory",
-      "tags": [
-        "Testing"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Testing"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -2214,14 +1838,8 @@
       "description": "Use when creating or editing skills, before deployment, to verify they work under pressure and...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": [
-        "AI Engineering"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["AI Engineering"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -2249,14 +1867,8 @@
       "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": [
-        "AI Engineering"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["AI Engineering"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Complete terms in LICENSE.txt",
@@ -2281,14 +1893,8 @@
       "description": "UI design system toolkit for Senior UI Designer including design token generation, component...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": [
-        "AI Engineering"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["AI Engineering"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -2316,14 +1922,8 @@
       "description": "Use when starting feature work that needs isolation from current workspace or before executing...",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": [
-        "Product"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Product"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -2348,14 +1948,8 @@
       "description": "UX research and design toolkit for Senior UX Designer/Researcher including data-driven persona...",
       "category": "Testing",
       "difficulty": "introductory",
-      "tags": [
-        "Testing"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Testing"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -2383,14 +1977,8 @@
       "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs -...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": [
-        "AI Engineering"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["AI Engineering"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -2415,14 +2003,8 @@
       "description": "Toolkit for interacting with and testing local web applications using Playwright.",
       "category": "Testing",
       "difficulty": "introductory",
-      "tags": [
-        "Testing"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["Testing"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Complete terms in LICENSE.txt",
@@ -2453,14 +2035,8 @@
       "description": "Use when design is complete and you need detailed implementation tasks for engineers with zero...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": [
-        "AI Engineering"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["AI Engineering"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -2485,14 +2061,8 @@
       "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": [
-        "AI Engineering"
-      ],
-      "tools": [
-        "edit/editFile",
-        "search",
-        "runCommands"
-      ],
+      "tags": ["AI Engineering"],
+      "tools": ["edit/editFile", "search", "runCommands"],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",

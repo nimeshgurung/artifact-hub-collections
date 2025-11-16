@@ -143,9 +143,14 @@ async function discoverSupportingFiles(
     }
   };
 
-  const directoriesToScan = [
-    { path: chatmodeDir, mode: 'inline' as const },
-    { path: siblingHiddenDir, mode: 'hidden' as const },
+  interface DirectoryScanTarget {
+    readonly path: string;
+    readonly mode: 'inline' | 'hidden';
+  }
+
+  const directoriesToScan: readonly DirectoryScanTarget[] = [
+    { path: chatmodeDir, mode: 'inline' },
+    { path: siblingHiddenDir, mode: 'hidden' },
   ];
 
   for (const directory of directoriesToScan) {
@@ -214,4 +219,3 @@ async function collectFilesRecursively(dir: string, root: string): Promise<strin
 function toPosix(path: string): string {
   return path.replace(/\\/gu, '/');
 }
-
