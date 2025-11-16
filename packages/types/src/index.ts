@@ -113,4 +113,3 @@ export interface ChatmodeMetadata {
   readonly updatedAt: string;
   readonly handoffs?: ChatmodeHandoff[] | undefined;
 }
-

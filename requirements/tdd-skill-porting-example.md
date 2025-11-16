@@ -27,16 +27,19 @@ description: When implementing features or writing code, always follow test-driv
 When implementing ANY feature or writing ANY code:
 
 ### RED Phase (Test First)
+
 1. Write a failing test that captures the desired behavior
 2. Run the test and confirm it fails for the right reason
 3. Do NOT implement ANY functionality yet
 
 ### GREEN Phase (Make It Pass)
+
 1. Write the minimal code needed to make the test pass
 2. Run the test and confirm it passes
 3. Do NOT add extra features or optimize yet
 
 ### REFACTOR Phase (Improve)
+
 1. Clean up the implementation
 2. Keep all tests passing
 3. Remove duplication
@@ -53,14 +56,17 @@ When implementing ANY feature or writing ANY code:
 ## Common Failures
 
 ❌ **Writing implementation first**
+
 - "I'll just quickly implement this..."
 - NO. Tests first, always.
 
 ❌ **Skipping the red phase**
+
 - "The test would obviously fail..."
 - NO. Run it and confirm.
 
 ❌ **Over-implementing**
+
 - "While I'm here, I'll also add..."
 - NO. Minimal code only.
 
@@ -100,29 +106,14 @@ skills/test-driven-development/
   "author": "Adapted from obra/superpowers",
   "license": "MIT",
   "category": "development-workflow",
-  
+
   "triggers": {
     "keywords": {
-      "strong": [
-        "TDD",
-        "test first",
-        "test driven",
-        "red green refactor",
-        "write tests first"
-      ],
-      "medium": [
-        "implement feature",
-        "add functionality",
-        "create component",
-        "build module"
-      ],
-      "weak": [
-        "write code",
-        "add code",
-        "implement"
-      ]
+      "strong": ["TDD", "test first", "test driven", "red green refactor", "write tests first"],
+      "medium": ["implement feature", "add functionality", "create component", "build module"],
+      "weak": ["write code", "add code", "implement"]
     },
-    
+
     "patterns": [
       {
         "regex": "implement\\s+(?:a\\s+)?(?:new\\s+)?(?:feature|functionality|component|module)",
@@ -137,7 +128,7 @@ skills/test-driven-development/
         "weight": "low"
       }
     ],
-    
+
     "contexts": {
       "workspace_has_tests": {
         "description": "Workspace contains test files",
@@ -151,41 +142,26 @@ skills/test-driven-development/
         ],
         "weight": "medium"
       },
-      
+
       "editing_implementation": {
         "description": "User is editing implementation code (not test code)",
-        "exclude_patterns": [
-          "**/*.test.*",
-          "**/*.spec.*",
-          "**/*_test.*"
-        ],
+        "exclude_patterns": ["**/*.test.*", "**/*.spec.*", "**/*_test.*"],
         "weight": "high"
       },
-      
+
       "feature_branch": {
         "description": "On a feature branch",
-        "git_branch_patterns": [
-          "feature/*",
-          "feat/*"
-        ],
+        "git_branch_patterns": ["feature/*", "feat/*"],
         "weight": "low"
       }
     },
-    
+
     "auto_activate": {
-      "when": [
-        "before_code_generation",
-        "on_file_create",
-        "on_method_implementation"
-      ],
-      "unless": [
-        "in_test_file",
-        "refactoring_only",
-        "documentation_only"
-      ]
+      "when": ["before_code_generation", "on_file_create", "on_method_implementation"],
+      "unless": ["in_test_file", "refactoring_only", "documentation_only"]
     }
   },
-  
+
   "config": {
     "enforcement_level": "strict",
     "mandatory": true,
@@ -195,29 +171,17 @@ skills/test-driven-development/
     "progressive_disclosure": true,
     "remember_phase": true
   },
-  
+
   "dependencies": {
-    "vscode_apis": [
-      "testing",
-      "terminal", 
-      "workspace",
-      "commands",
-      "window"
-    ],
+    "vscode_apis": ["testing", "terminal", "workspace", "commands", "window"],
     "min_vscode_version": "1.80.0",
-    "optional_extensions": [
-      "ms-vscode.test-adapter-converter"
-    ]
+    "optional_extensions": ["ms-vscode.test-adapter-converter"]
   },
-  
+
   "integrations": {
     "vscode_testing": {
       "enabled": true,
-      "actions": [
-        "run_tests",
-        "debug_tests",
-        "watch_tests"
-      ]
+      "actions": ["run_tests", "debug_tests", "watch_tests"]
     },
     "terminal": {
       "enabled": true,
@@ -229,7 +193,7 @@ skills/test-driven-development/
       "commit_template": "test: {message}"
     }
   },
-  
+
   "workflow": {
     "phases": {
       "RED": {
@@ -254,13 +218,13 @@ skills/test-driven-development/
         "next_phase_condition": "user_satisfied"
       }
     },
-    
+
     "phase_transitions": {
       "strict_ordering": true,
       "skip_allowed": ["REFACTOR"],
       "repeat_allowed": true
     },
-    
+
     "quality_gates": [
       {
         "name": "test_exists",
@@ -294,7 +258,7 @@ skills/test-driven-development/
       }
     ]
   },
-  
+
   "language_support": {
     "typescript": {
       "test_frameworks": ["jest", "vitest", "mocha"],
@@ -337,7 +301,7 @@ skills/test-driven-development/
       }
     }
   },
-  
+
   "telemetry": {
     "track_events": [
       "skill_triggered",
@@ -347,11 +311,7 @@ skills/test-driven-development/
       "test_run",
       "implementation_before_test_blocked"
     ],
-    "track_metrics": [
-      "tdd_cycle_time",
-      "tests_per_feature",
-      "refactor_frequency"
-    ]
+    "track_metrics": ["tdd_cycle_time", "tests_per_feature", "refactor_frequency"]
   }
 }
 ```
@@ -372,6 +332,7 @@ This skill enforces the RED-GREEN-REFACTOR cycle for all feature implementation.
 **Goal**: Create a test that defines the desired behavior
 
 **Steps**:
+
 1. **Understand the requirement**
    - What behavior needs to be implemented?
    - What are the inputs and expected outputs?
@@ -394,6 +355,7 @@ This skill enforces the RED-GREEN-REFACTOR cycle for all feature implementation.
    - Review the test for clarity
 
 **Example prompts to Copilot**:
+
 - "I need to implement a shopping cart. Let's start with TDD - write a failing test for adding items."
 - "Write a test for the email validator that checks for valid format."
 - "Create a test that verifies the API returns 404 for missing resources."
@@ -403,6 +365,7 @@ This skill enforces the RED-GREEN-REFACTOR cycle for all feature implementation.
 **Goal**: Write minimal code to pass the test
 
 **Steps**:
+
 1. **Write minimal implementation**
    - Only write enough code to make THIS test pass
    - Resist the urge to add extra features
@@ -420,6 +383,7 @@ This skill enforces the RED-GREEN-REFACTOR cycle for all feature implementation.
    - Do NOT optimize yet
 
 **Example prompts to Copilot**:
+
 - "Now implement the minimal code to make this test pass."
 - "Write just enough code to turn this test green."
 - "What's the simplest implementation that satisfies this test?"
@@ -429,6 +393,7 @@ This skill enforces the RED-GREEN-REFACTOR cycle for all feature implementation.
 **Goal**: Improve code quality while keeping tests green
 
 **Steps**:
+
 1. **Identify improvements**
    - Look for duplication
    - Check for unclear names
@@ -450,6 +415,7 @@ This skill enforces the RED-GREEN-REFACTOR cycle for all feature implementation.
    - Ready for next feature
 
 **Example prompts to Copilot**:
+
 - "The tests pass. Now let's refactor to remove duplication."
 - "Improve the naming in this implementation while keeping tests green."
 - "Extract this complex logic into a helper method, verify tests still pass."
@@ -478,19 +444,25 @@ This skill enforces the RED-GREEN-REFACTOR cycle for all feature implementation.
 
 **Preferred method**: VS Code Testing API
 ```
+
 Copilot will use VS Code's built-in test runner when possible:
+
 - Shows tests in Test Explorer
 - Provides run/debug buttons
 - Displays results inline
+
 ```
 
 **Fallback**: Terminal commands
 ```
+
 When VS Code Testing API unavailable, Copilot will:
+
 - Run tests via terminal
 - Parse output for pass/fail
 - Display results in chat
-```
+
+````
 
 ### Workflow Integration
 
@@ -520,7 +492,7 @@ describe('ShoppingCart', () => {
   it('should add item to cart', () => {
     const cart = new ShoppingCart();
     cart.addItem({ id: 1, name: 'Widget', price: 9.99 });
-    
+
     expect(cart.getItemCount()).toBe(1);
     expect(cart.getTotal()).toBe(9.99);
   });
@@ -529,15 +501,15 @@ describe('ShoppingCart', () => {
 // GREEN: Minimal implementation
 class ShoppingCart {
   private items: Item[] = [];
-  
+
   addItem(item: Item): void {
     this.items.push(item);
   }
-  
+
   getItemCount(): number {
     return this.items.length;
   }
-  
+
   getTotal(): number {
     return this.items.reduce((sum, item) => sum + item.price, 0);
   }
@@ -546,24 +518,24 @@ class ShoppingCart {
 // REFACTOR: Improve (example)
 class ShoppingCart {
   private items: Item[] = [];
-  
+
   addItem(item: Item): void {
     this.items.push(item);
   }
-  
+
   get itemCount(): number {
     return this.items.length;
   }
-  
+
   get total(): number {
     return this.calculateTotal();
   }
-  
+
   private calculateTotal(): number {
     return this.items.reduce((sum, item) => sum + item.price, 0);
   }
 }
-```
+````
 
 ### Python (pytest)
 
@@ -572,7 +544,7 @@ class ShoppingCart {
 def test_add_item_to_cart():
     cart = ShoppingCart()
     cart.add_item({'id': 1, 'name': 'Widget', 'price': 9.99})
-    
+
     assert cart.item_count == 1
     assert cart.total == 9.99
 
@@ -580,14 +552,14 @@ def test_add_item_to_cart():
 class ShoppingCart:
     def __init__(self):
         self._items = []
-    
+
     def add_item(self, item):
         self._items.append(item)
-    
+
     @property
     def item_count(self):
         return len(self._items)
-    
+
     @property
     def total(self):
         return sum(item['price'] for item in self._items)
@@ -596,14 +568,14 @@ class ShoppingCart:
 class ShoppingCart:
     def __init__(self):
         self._items: List[Item] = []
-    
+
     def add_item(self, item: Item) -> None:
         self._items.append(item)
-    
+
     @property
     def item_count(self) -> int:
         return len(self._items)
-    
+
     @property
     def total(self) -> Decimal:
         return sum(
@@ -618,6 +590,7 @@ class ShoppingCart:
 **User**: "Create a shopping cart class with add/remove methods"
 
 **Copilot Response**:
+
 ```
 I need to follow TDD principles. Let me start by writing tests first.
 
@@ -627,7 +600,7 @@ First, I'll create a test file for the shopping cart:
 Now, let's run these tests to confirm they fail:
 [Runs tests, shows failure]
 
-Great! The tests fail as expected. Now I can implement the minimal code 
+Great! The tests fail as expected. Now I can implement the minimal code
 to make them pass. Should I proceed with the implementation?
 ```
 
@@ -636,8 +609,9 @@ to make them pass. Should I proceed with the implementation?
 **User**: "The test would obviously fail, just implement it"
 
 **Copilot Response**:
+
 ```
-I understand it seems obvious, but TDD requires us to actually run the 
+I understand it seems obvious, but TDD requires us to actually run the
 test and confirm it fails for the RIGHT reason. This catches:
 - Typos in test names
 - Wrong test setup
@@ -647,7 +621,7 @@ test and confirm it fails for the RIGHT reason. This catches:
 Let me run the test first to verify:
 [Runs test, shows specific failure]
 
-Perfect! It fails because ShoppingCart is not defined. Now I can 
+Perfect! It fails because ShoppingCart is not defined. Now I can
 implement it. This is the RED phase complete.
 ```
 
@@ -656,11 +630,12 @@ implement it. This is the RED phase complete.
 **User**: "While you're implementing add(), also add remove() and clear()"
 
 **Copilot Response**:
+
 ```
-I should only implement what's needed to pass the current tests. 
+I should only implement what's needed to pass the current tests.
 This is the GREEN phase - minimal implementation only.
 
-Current test only requires add() functionality, so I'll implement 
+Current test only requires add() functionality, so I'll implement
 just that. After these tests pass, we can:
 
 1. Write tests for remove()
@@ -668,13 +643,14 @@ just that. After these tests pass, we can:
 3. Write tests for clear()
 4. Implement clear()
 
-This keeps the feedback loop tight and ensures each feature is 
+This keeps the feedback loop tight and ensures each feature is
 properly tested. Shall I proceed with just add() for now?
 ```
 
 ## Metrics & Feedback
 
 The skill tracks:
+
 - TDD cycles completed
 - Tests written per feature
 - Phase transitions
@@ -682,6 +658,7 @@ The skill tracks:
 - Refactor frequency
 
 Use these metrics to:
+
 - Verify TDD discipline
 - Identify workflow friction
 - Optimize cycle time
@@ -704,6 +681,7 @@ Use these metrics to:
 ## Configuration Options
 
 You can customize:
+
 - Enforcement level (strict/moderate/advisory)
 - Auto-commit behavior
 - Test runner preferences
@@ -714,7 +692,8 @@ See skill.json for full configuration options.
 ---
 
 **Remember**: TDD is not about writing tests. It's about designing better code through the discipline of tests-first development.
-```
+
+````
 
 ### examples/typescript.md
 
@@ -736,11 +715,12 @@ describe('formatCurrency', () => {
     expect(formatCurrency(42.50)).toBe('$42.50');
   });
 });
-```
+````
 
 Run test: ❌ FAILS (formatCurrency not defined)
 
 ### GREEN Phase
+
 ```typescript
 // formatCurrency.ts
 export function formatCurrency(amount: number): string {
@@ -751,16 +731,17 @@ export function formatCurrency(amount: number): string {
 Run test: ✅ PASSES
 
 ### REFACTOR Phase
+
 ```typescript
 // formatCurrency.ts (improved)
 export function formatCurrency(amount: number): string {
   if (!Number.isFinite(amount)) {
     throw new Error('Amount must be a finite number');
   }
-  
+
   return new Intl.NumberFormat('en-US', {
     style: 'currency',
-    currency: 'USD'
+    currency: 'USD',
   }).format(amount);
 }
 
@@ -777,24 +758,26 @@ it('should throw on Infinity', () => {
 ## Example 2: Class with Dependencies
 
 ### Requirement
+
 Create a UserService that validates user emails.
 
 ### RED Phase
+
 ```typescript
 // __tests__/UserService.test.ts
 import { UserService } from '../UserService';
 
 describe('UserService', () => {
   let service: UserService;
-  
+
   beforeEach(() => {
     service = new UserService();
   });
-  
+
   it('should accept valid email addresses', () => {
     expect(service.validateEmail('user@example.com')).toBe(true);
   });
-  
+
   it('should reject email without @', () => {
     expect(service.validateEmail('userexample.com')).toBe(false);
   });
@@ -804,6 +787,7 @@ describe('UserService', () => {
 Run tests: ❌ FAILS (UserService not defined)
 
 ### GREEN Phase
+
 ```typescript
 // UserService.ts
 export class UserService {
@@ -816,16 +800,17 @@ export class UserService {
 Run tests: ✅ PASSES
 
 ### REFACTOR Phase
+
 ```typescript
 // UserService.ts (improved)
 export class UserService {
   private readonly emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-  
+
   validateEmail(email: string): boolean {
     if (typeof email !== 'string') {
       return false;
     }
-    
+
     return this.emailRegex.test(email);
   }
 }
@@ -833,15 +818,15 @@ export class UserService {
 // Add more comprehensive tests
 describe('UserService', () => {
   // ... previous tests ...
-  
+
   it('should reject email without domain', () => {
     expect(service.validateEmail('user@')).toBe(false);
   });
-  
+
   it('should reject empty string', () => {
     expect(service.validateEmail('')).toBe(false);
   });
-  
+
   it('should handle null gracefully', () => {
     expect(service.validateEmail(null as any)).toBe(false);
   });
@@ -851,9 +836,11 @@ describe('UserService', () => {
 ## Example 3: Async Operations
 
 ### Requirement
+
 Create a function that fetches user data from an API.
 
 ### RED Phase
+
 ```typescript
 // __tests__/fetchUser.test.ts
 import { fetchUser } from '../fetchUser';
@@ -864,9 +851,9 @@ const server = setupServer(
   http.get('/api/users/:id', ({ params }) => {
     return HttpResponse.json({
       id: params.id,
-      name: 'Test User'
+      name: 'Test User',
     });
-  })
+  }),
 );
 
 beforeAll(() => server.listen());
@@ -876,10 +863,10 @@ afterAll(() => server.close());
 describe('fetchUser', () => {
   it('should fetch user by ID', async () => {
     const user = await fetchUser('123');
-    
+
     expect(user).toEqual({
       id: '123',
-      name: 'Test User'
+      name: 'Test User',
     });
   });
 });
@@ -888,6 +875,7 @@ describe('fetchUser', () => {
 Run test: ❌ FAILS (fetchUser not defined)
 
 ### GREEN Phase
+
 ```typescript
 // fetchUser.ts
 export async function fetchUser(id: string) {
@@ -899,6 +887,7 @@ export async function fetchUser(id: string) {
 Run test: ✅ PASSES
 
 ### REFACTOR Phase
+
 ```typescript
 // fetchUser.ts (improved)
 interface User {
@@ -910,13 +899,13 @@ export async function fetchUser(id: string): Promise<User> {
   if (!id) {
     throw new Error('User ID is required');
   }
-  
+
   const response = await fetch(`/api/users/${id}`);
-  
+
   if (!response.ok) {
     throw new Error(`Failed to fetch user: ${response.statusText}`);
   }
-  
+
   return response.json();
 }
 
@@ -929,12 +918,13 @@ it('should throw when API returns 404', async () => {
   server.use(
     http.get('/api/users/:id', () => {
       return new HttpResponse(null, { status: 404 });
-    })
+    }),
   );
-  
+
   await expect(fetchUser('999')).rejects.toThrow('Failed to fetch user');
 });
 ```
+
 ```
 
 ## Key Adaptations Explained
@@ -1022,7 +1012,8 @@ it('should throw when API returns 404', async () => {
 
 **Copilot** (TDD skill activates):
 ```
-I'll help you implement user authentication using TDD. Let's start with 
+
+I'll help you implement user authentication using TDD. Let's start with
 the RED phase.
 
 First, let's write a failing test for the authentication function:
@@ -1039,8 +1030,9 @@ Let me create the test file and run it to confirm it fails:
 
 Perfect! That's our RED phase complete. The test fails for the right reason.
 
-Now, should I proceed to the GREEN phase and implement the minimal code 
+Now, should I proceed to the GREEN phase and implement the minimal code
 to make this test pass?
+
 ```
 
 ### Example 2: User Tries to Skip
@@ -1049,12 +1041,14 @@ to make this test pass?
 
 **Copilot** (TDD skill enforces discipline):
 ```
-I understand you want to move quickly, but this project is configured 
+
+I understand you want to move quickly, but this project is configured
 to require TDD (test-driven-development skill is set to "mandatory": true).
 
 Writing tests first actually speeds up development because:
+
 1. Clear specification before coding
-2. Immediate feedback when something breaks  
+2. Immediate feedback when something breaks
 3. Confidence to refactor later
 4. Documentation of behavior
 
@@ -1062,8 +1056,9 @@ It only takes a few extra minutes. Let me write a simple test first:
 
 [Shows minimal test]
 
-Then we can implement quickly. This will save debugging time later. 
+Then we can implement quickly. This will save debugging time later.
 Shall I proceed with the test?
+
 ```
 
 ### Example 3: Test Already Exists
@@ -1072,6 +1067,7 @@ Shall I proceed with the test?
 
 **Copilot** (TDD skill adapts):
 ```
+
 Great! I can see the test already exists. Let me run it first to confirm
 it's failing (RED phase):
 
@@ -1079,7 +1075,7 @@ it's failing (RED phase):
 
 ✗ Test failed: login is not defined
 
-Perfect! Now I'll implement the minimal code to make this test pass 
+Perfect! Now I'll implement the minimal code to make this test pass
 (GREEN phase):
 
 [Shows implementation]
@@ -1091,9 +1087,11 @@ Let me run the test again:
 ✓ Test passed!
 
 All tests passing! Now would you like me to:
+
 1. Move to REFACTOR phase to improve the code quality
 2. Add more test cases for edge conditions
 3. Move on to the next feature
+
 ```
 
 ## Success Metrics
@@ -1118,3 +1116,4 @@ After porting this skill, track:
 ---
 
 **This example demonstrates**: The level of adaptation needed to port from Claude to Copilot while preserving the core value and improving the integration with the target environment.
+```

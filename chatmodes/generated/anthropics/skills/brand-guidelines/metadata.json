@@ -4,15 +4,9 @@
   "summary": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel.",
   "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit...",
   "category": "Product",
-  "tags": [
-    "Product"
-  ],
+  "tags": ["Product"],
   "difficulty": "introductory",
-  "tools": [
-    "edit/editFile",
-    "search",
-    "runCommands"
-  ],
+  "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "Complete terms in LICENSE.txt",

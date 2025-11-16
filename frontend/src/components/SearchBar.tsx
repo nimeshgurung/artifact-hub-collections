@@ -8,7 +8,12 @@ interface SearchBarProps {
   readonly onClear: () => void;
 }
 
-export function SearchBar({ query, totalResults, onQueryChange, onClear }: SearchBarProps): ReactElement {
+export function SearchBar({
+  query,
+  totalResults,
+  onQueryChange,
+  onClear,
+}: SearchBarProps): ReactElement {
   const inputRef = useRef<HTMLInputElement | null>(null);
 
   useEffect(() => {
@@ -71,4 +76,3 @@ export function SearchBar({ query, totalResults, onQueryChange, onClear }: Searc
     </section>
   );
 }
-

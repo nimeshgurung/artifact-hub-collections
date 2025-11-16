@@ -5,8 +5,7 @@ export default defineConfig({
     environment: 'node',
     include: ['tests/**/*.spec.ts'],
     coverage: {
-      reporter: ['text', 'json-summary']
-    }
-  }
+      reporter: ['text', 'json-summary'],
+    },
+  },
 });
-

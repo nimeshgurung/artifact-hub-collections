@@ -8,6 +8,7 @@
 ## Executive Summary
 
 Create a GitLab repository that:
+
 1. Converts Claude skills → Copilot chatmode prompts
 2. Provides structured skill storage with metadata
 3. Deploys interactive documentation via GitLab Pages
@@ -101,6 +102,7 @@ copilot-skills-library/
 ### 1.1 Initialize GitLab Repository
 
 **Tasks**:
+
 ```bash
 # Create repository
 gitlab project create copilot-skills-library \
@@ -118,6 +120,7 @@ git remote add origin git@gitlab.com:username/copilot-skills-library.git
 ```
 
 **Deliverables**:
+
 - [ ] GitLab project created
 - [ ] Branch protection rules configured
 - [ ] Pages enabled
@@ -131,6 +134,7 @@ git remote add origin git@gitlab.com:username/copilot-skills-library.git
 
 ```markdown
 # README.md structure
+
 - Project overview
 - Quick start guide
 - Available skills catalog
@@ -141,6 +145,7 @@ git remote add origin git@gitlab.com:username/copilot-skills-library.git
 
 ```markdown
 # CONTRIBUTING.md
+
 - How to add new skills
 - Skill format requirements
 - Testing requirements
@@ -149,6 +154,7 @@ git remote add origin git@gitlab.com:username/copilot-skills-library.git
 ```
 
 **Deliverables**:
+
 - [ ] README.md
 - [ ] CONTRIBUTING.md
 - [ ] LICENSE
@@ -158,6 +164,7 @@ git remote add origin git@gitlab.com:username/copilot-skills-library.git
 ### 1.3 Directory Structure
 
 **Create all directories**:
+
 ```bash
 mkdir -p skills/{development-workflow,git-workflow,testing,collaboration,meta}
 mkdir -p tools/{converter,indexer,stats}/{src,tests}
@@ -168,6 +175,7 @@ mkdir -p website/src/{styles,scripts,components,data}
 ```
 
 **Deliverables**:
+
 - [ ] Complete directory structure
 - [ ] Placeholder README.md in each category
 - [ ] .gitkeep files where needed
@@ -192,49 +200,49 @@ interface CopilotSkill {
 }
 
 interface SkillMetadata {
-  id: string;                    // e.g., "test-driven-development"
-  name: string;                  // Human-readable name
-  version: string;               // Semantic version
-  category: string;              // e.g., "development-workflow"
-  tags: string[];                // Searchable tags
+  id: string; // e.g., "test-driven-development"
+  name: string; // Human-readable name
+  version: string; // Semantic version
+  category: string; // e.g., "development-workflow"
+  tags: string[]; // Searchable tags
   author: {
     name: string;
     url?: string;
-    originalSource?: string;     // Link to Claude skill
+    originalSource?: string; // Link to Claude skill
   };
   license: string;
   description: {
-    short: string;               // One-liner
-    long: string;                // Detailed description
+    short: string; // One-liner
+    long: string; // Detailed description
   };
   copilotConfig: {
     triggers: TriggerConfig;
-    priority: number;            // 0-100
-    scope: string[];             // "workspace" | "file" | "selection"
+    priority: number; // 0-100
+    scope: string[]; // "workspace" | "file" | "selection"
   };
   requirements: {
-    languages?: string[];        // Supported languages
-    frameworks?: string[];       // Required frameworks
+    languages?: string[]; // Supported languages
+    frameworks?: string[]; // Required frameworks
     vscodeExtensions?: string[]; // Recommended extensions
   };
   stats: {
-    portability: number;         // 0-100
-    complexity: "low" | "medium" | "high";
-    estimatedValue: "low" | "medium" | "high";
+    portability: number; // 0-100
+    complexity: 'low' | 'medium' | 'high';
+    estimatedValue: 'low' | 'medium' | 'high';
   };
 }
 
 interface SkillPrompt {
-  system: string;                // System-level instructions
-  user: string;                  // User-facing prompt template
-  context?: string;              // Additional context
-  workflow?: WorkflowStep[];     // Step-by-step workflow
-  rules?: Rule[];                // Hard rules
-  examples?: string;             // Example conversations
+  system: string; // System-level instructions
+  user: string; // User-facing prompt template
+  context?: string; // Additional context
+  workflow?: WorkflowStep[]; // Step-by-step workflow
+  rules?: Rule[]; // Hard rules
+  examples?: string; // Example conversations
 }
 
 interface WorkflowStep {
-  phase: string;                 // e.g., "RED", "GREEN", "REFACTOR"
+  phase: string; // e.g., "RED", "GREEN", "REFACTOR"
   description: string;
   actions: string[];
   verification: string;
@@ -257,6 +265,7 @@ interface Template {
 ```
 
 **Deliverables**:
+
 - [ ] TypeScript type definitions
 - [ ] JSON schema for validation
 - [ ] Format documentation
@@ -274,16 +283,16 @@ export class ClaudeSkillParser {
    */
   async parse(skillPath: string): Promise<ClaudeSkill> {
     const content = await fs.readFile(skillPath, 'utf-8');
-    
+
     // Extract frontmatter
     const frontmatter = this.extractFrontmatter(content);
-    
+
     // Parse markdown body
     const sections = this.parseMarkdown(content);
-    
+
     // Extract resources
     const resources = await this.findResources(skillPath);
-    
+
     return {
       name: frontmatter.name,
       description: frontmatter.description,
@@ -293,23 +302,23 @@ export class ClaudeSkillParser {
       assets: resources.assets,
     };
   }
-  
+
   private extractFrontmatter(content: string): Frontmatter {
     const match = content.match(/^---\n([\s\S]*?)\n---/);
     if (!match) throw new Error('No frontmatter found');
-    
+
     return yaml.parse(match[1]);
   }
-  
+
   private parseMarkdown(content: string): Section[] {
     // Use markdown parser to extract sections
     const tokens = marked.lexer(content);
     return this.organizeSections(tokens);
   }
-  
+
   private async findResources(skillPath: string) {
     const dir = path.dirname(skillPath);
-    
+
     return {
       scripts: await this.findFiles(dir, 'scripts'),
       references: await this.findFiles(dir, 'references'),
@@ -320,6 +329,7 @@ export class ClaudeSkillParser {
 ```
 
 **Deliverables**:
+
 - [ ] Parser implementation
 - [ ] Unit tests
 - [ ] Example parsed outputs
@@ -343,19 +353,19 @@ export class CopilotPromptGenerator {
       templates: this.generateTemplates(claudeSkill),
     };
   }
-  
+
   private generateMetadata(skill: ClaudeSkill): SkillMetadata {
     return {
       id: skill.name,
       name: this.humanizeName(skill.name),
-      version: "1.0.0",
+      version: '1.0.0',
       category: this.inferCategory(skill),
       tags: this.extractTags(skill),
       author: {
-        name: "Ported from Claude Skills",
+        name: 'Ported from Claude Skills',
         originalSource: this.findOriginalSource(skill),
       },
-      license: "MIT",
+      license: 'MIT',
       description: {
         short: skill.description,
         long: this.extractLongDescription(skill),
@@ -365,7 +375,7 @@ export class CopilotPromptGenerator {
       stats: this.calculateStats(skill),
     };
   }
-  
+
   private generatePrompt(skill: ClaudeSkill): SkillPrompt {
     return {
       system: this.generateSystemPrompt(skill),
@@ -376,7 +386,7 @@ export class CopilotPromptGenerator {
       examples: this.formatExamples(skill),
     };
   }
-  
+
   private generateSystemPrompt(skill: ClaudeSkill): string {
     // Convert Claude instructions to Copilot system prompt
     return `
@@ -398,7 +408,7 @@ ${this.formatRules(skill)}
 ${this.formatIntegration(skill)}
     `.trim();
   }
-  
+
   private generateCopilotConfig(skill: ClaudeSkill): any {
     return {
       triggers: this.analyzeTriggers(skill),
@@ -406,17 +416,17 @@ ${this.formatIntegration(skill)}
       scope: this.inferScope(skill),
     };
   }
-  
+
   // Analyze Claude skill description to infer triggers
   private analyzeTriggers(skill: ClaudeSkill): TriggerConfig {
     const keywords = this.extractKeywords(skill.description);
     const patterns = this.inferPatterns(skill.body);
-    
+
     return {
       keywords: {
-        strong: keywords.filter(k => k.strength === 'strong'),
-        medium: keywords.filter(k => k.strength === 'medium'),
-        weak: keywords.filter(k => k.strength === 'weak'),
+        strong: keywords.filter((k) => k.strength === 'strong'),
+        medium: keywords.filter((k) => k.strength === 'medium'),
+        weak: keywords.filter((k) => k.strength === 'weak'),
       },
       patterns: patterns,
       contexts: this.inferContexts(skill),
@@ -426,6 +436,7 @@ ${this.formatIntegration(skill)}
 ```
 
 **Deliverables**:
+
 - [ ] Generator implementation
 - [ ] Conversion rules documentation
 - [ ] Quality tests
@@ -439,53 +450,53 @@ ${this.formatIntegration(skill)}
 
 export class SkillValidator {
   private schema: JSONSchema;
-  
+
   constructor() {
     this.schema = loadJsonSchema('skill-schema.json');
   }
-  
+
   /**
    * Validate skill structure and content
    */
   async validate(skill: CopilotSkill): Promise<ValidationResult> {
     const results: ValidationIssue[] = [];
-    
+
     // Schema validation
     results.push(...this.validateSchema(skill));
-    
+
     // Content validation
     results.push(...this.validateContent(skill));
-    
+
     // Metadata validation
     results.push(...this.validateMetadata(skill));
-    
+
     // Prompt validation
     results.push(...this.validatePrompt(skill));
-    
+
     return {
-      valid: results.filter(r => r.severity === 'error').length === 0,
+      valid: results.filter((r) => r.severity === 'error').length === 0,
       issues: results,
     };
   }
-  
+
   private validateSchema(skill: CopilotSkill): ValidationIssue[] {
     const validator = new Ajv();
     const valid = validator.validate(this.schema, skill);
-    
+
     if (!valid) {
-      return validator.errors.map(e => ({
+      return validator.errors.map((e) => ({
         severity: 'error',
         message: e.message,
         path: e.instancePath,
       }));
     }
-    
+
     return [];
   }
-  
+
   private validateContent(skill: CopilotSkill): ValidationIssue[] {
     const issues: ValidationIssue[] = [];
-    
+
     // Check prompt length
     if (skill.prompt.system.length > 10000) {
       issues.push({
@@ -494,7 +505,7 @@ export class SkillValidator {
         path: '/prompt/system',
       });
     }
-    
+
     // Check for placeholders
     if (skill.prompt.system.includes('TODO')) {
       issues.push({
@@ -503,7 +514,7 @@ export class SkillValidator {
         path: '/prompt/system',
       });
     }
-    
+
     // Check examples
     if (skill.examples && skill.examples.length === 0) {
       issues.push({
@@ -512,13 +523,14 @@ export class SkillValidator {
         path: '/examples',
       });
     }
-    
+
     return issues;
   }
 }
 ```
 
 **Deliverables**:
+
 - [ ] Validator implementation
 - [ ] Validation rules
 - [ ] Test suite
@@ -550,31 +562,31 @@ program
     const parser = new ClaudeSkillParser();
     const generator = new CopilotPromptGenerator();
     const validator = new SkillValidator();
-    
+
     // Parse Claude skill
     console.log(`Parsing Claude skill from ${input}...`);
     const claudeSkill = await parser.parse(input);
-    
+
     // Generate Copilot skill
     console.log('Converting to Copilot format...');
     const copilotSkill = generator.generate(claudeSkill);
-    
+
     // Validate if requested
     if (options.validate) {
       console.log('Validating...');
       const result = await validator.validate(copilotSkill);
-      
+
       if (!result.valid) {
         console.error('Validation failed:');
-        result.issues.forEach(issue => {
+        result.issues.forEach((issue) => {
           console.error(`  ${issue.severity}: ${issue.message}`);
         });
         process.exit(1);
       }
-      
+
       console.log('✓ Validation passed');
     }
-    
+
     // Write output
     if (!options.dryRun) {
       const outputPath = options.output || './output';
@@ -592,7 +604,7 @@ program
   .action(async (repo, skill, options) => {
     // Clone repo, extract skill, convert
     console.log(`Importing ${skill} from ${repo}...`);
-    
+
     const tempDir = await downloadSkill(repo, skill);
     // ... rest of conversion
   });
@@ -605,12 +617,12 @@ program
     const validator = new SkillValidator();
     const skill = await loadSkill(path);
     const result = await validator.validate(skill);
-    
+
     if (result.valid) {
       console.log('✓ Skill is valid');
     } else {
       console.error('✗ Validation failed');
-      result.issues.forEach(issue => {
+      result.issues.forEach((issue) => {
         console.error(`  ${issue.severity}: ${issue.message}`);
       });
       process.exit(1);
@@ -621,6 +633,7 @@ program.parse();
 ```
 
 **Deliverables**:
+
 - [ ] CLI tool implementation
 - [ ] Usage documentation
 - [ ] Integration tests
@@ -645,26 +658,26 @@ REPOS=(
 
 for repo_path in "${REPOS[@]}"; do
   IFS=':' read -r repo path <<< "$repo_path"
-  
+
   echo "Importing from $repo/$path..."
-  
+
   # Clone repository
   temp_dir=$(mktemp -d)
   git clone "https://github.com/$repo" "$temp_dir"
-  
+
   # Find all SKILL.md files
   find "$temp_dir/$path" -name "SKILL.md" | while read skill_file; do
     skill_dir=$(dirname "$skill_file")
     skill_name=$(basename "$skill_dir")
-    
+
     echo "  Converting $skill_name..."
-    
+
     # Convert skill
     npm run convert -- "$skill_dir" \
       --output "./skills/imported/$skill_name" \
       --validate
   done
-  
+
   # Cleanup
   rm -rf "$temp_dir"
 done
@@ -673,6 +686,7 @@ echo "✓ Import complete"
 ```
 
 **Deliverables**:
+
 - [ ] Import script
 - [ ] Automated conversion pipeline
 - [ ] Error handling and logging
@@ -702,6 +716,7 @@ echo "✓ Import complete"
    - Show error handling
 
 **Checklist per skill**:
+
 - [ ] Conversion reviewed
 - [ ] Category assigned
 - [ ] Metadata complete
@@ -747,6 +762,7 @@ skills/
 ```
 
 **Deliverables**:
+
 - [ ] All skills ported (30+ skills)
 - [ ] Categorized properly
 - [ ] Examples for each
@@ -776,20 +792,20 @@ interface SkillIndexEntry {
   category: string;
   tags: string[];
   description: string;
-  searchText: string;         // Concatenated searchable text
-  triggers: string[];          // Trigger keywords
+  searchText: string; // Concatenated searchable text
+  triggers: string[]; // Trigger keywords
   languages: string[];
   portability: number;
   complexity: string;
-  path: string;                // Relative path to skill
+  path: string; // Relative path to skill
 }
 
 export class SearchIndexBuilder {
   async buildIndex(): Promise<SearchIndex> {
     const skills = await this.scanSkills('./skills');
-    
+
     return {
-      skills: skills.map(s => this.createIndexEntry(s)),
+      skills: skills.map((s) => this.createIndexEntry(s)),
       categories: this.buildCategoryIndex(skills),
       tags: this.buildTagIndex(skills),
       metadata: {
@@ -799,21 +815,21 @@ export class SearchIndexBuilder {
       },
     };
   }
-  
+
   private async scanSkills(dir: string): Promise<CopilotSkill[]> {
     const skills: CopilotSkill[] = [];
-    
+
     // Recursively find all skill.json files
     const skillFiles = await glob(`${dir}/**/skill.json`);
-    
+
     for (const file of skillFiles) {
       const skill = await this.loadSkill(file);
       skills.push(skill);
     }
-    
+
     return skills;
   }
-  
+
   private createIndexEntry(skill: CopilotSkill): SkillIndexEntry {
     return {
       id: skill.metadata.id,
@@ -829,7 +845,7 @@ export class SearchIndexBuilder {
       path: this.getRelativePath(skill),
     };
   }
-  
+
   private buildSearchText(skill: CopilotSkill): string {
     // Combine all searchable text
     return [
@@ -839,15 +855,17 @@ export class SearchIndexBuilder {
       skill.metadata.tags.join(' '),
       skill.prompt.system,
       skill.prompt.user,
-    ].join(' ').toLowerCase();
+    ]
+      .join(' ')
+      .toLowerCase();
   }
-  
+
   private buildCategoryIndex(skills: CopilotSkill[]): CategoryIndex {
     const categories: Record<string, CategoryInfo> = {};
-    
+
     for (const skill of skills) {
       const cat = skill.metadata.category;
-      
+
       if (!categories[cat]) {
         categories[cat] = {
           name: cat,
@@ -856,17 +874,17 @@ export class SearchIndexBuilder {
           skills: [],
         };
       }
-      
+
       categories[cat].skillCount++;
       categories[cat].skills.push(skill.metadata.id);
     }
-    
+
     return categories;
   }
-  
+
   private buildTagIndex(skills: CopilotSkill[]): TagIndex {
     const tags: Record<string, string[]> = {};
-    
+
     for (const skill of skills) {
       for (const tag of skill.metadata.tags) {
         if (!tags[tag]) {
@@ -875,7 +893,7 @@ export class SearchIndexBuilder {
         tags[tag].push(skill.metadata.id);
       }
     }
-    
+
     return tags;
   }
 }
@@ -884,18 +902,16 @@ export class SearchIndexBuilder {
 async function main() {
   const builder = new SearchIndexBuilder();
   const index = await builder.buildIndex();
-  
+
   // Write to website data directory
-  await fs.writeFile(
-    './website/src/data/skills.json',
-    JSON.stringify(index, null, 2)
-  );
-  
+  await fs.writeFile('./website/src/data/skills.json', JSON.stringify(index, null, 2));
+
   console.log(`✓ Index built: ${index.skills.length} skills`);
 }
 ```
 
 **Deliverables**:
+
 - [ ] Index builder implementation
 - [ ] Generated skills.json
 - [ ] Category index
@@ -923,41 +939,39 @@ class SkillSearch {
       includeScore: true,
     });
   }
-  
+
   search(query) {
     if (!query.trim()) {
       return null;
     }
-    
+
     return this.fuse.search(query);
   }
-  
+
   filter(filters) {
     // Filter by category, tags, language, etc.
-    return this.skills.filter(skill => {
+    return this.skills.filter((skill) => {
       if (filters.category && skill.category !== filters.category) {
         return false;
       }
-      
+
       if (filters.tags && filters.tags.length > 0) {
-        const hasTag = filters.tags.some(tag => 
-          skill.tags.includes(tag)
-        );
+        const hasTag = filters.tags.some((tag) => skill.tags.includes(tag));
         if (!hasTag) return false;
       }
-      
+
       if (filters.language) {
         if (!skill.languages.includes(filters.language)) {
           return false;
         }
       }
-      
+
       if (filters.portability) {
         if (skill.portability < filters.portability) {
           return false;
         }
       }
-      
+
       return true;
     });
   }
@@ -969,9 +983,9 @@ let skillSearch;
 async function initSearch() {
   const response = await fetch('/data/skills.json');
   const data = await response.json();
-  
+
   skillSearch = new SkillSearch(data.skills);
-  
+
   // Setup search input handler
   const searchInput = document.getElementById('search-input');
   searchInput.addEventListener('input', handleSearch);
@@ -980,12 +994,13 @@ async function initSearch() {
 function handleSearch(event) {
   const query = event.target.value;
   const results = skillSearch.search(query);
-  
+
   displayResults(results);
 }
 ```
 
 **Deliverables**:
+
 - [ ] Search implementation
 - [ ] Filter system
 - [ ] Results display
@@ -1000,128 +1015,113 @@ function handleSearch(event) {
 <!-- website/src/index.html -->
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Copilot Skills Library</title>
-  <link rel="stylesheet" href="/styles/main.css">
-</head>
-<body>
-  <header class="header">
-    <div class="container">
-      <h1 class="logo">
-        <span class="icon">🤖</span>
-        Copilot Skills Library
-      </h1>
-      <nav class="nav">
-        <a href="#browse">Browse</a>
-        <a href="#categories">Categories</a>
-        <a href="#about">About</a>
-        <a href="https://gitlab.com/username/copilot-skills-library" target="_blank">
-          GitLab
-        </a>
-      </nav>
-    </div>
-  </header>
-
-  <main class="main">
-    <!-- Hero Section -->
-    <section class="hero">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Copilot Skills Library</title>
+    <link rel="stylesheet" href="/styles/main.css" />
+  </head>
+  <body>
+    <header class="header">
       <div class="container">
-        <h2>Professional Skills for GitHub Copilot Chatmode</h2>
-        <p class="subtitle">
-          30+ battle-tested development workflow skills, ported from Claude
-          and optimized for Copilot Chat.
+        <h1 class="logo">
+          <span class="icon">🤖</span>
+          Copilot Skills Library
+        </h1>
+        <nav class="nav">
+          <a href="#browse">Browse</a>
+          <a href="#categories">Categories</a>
+          <a href="#about">About</a>
+          <a href="https://gitlab.com/username/copilot-skills-library" target="_blank"> GitLab </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main">
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="container">
+          <h2>Professional Skills for GitHub Copilot Chatmode</h2>
+          <p class="subtitle">
+            30+ battle-tested development workflow skills, ported from Claude and optimized for
+            Copilot Chat.
+          </p>
+
+          <!-- Search Bar -->
+          <div class="search-container">
+            <input
+              type="search"
+              id="search-input"
+              placeholder="Search skills..."
+              class="search-input"
+            />
+            <button class="search-button">
+              <span class="icon">🔍</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tab Navigation -->
+      <section class="tabs-section">
+        <div class="container">
+          <div class="tabs" role="tablist">
+            <button class="tab active" role="tab" data-tab="all" aria-selected="true">
+              All Skills
+            </button>
+            <button class="tab" role="tab" data-tab="workflow">Development Workflow</button>
+            <button class="tab" role="tab" data-tab="git">Git Workflow</button>
+            <button class="tab" role="tab" data-tab="testing">Testing</button>
+            <button class="tab" role="tab" data-tab="collaboration">Collaboration</button>
+          </div>
+
+          <!-- Filter Panel -->
+          <div class="filters">
+            <details class="filter-group">
+              <summary>Language</summary>
+              <label><input type="checkbox" value="typescript" /> TypeScript</label>
+              <label><input type="checkbox" value="python" /> Python</label>
+              <label><input type="checkbox" value="java" /> Java</label>
+            </details>
+
+            <details class="filter-group">
+              <summary>Portability</summary>
+              <input type="range" min="0" max="100" value="0" id="portability-filter" />
+              <output id="portability-value">0%+</output>
+            </details>
+
+            <details class="filter-group">
+              <summary>Complexity</summary>
+              <label><input type="checkbox" value="low" /> Low</label>
+              <label><input type="checkbox" value="medium" /> Medium</label>
+              <label><input type="checkbox" value="high" /> High</label>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Grid -->
+      <section class="skills-section">
+        <div class="container">
+          <div id="skills-grid" class="skills-grid">
+            <!-- Dynamically populated skill cards -->
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>
+          Ported from <a href="https://github.com/obra/superpowers">obra/superpowers</a> and
+          <a href="https://github.com/anthropics/skills">anthropics/skills</a>
         </p>
-        
-        <!-- Search Bar -->
-        <div class="search-container">
-          <input 
-            type="search" 
-            id="search-input" 
-            placeholder="Search skills..."
-            class="search-input"
-          />
-          <button class="search-button">
-            <span class="icon">🔍</span>
-          </button>
-        </div>
+        <p>Licensed under MIT • Built with ❤️ for the developer community</p>
       </div>
-    </section>
+    </footer>
 
-    <!-- Tab Navigation -->
-    <section class="tabs-section">
-      <div class="container">
-        <div class="tabs" role="tablist">
-          <button 
-            class="tab active" 
-            role="tab" 
-            data-tab="all"
-            aria-selected="true"
-          >
-            All Skills
-          </button>
-          <button class="tab" role="tab" data-tab="workflow">
-            Development Workflow
-          </button>
-          <button class="tab" role="tab" data-tab="git">
-            Git Workflow
-          </button>
-          <button class="tab" role="tab" data-tab="testing">
-            Testing
-          </button>
-          <button class="tab" role="tab" data-tab="collaboration">
-            Collaboration
-          </button>
-        </div>
-        
-        <!-- Filter Panel -->
-        <div class="filters">
-          <details class="filter-group">
-            <summary>Language</summary>
-            <label><input type="checkbox" value="typescript"> TypeScript</label>
-            <label><input type="checkbox" value="python"> Python</label>
-            <label><input type="checkbox" value="java"> Java</label>
-          </details>
-          
-          <details class="filter-group">
-            <summary>Portability</summary>
-            <input type="range" min="0" max="100" value="0" id="portability-filter">
-            <output id="portability-value">0%+</output>
-          </details>
-          
-          <details class="filter-group">
-            <summary>Complexity</summary>
-            <label><input type="checkbox" value="low"> Low</label>
-            <label><input type="checkbox" value="medium"> Medium</label>
-            <label><input type="checkbox" value="high"> High</label>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills Grid -->
-    <section class="skills-section">
-      <div class="container">
-        <div id="skills-grid" class="skills-grid">
-          <!-- Dynamically populated skill cards -->
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <p>
-        Ported from <a href="https://github.com/obra/superpowers">obra/superpowers</a>
-        and <a href="https://github.com/anthropics/skills">anthropics/skills</a>
-      </p>
-      <p>Licensed under MIT • Built with ❤️ for the developer community</p>
-    </div>
-  </footer>
-
-  <script type="module" src="/scripts/app.js"></script>
-</body>
+    <script type="module" src="/scripts/app.js"></script>
+  </body>
 </html>
 ```
 
@@ -1137,9 +1137,9 @@ function handleSearch(event) {
       </h3>
       <span class="skill-category badge"></span>
     </div>
-    
+
     <p class="skill-description"></p>
-    
+
     <div class="skill-meta">
       <span class="portability">
         <span class="icon">📊</span>
@@ -1150,9 +1150,9 @@ function handleSearch(event) {
         <span class="value"></span>
       </span>
     </div>
-    
+
     <div class="skill-tags"></div>
-    
+
     <div class="skill-actions">
       <button class="btn-primary">View Details</button>
       <button class="btn-secondary">Copy Prompt</button>
@@ -1169,16 +1169,16 @@ export class SkillCard extends HTMLElement {
     super();
     this.attachShadow({ mode: 'open' });
   }
-  
+
   set skill(data) {
     this._skill = data;
     this.render();
   }
-  
+
   render() {
     const template = document.getElementById('skill-card-template');
     const clone = template.content.cloneNode(true);
-    
+
     // Populate data
     clone.querySelector('.skill-link').textContent = this._skill.name;
     clone.querySelector('.skill-link').href = `#skill/${this._skill.id}`;
@@ -1186,39 +1186,39 @@ export class SkillCard extends HTMLElement {
     clone.querySelector('.skill-description').textContent = this._skill.description;
     clone.querySelector('.portability .value').textContent = this._skill.portability;
     clone.querySelector('.complexity .value').textContent = this._skill.complexity;
-    
+
     // Add tags
     const tagsContainer = clone.querySelector('.skill-tags');
-    this._skill.tags.forEach(tag => {
+    this._skill.tags.forEach((tag) => {
       const tagEl = document.createElement('span');
       tagEl.className = 'tag';
       tagEl.textContent = tag;
       tagsContainer.appendChild(tagEl);
     });
-    
+
     // Add event listeners
     clone.querySelector('.btn-primary').addEventListener('click', () => {
       this.showDetails();
     });
-    
+
     clone.querySelector('.btn-secondary').addEventListener('click', () => {
       this.copyPrompt();
     });
-    
+
     this.shadowRoot.innerHTML = '';
     this.shadowRoot.appendChild(clone);
   }
-  
+
   showDetails() {
     window.location.hash = `#skill/${this._skill.id}`;
   }
-  
+
   async copyPrompt() {
     const response = await fetch(`/skills/${this._skill.path}/prompt.md`);
     const prompt = await response.text();
-    
+
     await navigator.clipboard.writeText(prompt);
-    
+
     // Show toast notification
     showToast('Prompt copied to clipboard!');
   }
@@ -1236,81 +1236,73 @@ export class TabNavigation {
   constructor() {
     this.tabs = document.querySelectorAll('[role="tab"]');
     this.currentTab = 'all';
-    
+
     this.setupTabs();
   }
-  
+
   setupTabs() {
-    this.tabs.forEach(tab => {
+    this.tabs.forEach((tab) => {
       tab.addEventListener('click', (e) => {
         this.switchTab(e.target.dataset.tab);
       });
     });
-    
+
     // Handle URL hash
     window.addEventListener('hashchange', () => {
       this.handleHashChange();
     });
   }
-  
+
   switchTab(tabId) {
     // Update active state
-    this.tabs.forEach(tab => {
+    this.tabs.forEach((tab) => {
       const isActive = tab.dataset.tab === tabId;
       tab.classList.toggle('active', isActive);
       tab.setAttribute('aria-selected', isActive);
     });
-    
+
     this.currentTab = tabId;
-    
+
     // Filter skills
     this.filterSkills();
-    
+
     // Update URL
     window.history.pushState(null, '', `#${tabId}`);
   }
-  
+
   filterSkills() {
     const skills = window.skillsData.skills;
-    
+
     let filtered = skills;
-    
+
     if (this.currentTab !== 'all') {
-      filtered = skills.filter(skill => 
-        skill.category === this.currentTab
-      );
+      filtered = skills.filter((skill) => skill.category === this.currentTab);
     }
-    
+
     // Apply additional filters
     filtered = this.applyFilters(filtered);
-    
+
     // Render
     renderSkills(filtered);
   }
-  
+
   applyFilters(skills) {
     // Language filters
     const languages = this.getSelectedLanguages();
     if (languages.length > 0) {
-      skills = skills.filter(skill => 
-        languages.some(lang => skill.languages.includes(lang))
-      );
+      skills = skills.filter((skill) => languages.some((lang) => skill.languages.includes(lang)));
     }
-    
+
     // Portability filter
     const minPortability = this.getPortabilityThreshold();
-    skills = skills.filter(skill => 
-      skill.portability >= minPortability
-    );
-    
+    skills = skills.filter((skill) => skill.portability >= minPortability);
+
     // Complexity filter
     const complexities = this.getSelectedComplexities();
     if (complexities.length > 0) {
-      skills = skills.filter(skill =>
-        complexities.includes(skill.complexity)
-      );
+      skills = skills.filter((skill) => complexities.includes(skill.complexity));
     }
-    
+
     return skills;
   }
 }
@@ -1330,13 +1322,13 @@ export class TabNavigation {
   --border: #d0d7de;
   --text: #24292f;
   --text-muted: #57606a;
-  
+
   --spacing-xs: 0.25rem;
   --spacing-sm: 0.5rem;
   --spacing-md: 1rem;
   --spacing-lg: 1.5rem;
   --spacing-xl: 2rem;
-  
+
   --radius-sm: 4px;
   --radius-md: 8px;
   --radius-lg: 12px;
@@ -1494,7 +1486,9 @@ body {
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
   padding: var(--spacing-lg);
-  transition: transform 0.2s, box-shadow 0.2s;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
 }
 
 .skill-card:hover {
@@ -1609,11 +1603,11 @@ body {
   .hero h2 {
     font-size: 2rem;
   }
-  
+
   .skills-grid {
     grid-template-columns: 1fr;
   }
-  
+
   .tabs {
     overflow-x: auto;
     flex-wrap: nowrap;
@@ -1622,6 +1616,7 @@ body {
 ```
 
 **Deliverables**:
+
 - [ ] Complete HTML structure
 - [ ] Component implementations
 - [ ] CSS styling
@@ -1638,7 +1633,7 @@ body {
 # .gitlab-ci.yml
 
 variables:
-  NODE_VERSION: "20"
+  NODE_VERSION: '20'
 
 stages:
   - validate
@@ -1829,6 +1824,7 @@ cleanup:preview:
 ```
 
 **Deliverables**:
+
 - [ ] CI/CD pipeline configured
 - [ ] All stages working
 - [ ] Automated deployment
@@ -1861,7 +1857,7 @@ Create example usage for top skills:
 
 You: "I need to implement user authentication"
 
-Copilot (with TDD skill): 
+Copilot (with TDD skill):
 "Let's follow TDD. First, I'll write a failing test for authentication..."
 
 [Shows test code]
@@ -1876,12 +1872,14 @@ Copilot (with TDD skill):
 ### 7.3 Video Walkthrough
 
 Create screen recordings:
+
 - [ ] Repository tour
 - [ ] Using skills in Copilot
 - [ ] Adding a new skill
 - [ ] Website features demo
 
 **Deliverables**:
+
 - [ ] All documentation complete
 - [ ] Examples for each skill
 - [ ] Video walkthroughs
@@ -1894,6 +1892,7 @@ Create screen recordings:
 ### 8.1 Quality Assurance
 
 **Test checklist**:
+
 - [ ] All skills validate correctly
 - [ ] Search works accurately
 - [ ] Filters function properly
@@ -1906,6 +1905,7 @@ Create screen recordings:
 ### 8.2 Performance Optimization
 
 **Optimize**:
+
 - [ ] Minify CSS/JS
 - [ ] Optimize images
 - [ ] Enable compression
@@ -1916,6 +1916,7 @@ Create screen recordings:
 ### 8.3 Launch Preparation
 
 **Pre-launch**:
+
 - [ ] Final testing
 - [ ] Documentation review
 - [ ] Social media graphics
@@ -1923,6 +1924,7 @@ Create screen recordings:
 - [ ] Community outreach plan
 
 **Launch**:
+
 - [ ] Deploy to GitLab Pages
 - [ ] Announce on Twitter/LinkedIn
 - [ ] Post to Reddit (r/github, r/programming)
@@ -1930,6 +1932,7 @@ Create screen recordings:
 - [ ] Submit to awesome lists
 
 **Post-launch**:
+
 - [ ] Monitor analytics
 - [ ] Respond to issues
 - [ ] Gather feedback
@@ -1939,16 +1942,16 @@ Create screen recordings:
 
 ## Timeline Summary
 
-| Week | Phase | Key Deliverables |
-|------|-------|------------------|
-| 1 | Repository Setup | GitLab project, structure, docs |
-| 2-3 | Conversion Tooling | Parser, generator, validator, CLI |
-| 3-6 | Skill Porting | 30+ skills converted and curated |
-| 4 | Search & Index | Search index, filter system |
-| 5-6 | Website Frontend | HTML, CSS, JS, components |
-| 6 | CI/CD Pipeline | Automated build and deploy |
-| 7 | Documentation | Complete docs, examples, videos |
-| 8 | Testing & Launch | QA, optimization, launch |
+| Week | Phase              | Key Deliverables                  |
+| ---- | ------------------ | --------------------------------- |
+| 1    | Repository Setup   | GitLab project, structure, docs   |
+| 2-3  | Conversion Tooling | Parser, generator, validator, CLI |
+| 3-6  | Skill Porting      | 30+ skills converted and curated  |
+| 4    | Search & Index     | Search index, filter system       |
+| 5-6  | Website Frontend   | HTML, CSS, JS, components         |
+| 6    | CI/CD Pipeline     | Automated build and deploy        |
+| 7    | Documentation      | Complete docs, examples, videos   |
+| 8    | Testing & Launch   | QA, optimization, launch          |
 
 ---
 
@@ -1957,12 +1960,14 @@ Create screen recordings:
 Track these KPIs:
 
 ### Repository Metrics
+
 - Stars on GitLab
 - Forks
 - Merge requests
 - Contributors
 
 ### Website Metrics
+
 - Page views
 - Unique visitors
 - Average session duration
@@ -1970,6 +1975,7 @@ Track these KPIs:
 - Prompts copied
 
 ### Community Metrics
+
 - GitHub/Reddit discussions
 - Issues opened
 - Pull requests submitted
@@ -1980,12 +1986,14 @@ Track these KPIs:
 ## Budget Estimate
 
 ### Time Investment
+
 - Developer time: 320-480 hours (8-12 weeks × 40 hours)
 - Design time: 40 hours
 - Testing time: 80 hours
 - **Total**: 440-600 hours
 
 ### Infrastructure Costs
+
 - GitLab Pages: Free
 - Domain (optional): $12/year
 - Development tools: Free (open source)
@@ -1997,13 +2005,13 @@ Track these KPIs:
 
 ### Risks & Mitigation
 
-| Risk | Impact | Probability | Mitigation |
-|------|--------|-------------|------------|
-| Claude skills change frequently | High | Medium | Version skills, track upstream |
-| Conversion quality issues | High | Medium | Manual review, validation |
-| Low adoption | Medium | Medium | Marketing, documentation |
-| Performance issues | Medium | Low | Optimization, CDN |
-| Security vulnerabilities | High | Low | Automated scanning, reviews |
+| Risk                            | Impact | Probability | Mitigation                     |
+| ------------------------------- | ------ | ----------- | ------------------------------ |
+| Claude skills change frequently | High   | Medium      | Version skills, track upstream |
+| Conversion quality issues       | High   | Medium      | Manual review, validation      |
+| Low adoption                    | Medium | Medium      | Marketing, documentation       |
+| Performance issues              | Medium | Low         | Optimization, CDN              |
+| Security vulnerabilities        | High   | Low         | Automated scanning, reviews    |
 
 ---
 
@@ -2041,6 +2049,7 @@ Track these KPIs:
 ## Conclusion
 
 This plan provides a comprehensive roadmap to:
+
 1. Convert 30+ Claude skills to Copilot format
 2. Build automated conversion tooling
 3. Create an interactive, searchable website
@@ -2050,6 +2059,7 @@ This plan provides a comprehensive roadmap to:
 The project is structured for incremental delivery, with each phase building on the previous. The modular architecture allows for future enhancements while maintaining quality and usability.
 
 **Next Steps**:
+
 1. Review and approve this plan
 2. Set up GitLab repository
 3. Begin Phase 1: Repository Setup

@@ -37,14 +37,14 @@ For each chatmode:
 
 ```json
 {
-  "id": "my-chatmode",                  // lowercase-with-hyphens
+  "id": "my-chatmode", // lowercase-with-hyphens
   "type": "chatmode",
   "name": "Display Name",
   "description": "What it does (1-500 chars)",
   "path": "chatmodes/my-chatmode.chatmode.md",
-  "version": "1.0.0",                   // semver (X.Y.Z)
+  "version": "1.0.0", // semver (X.Y.Z)
   "category": "Development",
-  "tags": ["typescript", "coding"],     // at least 1 tag
+  "tags": ["typescript", "coding"], // at least 1 tag
   "dependencies": []
 }
 ```
@@ -55,8 +55,8 @@ For each chatmode:
 
 ```yaml
 ---
-description: "Brief description (under 100 chars)"
-tools: ["edit/editFile", "search", "runCommands"]
+description: 'Brief description (under 100 chars)'
+tools: ['edit/editFile', 'search', 'runCommands']
 model: GPT-4o
 ---
 # Chatmode Title
@@ -65,12 +65,14 @@ Your instructions here...
 ```
 
 **IMPORTANT - Use exact tool names:**
+
 - ✅ `"edit/editFile"` (singular!)
 - ✅ `"search"`
 - ✅ `"runCommands"`
 - ❌ NOT `"editFiles"`, `"codebase"`, or `"terminal"`
 
 **IMPORTANT - Model format:**
+
 - ✅ `GPT-4o` (uppercase)
 - ❌ NOT `gpt-4o`
 
@@ -205,6 +207,7 @@ Your catalog is ready to publish!
 ```
 
 Warnings are suggestions, not blockers. Common warnings:
+
 - Files with "example" in name (fine if they're real examples, not placeholders)
 - Files with "template" in name (fine if they're real templates)
 - Lowercase model name (works but uppercase recommended)
@@ -250,6 +253,7 @@ Users will see this structure:
 ## Real-World Example
 
 See our production catalog:
+
 ```
 https://gitlab.com/ai8994945/chatmode/-/raw/main/copilot-catalog.json
 ```
@@ -259,6 +263,7 @@ https://gitlab.com/ai8994945/chatmode/-/raw/main/copilot-catalog.json
 ## Schema Reference
 
 Validate against our schema:
+
 ```
 https://gitlab.com/ai8994945/chatmode/-/raw/main/docs/catalog-schema.json
 ```
@@ -272,7 +277,3 @@ https://gitlab.com/ai8994945/chatmode/-/raw/main/docs/catalog-schema.json
 ## Questions?
 
 Open an issue: https://gitlab.com/ai8994945/chatmode/-/issues
-
-
-
-

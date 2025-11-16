@@ -4,15 +4,9 @@
   "summary": "Comprehensive DevOps skill for CI/CD, infrastructure automation, containerization, and cloud platforms (AWS, GCP, Azure).",
   "description": "Comprehensive DevOps skill for CI/CD, infrastructure automation, containerization, and cloud...",
   "category": "Product",
-  "tags": [
-    "Product"
-  ],
+  "tags": ["Product"],
   "difficulty": "introductory",
-  "tools": [
-    "edit/editFile",
-    "search",
-    "runCommands"
-  ],
+  "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "Unknown",

@@ -124,7 +124,17 @@
       "minItems": 1,
       "items": {
         "type": "object",
-        "required": ["id", "type", "name", "description", "path", "version", "category", "tags", "dependencies"],
+        "required": [
+          "id",
+          "type",
+          "name",
+          "description",
+          "path",
+          "version",
+          "category",
+          "tags",
+          "dependencies"
+        ],
         "properties": {
           "id": {
             "type": "string",
@@ -366,7 +376,3 @@
     }
   }
 }
-
-
-
-

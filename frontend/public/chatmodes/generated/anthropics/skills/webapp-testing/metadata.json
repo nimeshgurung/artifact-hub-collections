@@ -4,15 +4,9 @@
   "summary": "Toolkit for interacting with and testing local web applications using Playwright.",
   "description": "Toolkit for interacting with and testing local web applications using Playwright.",
   "category": "Product",
-  "tags": [
-    "Product"
-  ],
+  "tags": ["Product"],
   "difficulty": "introductory",
-  "tools": [
-    "edit/editFile",
-    "search",
-    "runCommands"
-  ],
+  "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "Complete terms in LICENSE.txt",

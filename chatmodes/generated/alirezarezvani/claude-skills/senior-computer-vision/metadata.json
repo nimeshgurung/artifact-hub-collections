@@ -4,15 +4,9 @@
   "summary": "World-class computer vision skill for image/video processing, object detection, segmentation, and visual AI systems.",
   "description": "World-class computer vision skill for image/video processing, object detection, segmentation, and...",
   "category": "Product",
-  "tags": [
-    "Product"
-  ],
+  "tags": ["Product"],
   "difficulty": "introductory",
-  "tools": [
-    "edit/editFile",
-    "search",
-    "runCommands"
-  ],
+  "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "Unknown",

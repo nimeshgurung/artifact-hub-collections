@@ -12,7 +12,7 @@ interface ChatmodeCardProps {
 
 export const ChatmodeCard = forwardRef<HTMLDivElement, ChatmodeCardProps>(function ChatmodeCard(
   { chatmode, isActive, onFocus, onClick }: ChatmodeCardProps,
-  ref
+  ref,
 ): ReactElement {
   const className = isActive ? 'chatmode-card chatmode-card--active' : 'chatmode-card';
   const sourceLabel = (() => {
@@ -82,7 +82,7 @@ export const ChatmodeCard = forwardRef<HTMLDivElement, ChatmodeCardProps>(functi
             {new Date(chatmode.updatedAt).toLocaleDateString(undefined, {
               month: 'short',
               day: 'numeric',
-              year: 'numeric'
+              year: 'numeric',
             })}
           </time>
         </div>
@@ -105,4 +105,3 @@ export const ChatmodeCard = forwardRef<HTMLDivElement, ChatmodeCardProps>(functi
     </article>
   );
 });
-

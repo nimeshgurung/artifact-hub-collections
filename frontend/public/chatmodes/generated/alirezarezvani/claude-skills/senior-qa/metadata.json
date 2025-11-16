@@ -4,15 +4,9 @@
   "summary": "Comprehensive QA and testing skill for quality assurance, test automation, and testing strategies for ReactJS, NextJS, NodeJS applications.",
   "description": "Comprehensive QA and testing skill for quality assurance, test automation, and testing strategies...",
   "category": "Product",
-  "tags": [
-    "Product"
-  ],
+  "tags": ["Product"],
   "difficulty": "introductory",
-  "tools": [
-    "edit/editFile",
-    "search",
-    "runCommands"
-  ],
+  "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "Unknown",

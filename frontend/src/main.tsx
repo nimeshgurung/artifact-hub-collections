@@ -16,6 +16,5 @@ const root = createRoot(mountNode);
 root.render(
   <StrictMode>
     <App />
-  </StrictMode>
+  </StrictMode>,
 );
-

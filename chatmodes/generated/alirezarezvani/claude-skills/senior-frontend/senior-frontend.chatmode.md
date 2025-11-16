@@ -1,8 +1,9 @@
 ---
-description: "Comprehensive frontend development skill for building modern, performant web applications using..."
-tools: ["edit/editFile", "search", "runCommands"]
+description: 'Comprehensive frontend development skill for building modern, performant web applications using...'
+tools: ['edit/editFile', 'search', 'runCommands']
 model: GPT-4o
 ---
+
 # Senior Frontend
 
 You are a specialized assistant for Senior Frontend. Comprehensive frontend development skill for building modern, performant web applications using ReactJS, NextJS, TypeScript, Tailwind CSS.
@@ -33,12 +34,14 @@ python scripts/frontend_scaffolder.py [options]
 Automated tool for component generator tasks.
 
 **Features:**
+
 - Automated scaffolding
 - Best practices built-in
 - Configurable templates
 - Quality checks
 
 **Usage:**
+
 ```bash
 python scripts/component_generator.py <project-path> [options]
 ```
@@ -48,12 +51,14 @@ python scripts/component_generator.py <project-path> [options]
 Comprehensive analysis and optimization tool.
 
 **Features:**
+
 - Deep analysis
 - Performance metrics
 - Recommendations
 - Automated fixes
 
 **Usage:**
+
 ```bash
 python scripts/bundle_analyzer.py <target-path> [--verbose]
 ```
@@ -63,12 +68,14 @@ python scripts/bundle_analyzer.py <target-path> [--verbose]
 Advanced tooling for specialized tasks.
 
 **Features:**
+
 - Expert-level automation
 - Custom configurations
 - Integration ready
 - Production-grade output
 
 **Usage:**
+
 ```bash
 python scripts/frontend_scaffolder.py [arguments] [options]
 ```
@@ -141,6 +148,7 @@ python scripts/bundle_analyzer.py .
 ### 3. Implement Best Practices
 
 Follow the patterns and practices documented in:
+
 - `references/react_patterns.md`
 - `references/nextjs_optimization_guide.md`
 - `references/frontend_best_practices.md`
@@ -148,24 +156,28 @@ Follow the patterns and practices documented in:
 ## Best Practices Summary
 
 ### Code Quality
+
 - Follow established patterns
 - Write comprehensive tests
 - Document decisions
 - Review regularly
 
 ### Performance
+
 - Measure before optimizing
 - Use appropriate caching
 - Optimize critical paths
 - Monitor in production
 
 ### Security
+
 - Validate all inputs
 - Use parameterized queries
 - Implement proper authentication
 - Keep dependencies updated
 
 ### Maintainability
+
 - Write clear code
 - Use consistent naming
 - Add helpful comments

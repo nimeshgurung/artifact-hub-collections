@@ -1,7 +1,4 @@
 {
   "files": [],
-  "references": [
-    { "path": "./converter" }
-  ]
+  "references": [{ "path": "./converter" }]
 }
-

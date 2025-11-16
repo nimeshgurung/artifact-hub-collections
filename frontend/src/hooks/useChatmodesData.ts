@@ -1,9 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 
-import {
-  chatmodeIndexSchema,
-  type ChatmodeEntry
-} from '../types/chatmode';
+import { chatmodeIndexSchema, type ChatmodeEntry } from '../types/chatmode';
 
 export interface TagFacet {
   readonly tag: string;
@@ -24,11 +21,13 @@ async function fetchChatmodeIndex(): Promise<ReadonlyArray<ChatmodeEntry>> {
     cache: 'no-cache',
     headers: {
       'Cache-Control': 'no-cache, no-store, must-revalidate',
-      'Pragma': 'no-cache'
-    }
+      Pragma: 'no-cache',
+    },
   });
   if (!response.ok) {
-    throw new Error(`Failed to load chatmode index: ${response.status.toString()} ${response.statusText}`);
+    throw new Error(
+      `Failed to load chatmode index: ${response.status.toString()} ${response.statusText}`,
+    );
   }
   const raw: unknown = await response.json();
   const parsed = chatmodeIndexSchema.parse(raw);
@@ -55,7 +54,8 @@ export function useChatmodesData(): UseChatmodesDataResult {
         }
       } catch (thrown: unknown) {
         if (!cancelled) {
-          const err = thrown instanceof Error ? thrown : new Error('Unknown error while loading chatmodes.');
+          const err =
+            thrown instanceof Error ? thrown : new Error('Unknown error while loading chatmodes.');
           setError(err);
           setLoading(false);
         }
@@ -93,4 +93,3 @@ export function useChatmodesData(): UseChatmodesDataResult {
 
   return { chatmodes, tagIndex, loading, error, refresh };
 }
-

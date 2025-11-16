@@ -44,4 +44,3 @@ This log captures concrete choices made while tailoring the GitLab deployment pl
   - Optional GitHub workflows may exist but are non-blocking mirrors.
 
 Update this document whenever additional deviations or confirmations arise. Each ADR must list status (`Proposed`, `Accepted`, `Superseded`) and trace back to code changes or documentation entries.
-

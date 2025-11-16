@@ -2,32 +2,32 @@
 
 ## Priority Matrix
 
-| Skill Name | Source | Portability | Priority | Effort | Value | Status |
-|------------|--------|-------------|----------|--------|-------|--------|
-| **test-driven-development** | obra/superpowers | 100% | P0 | Low | High | Start Here |
-| **systematic-debugging** | obra/superpowers | 100% | P0 | Low | High | Start Here |
-| **brainstorming** | obra/superpowers | 95% | P0 | Low | High | Start Here |
-| **writing-plans** | obra/superpowers | 95% | P0 | Low | High | Start Here |
-| **requesting-code-review** | obra/superpowers | 90% | P0 | Medium | High | Start Here |
-| **skill-creator** | anthropics/skills | 95% | P0 | Medium | High | Foundation |
-| **verification-before-completion** | obra/superpowers | 100% | P1 | Low | High | Phase 2 |
-| **using-git-worktrees** | obra/superpowers | 85% | P1 | Medium | High | Phase 2 |
-| **finishing-a-development-branch** | obra/superpowers | 85% | P1 | Medium | High | Phase 2 |
-| **receiving-code-review** | obra/superpowers | 90% | P1 | Low | Medium | Phase 2 |
-| **condition-based-waiting** | obra/superpowers | 95% | P1 | Low | Medium | Phase 3 |
-| **testing-anti-patterns** | obra/superpowers | 100% | P1 | Low | Medium | Phase 3 |
-| **root-cause-tracing** | obra/superpowers | 100% | P1 | Low | High | Phase 2 |
-| **defense-in-depth** | obra/superpowers | 95% | P1 | Medium | Medium | Phase 3 |
-| **executing-plans** | obra/superpowers | 90% | P1 | Medium | High | Phase 2 |
-| **SPARC-methodology** | ruvnet/claude-flow | 95% | P1 | Medium | High | Phase 4 |
-| **subagent-driven-development** | obra/superpowers | 70% | P2 | High | Medium | Phase 4 |
-| **webapp-testing** | anthropics/skills | 80% | P1 | Medium | High | Phase 3 |
-| **review-implementing** | BehiSecc/awesome | 85% | P2 | Medium | Medium | Phase 3 |
-| **test-fixing** | BehiSecc/awesome | 90% | P1 | Low | Medium | Phase 3 |
-| **git-pushing** | BehiSecc/awesome | 80% | P2 | Medium | Medium | Phase 2 |
-| **file-organizer** | BehiSecc/awesome | 70% | P2 | High | Low | Phase 4 |
-| **mcp-server** | anthropics/skills | 75% | P2 | High | Medium | Phase 4 |
-| **repomix** | mrgoonie/claudekit | 80% | P2 | Medium | Medium | Phase 4 |
+| Skill Name                         | Source             | Portability | Priority | Effort | Value  | Status     |
+| ---------------------------------- | ------------------ | ----------- | -------- | ------ | ------ | ---------- |
+| **test-driven-development**        | obra/superpowers   | 100%        | P0       | Low    | High   | Start Here |
+| **systematic-debugging**           | obra/superpowers   | 100%        | P0       | Low    | High   | Start Here |
+| **brainstorming**                  | obra/superpowers   | 95%         | P0       | Low    | High   | Start Here |
+| **writing-plans**                  | obra/superpowers   | 95%         | P0       | Low    | High   | Start Here |
+| **requesting-code-review**         | obra/superpowers   | 90%         | P0       | Medium | High   | Start Here |
+| **skill-creator**                  | anthropics/skills  | 95%         | P0       | Medium | High   | Foundation |
+| **verification-before-completion** | obra/superpowers   | 100%        | P1       | Low    | High   | Phase 2    |
+| **using-git-worktrees**            | obra/superpowers   | 85%         | P1       | Medium | High   | Phase 2    |
+| **finishing-a-development-branch** | obra/superpowers   | 85%         | P1       | Medium | High   | Phase 2    |
+| **receiving-code-review**          | obra/superpowers   | 90%         | P1       | Low    | Medium | Phase 2    |
+| **condition-based-waiting**        | obra/superpowers   | 95%         | P1       | Low    | Medium | Phase 3    |
+| **testing-anti-patterns**          | obra/superpowers   | 100%        | P1       | Low    | Medium | Phase 3    |
+| **root-cause-tracing**             | obra/superpowers   | 100%        | P1       | Low    | High   | Phase 2    |
+| **defense-in-depth**               | obra/superpowers   | 95%         | P1       | Medium | Medium | Phase 3    |
+| **executing-plans**                | obra/superpowers   | 90%         | P1       | Medium | High   | Phase 2    |
+| **SPARC-methodology**              | ruvnet/claude-flow | 95%         | P1       | Medium | High   | Phase 4    |
+| **subagent-driven-development**    | obra/superpowers   | 70%         | P2       | High   | Medium | Phase 4    |
+| **webapp-testing**                 | anthropics/skills  | 80%         | P1       | Medium | High   | Phase 3    |
+| **review-implementing**            | BehiSecc/awesome   | 85%         | P2       | Medium | Medium | Phase 3    |
+| **test-fixing**                    | BehiSecc/awesome   | 90%         | P1       | Low    | Medium | Phase 3    |
+| **git-pushing**                    | BehiSecc/awesome   | 80%         | P2       | Medium | Medium | Phase 2    |
+| **file-organizer**                 | BehiSecc/awesome   | 70%         | P2       | High   | Low    | Phase 4    |
+| **mcp-server**                     | anthropics/skills  | 75%         | P2       | High   | Medium | Phase 4    |
+| **repomix**                        | mrgoonie/claudekit | 80%         | P2       | Medium | Medium | Phase 4    |
 
 ## Priority Definitions
 
@@ -50,9 +50,11 @@
 ## Implementation Phases
 
 ### Phase 1: Foundation (Week 1-2)
+
 **Goal**: Establish skill system and prove concept
 
 Skills:
+
 1. skill-creator (foundation for all others)
 2. test-driven-development
 3. systematic-debugging
@@ -62,9 +64,11 @@ Skills:
 **Deliverable**: Working skill loading system + 5 functional skills
 
 ### Phase 2: Core Workflows (Week 3-4)
+
 **Goal**: Complete essential development workflows
 
 Skills:
+
 1. verification-before-completion
 2. root-cause-tracing
 3. executing-plans
@@ -77,9 +81,11 @@ Skills:
 **Deliverable**: Complete git integration + quality gates
 
 ### Phase 3: Testing Excellence (Week 5-6)
+
 **Goal**: Comprehensive testing support
 
 Skills:
+
 1. condition-based-waiting
 2. testing-anti-patterns
 3. test-fixing
@@ -90,9 +96,11 @@ Skills:
 **Deliverable**: Full testing workflow support
 
 ### Phase 4: Advanced Features (Week 7-8)
+
 **Goal**: Differentiated capabilities
 
 Skills:
+
 1. SPARC-methodology
 2. mcp-server
 3. subagent-driven-development
@@ -103,13 +111,13 @@ Skills:
 
 ## Skill Repositories Summary
 
-| Repository | License | Stars | Skills | Focus | Recommendation |
-|------------|---------|-------|--------|-------|----------------|
-| **obra/superpowers** | MIT | ~500 | 20+ | Dev workflows | Primary source |
-| **anthropics/skills** | Apache 2.0 | ~1000 | 12 | Examples + Docs | Reference |
-| **travisvn/awesome** | - | ~300 | Directory | Curation | Discovery |
-| **BehiSecc/awesome** | - | ~100 | Directory | Community | Discovery |
-| **alirezarezvani/factory** | MIT | ~50 | Generators | Tools | Advanced |
+| Repository                 | License    | Stars | Skills     | Focus           | Recommendation |
+| -------------------------- | ---------- | ----- | ---------- | --------------- | -------------- |
+| **obra/superpowers**       | MIT        | ~500  | 20+        | Dev workflows   | Primary source |
+| **anthropics/skills**      | Apache 2.0 | ~1000 | 12         | Examples + Docs | Reference      |
+| **travisvn/awesome**       | -          | ~300  | Directory  | Curation        | Discovery      |
+| **BehiSecc/awesome**       | -          | ~100  | Directory  | Community       | Discovery      |
+| **alirezarezvani/factory** | MIT        | ~50   | Generators | Tools           | Advanced       |
 
 ## Quick Start Checklist
 
@@ -137,15 +145,15 @@ Skills:
 
 ## Key Differences: Claude vs Copilot
 
-| Aspect | Claude Skills | Copilot Adaptation |
-|--------|--------------|-------------------|
-| **Environment** | Linux container with Python | VS Code workspace, multi-language |
-| **File Access** | Direct filesystem via tools | VS Code File System API |
-| **Execution** | Python scripts in skills folder | Generate code for user to run |
-| **Context** | Markdown + YAML in SKILL.md | JSON metadata + Markdown |
-| **Triggering** | Description matching | Intent detection + patterns |
-| **Dependencies** | Python packages | VS Code extensions, npm packages |
-| **Integration** | Computer use tools | VS Code APIs (Git, Testing, Terminal) |
+| Aspect           | Claude Skills                   | Copilot Adaptation                    |
+| ---------------- | ------------------------------- | ------------------------------------- |
+| **Environment**  | Linux container with Python     | VS Code workspace, multi-language     |
+| **File Access**  | Direct filesystem via tools     | VS Code File System API               |
+| **Execution**    | Python scripts in skills folder | Generate code for user to run         |
+| **Context**      | Markdown + YAML in SKILL.md     | JSON metadata + Markdown              |
+| **Triggering**   | Description matching            | Intent detection + patterns           |
+| **Dependencies** | Python packages                 | VS Code extensions, npm packages      |
+| **Integration**  | Computer use tools              | VS Code APIs (Git, Testing, Terminal) |
 
 ## Anti-Patterns to Avoid
 
@@ -248,15 +256,9 @@ Skills:
   "description": "Enforces RED-GREEN-REFACTOR TDD cycle when implementing features",
   "author": "Your Name",
   "license": "MIT",
-  
+
   "triggers": {
-    "keywords": [
-      "TDD",
-      "test first",
-      "write tests",
-      "test driven",
-      "red green refactor"
-    ],
+    "keywords": ["TDD", "test first", "write tests", "test driven", "red green refactor"],
     "patterns": [
       "implement .* feature",
       "add .* functionality",
@@ -270,19 +272,19 @@ Skills:
       "on_mention": true
     }
   },
-  
+
   "config": {
     "mandatory": true,
     "priority": "high",
     "composable": true,
     "progressive_disclosure": true
   },
-  
+
   "dependencies": {
     "vscode_apis": ["testing", "terminal", "workspace"],
     "min_vscode_version": "1.80.0"
   },
-  
+
   "workflow": {
     "phases": ["RED", "GREEN", "REFACTOR"],
     "requires_tests_first": true,

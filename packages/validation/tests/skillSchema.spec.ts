@@ -7,10 +7,7 @@ import { describe, expect, test } from 'vitest';
 import { isSkillDocument, parseSkillDocument, skillDocumentSchema } from '../src/index.js';
 
 const repositoryRoot = resolve(fileURLToPath(new URL('.', import.meta.url)), '../../..');
-const fixtureDir = join(
-  repositoryRoot,
-  'skills/examples/obra-superpowers/test-driven-development'
-);
+const fixtureDir = join(repositoryRoot, 'skills/examples/obra-superpowers/test-driven-development');
 const fixturePath = join(fixtureDir, 'skill.json');
 
 describe('skillDocumentSchema', () => {
@@ -41,8 +38,8 @@ describe('skillDocumentSchema', () => {
         license: 'MIT',
         author: 'Example',
         links: {
-          source: 'https://example.com'
-        }
+          source: 'https://example.com',
+        },
       },
       prompt: {
         overview: 'Overview',
@@ -51,14 +48,13 @@ describe('skillDocumentSchema', () => {
           keywords: {
             strong: ['keyword'],
             medium: [],
-            weak: []
-          }
-        }
-      }
+            weak: [],
+          },
+        },
+      },
     };
 
     const result = skillDocumentSchema.safeParse(invalid);
     expect(result.success).toBe(false);
   });
 });
-

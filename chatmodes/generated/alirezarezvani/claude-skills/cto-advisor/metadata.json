@@ -4,15 +4,9 @@
   "summary": "Technical leadership guidance for engineering teams, architecture decisions, and technology strategy.",
   "description": "Technical leadership guidance for engineering teams, architecture decisions, and technology...",
   "category": "Product",
-  "tags": [
-    "Product"
-  ],
+  "tags": ["Product"],
   "difficulty": "introductory",
-  "tools": [
-    "edit/editFile",
-    "search",
-    "runCommands"
-  ],
+  "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "MIT",

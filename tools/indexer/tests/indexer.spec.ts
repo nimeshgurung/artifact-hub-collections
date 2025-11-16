@@ -23,9 +23,9 @@ const SAMPLE_METADATA = {
     url: 'https://github.com/example/repo/tree/main/skills/sample',
     owner: 'example',
     repository: 'repo',
-    path: 'skills/sample'
+    path: 'skills/sample',
   },
-  updatedAt: new Date().toISOString()
+  updatedAt: new Date().toISOString(),
 };
 
 const SAMPLE_CHATMODE = `---
@@ -51,11 +51,16 @@ describe('generateChatmodeIndex', () => {
       const metadataPath = join(chatmodesRoot, 'metadata.json');
       const chatmodePath = join(chatmodesRoot, `${SAMPLE_METADATA.id}.chatmode.md`);
 
-      await writeFile(metadataPath, `${JSON.stringify(SAMPLE_METADATA, null, 2)}\n`, { encoding: 'utf8' });
+      await writeFile(metadataPath, `${JSON.stringify(SAMPLE_METADATA, null, 2)}\n`, {
+        encoding: 'utf8',
+      });
       await writeFile(chatmodePath, SAMPLE_CHATMODE, { encoding: 'utf8' });
 
       const outputFile = join(workingDirectory, 'index.json');
-      const document = await generateChatmodeIndex({ input: join(workingDirectory, 'chatmodes'), output: outputFile });
+      const document = await generateChatmodeIndex({
+        input: join(workingDirectory, 'chatmodes'),
+        output: outputFile,
+      });
 
       expect(document.chatmodes.length).toBeGreaterThanOrEqual(1);
 
@@ -76,4 +81,3 @@ describe('generateChatmodeIndex', () => {
     }
   });
 });
-

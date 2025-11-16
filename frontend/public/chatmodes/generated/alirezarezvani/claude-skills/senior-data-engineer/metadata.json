@@ -4,15 +4,9 @@
   "summary": "World-class data engineering skill for building scalable data pipelines, ETL/ELT systems, and data infrastructure.",
   "description": "World-class data engineering skill for building scalable data pipelines, ETL/ELT systems, and...",
   "category": "Product",
-  "tags": [
-    "Product"
-  ],
+  "tags": ["Product"],
   "difficulty": "introductory",
-  "tools": [
-    "edit/editFile",
-    "search",
-    "runCommands"
-  ],
+  "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "Unknown",

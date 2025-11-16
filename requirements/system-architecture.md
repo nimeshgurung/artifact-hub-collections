@@ -649,6 +649,7 @@ Development:
 ## Performance Considerations
 
 ### Build Time
+
 ```
 Typical pipeline execution:
 ├── Validate: 1-2 minutes
@@ -664,6 +665,7 @@ Total: ~8-12 minutes
 ```
 
 ### Website Performance
+
 ```
 Initial Load:
 ├── HTML: ~5 KB
@@ -687,6 +689,7 @@ Search Performance:
 ## Scalability
 
 ### Skills Growth
+
 ```
 Current: 30 skills
 ├── Index size: ~50 KB
@@ -705,6 +708,7 @@ At 300 skills:
 ```
 
 **Optimization strategies**:
+
 - Lazy load skill details
 - Paginate search results
 - Cache index in service worker

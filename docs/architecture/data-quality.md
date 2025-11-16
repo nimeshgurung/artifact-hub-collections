@@ -5,17 +5,21 @@
 ### Uniform Fields (100% identical across all 72 chatmodes)
 
 **Model:**
+
 - All chatmodes: `"gpt-4o"`
 
 **Tools:**
+
 - All chatmodes: `["codebase", "editFiles", "terminal", "search"]`
 
 **Version:**
+
 - All chatmodes: `"1.0.0"`
 
 ### Issue
 
 These fields provide **no discriminatory value** for filtering or comparison:
+
 - Users cannot filter by model (all the same)
 - Tool requirements are identical (all use the same 4 tools)
 - Version tracking is meaningless (all at 1.0.0)
@@ -33,17 +37,20 @@ const DEFAULT_VERSION = '1.0.0';
 ### Changes Made
 
 Removed redundant metadata from chatmode cards since they were all identical:
+
 - ❌ Model field (always gpt-4o)
 - ❌ Tools field (always the same 4 tools)
 - ❌ Version field (always 1.0.0)
 
 **Redesigned cards to emphasize content:**
+
 - ✅ Larger, more prominent description/summary
 - ✅ Better typography and spacing for readability
 - ✅ Tags remain visible for categorization
 - ✅ Footer shows source and update time
 
 ### Before
+
 ```
 ┌─────────────────────────────────┐
 │ Title               [Difficulty]│
@@ -58,6 +65,7 @@ Removed redundant metadata from chatmode cards since they were all identical:
 ```
 
 ### After
+
 ```
 ┌─────────────────────────────────┐
 │ Title                           │
@@ -74,6 +82,7 @@ Removed redundant metadata from chatmode cards since they were all identical:
 ## Recommendations
 
 ### Short Term (Current Approach)
+
 ✅ Remove redundant uniform fields from UI
 ✅ Emphasize unique, useful information (description, tags, source)
 
@@ -97,13 +106,14 @@ Removed redundant metadata from chatmode cards since they were all identical:
 ### Long Term (Schema Evolution)
 
 Consider removing or replacing these fields entirely:
+
 - **Model**: Move to user preference/config rather than per-chatmode
 - **Tools**: Infer from usage, don't store as metadata
 - **Version**: Use git commit/timestamp instead of manual versioning
 
 Keep focus on fields that provide value:
+
 - ✅ **Tags**: Essential for categorization
 - ✅ **Summary/Description**: Core value proposition
 - ✅ **Source**: Attribution and trust
 - ✅ **Updated timestamp**: Freshness indicator
-

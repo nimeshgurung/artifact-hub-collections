@@ -7,7 +7,7 @@ import { exit, stderr, stdout } from 'node:process';
 import {
   convertSkillDocument,
   type ConvertSkillOptions,
-  type ConvertedSkillResult
+  type ConvertedSkillResult,
 } from './pilot.js';
 
 interface CliOptions {
@@ -52,13 +52,13 @@ async function main(): Promise<void> {
         inputPath: skill.inputPath,
         outputDirectory: targetDirectory,
         ...(options.author !== undefined ? { author: options.author } : {}),
-        ...(options.version !== undefined ? { version: options.version } : {})
+        ...(options.version !== undefined ? { version: options.version } : {}),
       };
 
       try {
-      const result = await convertSkillDocument(conversionOptions);
-      results.push(result);
-      stdout.write(`Converted ${basename(skill.inputPath)} → ${result.outputDirectory}\n`);
+        const result = await convertSkillDocument(conversionOptions);
+        results.push(result);
+        stdout.write(`Converted ${basename(skill.inputPath)} → ${result.outputDirectory}\n`);
       } catch (error: unknown) {
         failures.push({ skill, error });
         reportConversionError(skill, error);
@@ -66,7 +66,9 @@ async function main(): Promise<void> {
     }
 
     if (failures.length > 0) {
-      stdout.write(`Converted ${results.length.toString()} skill(s) with ${failures.length.toString()} failure(s).\n`);
+      stdout.write(
+        `Converted ${results.length.toString()} skill(s) with ${failures.length.toString()} failure(s).\n`,
+      );
       exit(1);
     }
 
@@ -153,7 +155,7 @@ function parseCliOptions(argv: readonly string[]): CliOptions {
     recursive,
     repoFilters,
     ...(author !== undefined ? { author } : {}),
-    ...(version !== undefined ? { version } : {})
+    ...(version !== undefined ? { version } : {}),
   };
 
   return resolved;
@@ -161,11 +163,15 @@ function parseCliOptions(argv: readonly string[]): CliOptions {
 
 function printHelp(): void {
   stdout.write(`Chatmode Skill Converter\n\n`);
-  stdout.write(`Usage: pnpm --filter tools/converter exec node ./dist/cli.js --input <path> --output <path>\n`);
+  stdout.write(
+    `Usage: pnpm --filter tools/converter exec node ./dist/cli.js --input <path> --output <path>\n`,
+  );
   stdout.write(`Options:\n`);
   stdout.write(`  --input <path>      File or directory containing SKILL.md documents\n`);
   stdout.write(`  --output <path>     Directory where converted skill bundles will be written\n`);
-  stdout.write(`  --repo <slug>       Only convert skills whose path includes the slug (repeatable)\n`);
+  stdout.write(
+    `  --repo <slug>       Only convert skills whose path includes the slug (repeatable)\n`,
+  );
   stdout.write(`  --recursive, -r     Recurse into subdirectories (default)\n`);
   stdout.write(`  --no-recursive      Disable recursion when scanning directories\n`);
   stdout.write(`  --author <name>     Override default author metadata\n`);
@@ -173,7 +179,10 @@ function printHelp(): void {
   stdout.write(`  --help, -h          Show this message\n`);
 }
 
-async function discoverSkillDocuments(root: string, recursive: boolean): Promise<DiscoveredSkill[]> {
+async function discoverSkillDocuments(
+  root: string,
+  recursive: boolean,
+): Promise<DiscoveredSkill[]> {
   const entries = await readdir(root, { withFileTypes: true });
   const discoveries: DiscoveredSkill[] = [];
 
@@ -207,7 +216,7 @@ function deriveRepositorySlug(root: string, filePath: string): string | null {
 
 function filterDiscoveries(
   discoveries: readonly DiscoveredSkill[],
-  repoFilters: readonly string[]
+  repoFilters: readonly string[],
 ): DiscoveredSkill[] {
   if (repoFilters.length === 0) {
     return [...discoveries];
@@ -251,4 +260,3 @@ main().catch((error: unknown) => {
   reportError(error);
   exit(1);
 });
-

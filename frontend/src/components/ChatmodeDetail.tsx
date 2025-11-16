@@ -39,7 +39,7 @@ const ALLOWED_TAGS = [
   'th',
   'thead',
   'tr',
-  'ul'
+  'ul',
 ];
 
 const ALLOWED_ATTR = ['href', 'title', 'target', 'rel'];
@@ -91,7 +91,7 @@ export function ChatmodeDetail({
     return DOMPurify.sanitize(html, {
       ALLOWED_TAGS,
       ALLOWED_ATTR,
-      RETURN_TRUSTED_TYPE: false
+      RETURN_TRUSTED_TYPE: false,
     });
   }, [content]);
 
@@ -116,7 +116,12 @@ export function ChatmodeDetail({
             <h2 id="chatmode-detail-title">{chatmode?.name ?? 'Chatmode'}</h2>
             <p>{chatmode?.description ?? ''}</p>
           </div>
-          <button type="button" className="chatmode-detail__close" onClick={onClose} aria-label="Close chatmode details">
+          <button
+            type="button"
+            className="chatmode-detail__close"
+            onClick={onClose}
+            aria-label="Close chatmode details"
+          >
             ×
           </button>
         </header>
@@ -138,7 +143,11 @@ export function ChatmodeDetail({
           </div>
         )}
 
-        <div className="chatmode-detail__actions" role="group" aria-label="Chatmode installation options">
+        <div
+          className="chatmode-detail__actions"
+          role="group"
+          aria-label="Chatmode installation options"
+        >
           <a
             className="chatmode-detail__button chatmode-detail__button--link chatmode-detail__button--vscode"
             href={getVSCodeInstallUrl()}
@@ -153,7 +162,6 @@ export function ChatmodeDetail({
         </div>
       </div>
     </div>,
-    document.body
+    document.body,
   );
 }
-

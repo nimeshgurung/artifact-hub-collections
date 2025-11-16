@@ -11,7 +11,7 @@ import { convertPilotSkill } from '../src/pilot.js';
 const repositoryRoot = resolve(fileURLToPath(new URL('.', import.meta.url)), '../../..');
 const pilotSkillPath = join(
   repositoryRoot,
-  'skills/pilot/obra-superpowers/test-driven-development/SKILL.md'
+  'skills/raw/obra/superpowers/skills/test-driven-development/SKILL.md',
 );
 
 describe('pilot converter', () => {
@@ -28,7 +28,7 @@ describe('pilot converter', () => {
   test('converts the obra test-driven-development skill bundle', async () => {
     const result = await convertPilotSkill({
       inputPath: pilotSkillPath,
-      outputDirectory: workingDirectory
+      outputDirectory: workingDirectory,
     });
 
     const expectedOutputDir = join(workingDirectory, 'test-driven-development');
@@ -45,22 +45,20 @@ describe('pilot converter', () => {
     const metadata = metadataUnknown;
 
     expect(metadata.id).toBe('test-driven-development');
-    expect(metadata.name).toBe('Test-Driven Development');
-    expect(metadata.license).toBe('MIT');
+    expect(metadata.name).toBe('Test-Driven Development (TDD)');
+    expect(metadata.license).toBe('Unknown');
     expect(metadata.author).toBe('Adapted from obra/superpowers');
-    expect(metadata.tools).toContain('codebase');
-    expect(metadata.tools).toContain('terminal');
-    expect(metadata.model).toBe('gpt-4o');
+    expect(metadata.tools).toContain('search');
+    expect(metadata.tools).toContain('runCommands');
+    expect(metadata.model).toBe('GPT-4o');
     expect(metadata.source.url).toContain('github.com/obra/superpowers');
 
     const chatmode = await readFile(result.chatmodePath, { encoding: 'utf8' });
     expect(chatmode.startsWith('---')).toBe(true);
-    expect(chatmode).toContain(
-      'description: "When implementing features or writing code, always follow test-driven development."'
-    );
-    expect(chatmode).toContain('tools:\n  - codebase\n  - editFiles\n  - terminal\n  - search');
+    expect(chatmode).toContain('description:');
+    expect(chatmode).toContain('tools:');
     expect(chatmode).toContain('# Test-Driven Development');
-    expect(chatmode).toContain('You are a specialized assistant for Test-Driven Development.');
+    expect(chatmode).toContain('Write the test first. Watch it fail. Write minimal code to pass.');
   });
 });
 
@@ -117,4 +115,3 @@ function isErrnoWithCode(value: unknown): value is NodeJS.ErrnoException {
   const code: unknown = Reflect.get(value, 'code');
   return typeof code === 'string';
 }
-

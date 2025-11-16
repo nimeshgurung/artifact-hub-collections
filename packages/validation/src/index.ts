@@ -5,6 +5,5 @@ export {
   parseChatmodeMetadata,
   isChatmodeMetadata,
   extractChatmodeFrontmatter,
-  ensureChatmodeMetadata
+  ensureChatmodeMetadata,
 } from './chatmodeSchema.js';
-

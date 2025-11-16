@@ -39,15 +39,15 @@ const tagMapping: Record<string, string> = {
   'agile-product-owner': 'Product',
   'product-manager-toolkit': 'Product',
   'product-strategist': 'Product',
-  'brainstorming': 'Product',
+  brainstorming: 'Product',
   'writing-plans': 'Product',
   'executing-plans': 'Product',
   'ux-researcher-designer': 'Product',
   'ui-design-system': 'Product',
-  'docx': 'Product',
-  'pdf': 'Product',
-  'pptx': 'Product',
-  'xlsx': 'Product',
+  docx: 'Product',
+  pdf: 'Product',
+  pptx: 'Product',
+  xlsx: 'Product',
   'canvas-design': 'Product',
   'brand-guidelines': 'Product',
   'internal-comms': 'Product',
@@ -88,12 +88,7 @@ interface ChatmodeMetadata {
 }
 
 function isChatmodeMetadata(obj: unknown): obj is ChatmodeMetadata {
-  return (
-    typeof obj === 'object' &&
-    obj !== null &&
-    'id' in obj &&
-    typeof obj.id === 'string'
-  );
+  return typeof obj === 'object' && obj !== null && 'id' in obj && typeof obj.id === 'string';
 }
 
 function updateMetadataFile(filePath: string): void {
@@ -145,4 +140,3 @@ console.log('\nFixing frontend/public/chatmodes/...');
 processDirectory(path.join(__dirname, '../frontend/public/chatmodes/generated'));
 
 console.log('\n✅ Done!');
-

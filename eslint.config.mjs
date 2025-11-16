@@ -5,7 +5,16 @@ import tseslint from 'typescript-eslint';
 
 export default tseslint.config(
   {
-    ignores: ['**/dist/**', '**/*.spec.js', '**/*.spec.js.map', 'node_modules/**', 'eslint.config.mjs', 'skills/raw/**']
+    ignores: [
+      '**/dist/**',
+      '**/*.spec.js',
+      '**/*.spec.js.map',
+      'node_modules/**',
+      'eslint.config.mjs',
+      'skills/raw/**',
+      'chatmodes/generated/**',
+      'frontend/public/chatmodes/**',
+    ],
   },
   js.configs.recommended,
   eslintConfigPrettier,
@@ -15,16 +24,16 @@ export default tseslint.config(
     languageOptions: {
       parserOptions: {
         projectService: true,
-        tsconfigRootDir: import.meta.dirname
-      }
+        tsconfigRootDir: import.meta.dirname,
+      },
     },
     plugins: {
-      import: eslintImport
+      import: eslintImport,
     },
     settings: {
       'import/resolver': {
-        typescript: true
-      }
+        typescript: true,
+      },
     },
     rules: {
       '@typescript-eslint/ban-ts-comment': 'error',
@@ -38,7 +47,10 @@ export default tseslint.config(
       '@typescript-eslint/no-unsafe-assignment': 'error',
       '@typescript-eslint/no-unsafe-call': 'error',
       '@typescript-eslint/no-unsafe-member-access': 'error',
-      '@typescript-eslint/no-unused-vars': ['error', { argsIgnorePattern: '^_', varsIgnorePattern: '^_' }],
+      '@typescript-eslint/no-unused-vars': [
+        'error',
+        { argsIgnorePattern: '^_', varsIgnorePattern: '^_' },
+      ],
       '@typescript-eslint/prefer-readonly': 'warn',
       'import/no-default-export': 'error',
       'import/order': [
@@ -46,33 +58,32 @@ export default tseslint.config(
         {
           'newlines-between': 'always',
           groups: ['builtin', 'external', 'internal', 'parent', 'sibling', 'index'],
-          alphabetize: { order: 'asc', caseInsensitive: true }
-        }
+          alphabetize: { order: 'asc', caseInsensitive: true },
+        },
       ],
       'no-restricted-syntax': [
         'error',
         {
           selector: 'TSAsExpression',
-          message: 'Type assertions are not allowed. Use type narrowing instead.'
+          message: 'Type assertions are not allowed. Use type narrowing instead.',
         },
         {
           selector: 'TSTypeAssertion',
-          message: 'Type assertions are not allowed. Use type narrowing instead.'
-        }
-      ]
-    }
+          message: 'Type assertions are not allowed. Use type narrowing instead.',
+        },
+      ],
+    },
   },
   {
     files: ['**/*.{js,cjs,mjs}'],
     languageOptions: {
-      sourceType: 'module'
-    }
+      sourceType: 'module',
+    },
   },
   {
     files: ['**/*.config.{ts,js,mjs,cjs}'],
     rules: {
-      'import/no-default-export': 'off'
-    }
-  }
+      'import/no-default-export': 'off',
+    },
+  },
 );
-

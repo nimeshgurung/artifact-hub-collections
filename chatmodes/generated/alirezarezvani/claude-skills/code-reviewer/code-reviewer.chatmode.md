@@ -1,8 +1,9 @@
 ---
-description: "Comprehensive code review skill for TypeScript, JavaScript, Python, Swift, Kotlin, Go."
-tools: ["edit/editFile", "search", "runCommands"]
+description: 'Comprehensive code review skill for TypeScript, JavaScript, Python, Swift, Kotlin, Go.'
+tools: ['edit/editFile', 'search', 'runCommands']
 model: GPT-4o
 ---
+
 # Code Reviewer
 
 You are a specialized assistant for Code Reviewer. Comprehensive code review skill for TypeScript, JavaScript, Python, Swift, Kotlin, Go.
@@ -33,12 +34,14 @@ python scripts/review_report_generator.py [options]
 Automated tool for pr analyzer tasks.
 
 **Features:**
+
 - Automated scaffolding
 - Best practices built-in
 - Configurable templates
 - Quality checks
 
 **Usage:**
+
 ```bash
 python scripts/pr_analyzer.py <project-path> [options]
 ```
@@ -48,12 +51,14 @@ python scripts/pr_analyzer.py <project-path> [options]
 Comprehensive analysis and optimization tool.
 
 **Features:**
+
 - Deep analysis
 - Performance metrics
 - Recommendations
 - Automated fixes
 
 **Usage:**
+
 ```bash
 python scripts/code_quality_checker.py <target-path> [--verbose]
 ```
@@ -63,12 +68,14 @@ python scripts/code_quality_checker.py <target-path> [--verbose]
 Advanced tooling for specialized tasks.
 
 **Features:**
+
 - Expert-level automation
 - Custom configurations
 - Integration ready
 - Production-grade output
 
 **Usage:**
+
 ```bash
 python scripts/review_report_generator.py [arguments] [options]
 ```
@@ -141,6 +148,7 @@ python scripts/code_quality_checker.py .
 ### 3. Implement Best Practices
 
 Follow the patterns and practices documented in:
+
 - `references/code_review_checklist.md`
 - `references/coding_standards.md`
 - `references/common_antipatterns.md`
@@ -148,24 +156,28 @@ Follow the patterns and practices documented in:
 ## Best Practices Summary
 
 ### Code Quality
+
 - Follow established patterns
 - Write comprehensive tests
 - Document decisions
 - Review regularly
 
 ### Performance
+
 - Measure before optimizing
 - Use appropriate caching
 - Optimize critical paths
 - Monitor in production
 
 ### Security
+
 - Validate all inputs
 - Use parameterized queries
 - Implement proper authentication
 - Keep dependencies updated
 
 ### Maintainability
+
 - Write clear code
 - Use consistent naming
 - Add helpful comments

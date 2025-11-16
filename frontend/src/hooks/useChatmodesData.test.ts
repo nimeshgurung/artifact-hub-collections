@@ -22,16 +22,16 @@ const SAMPLE_INDEX = {
         url: 'https://github.com/example/repo/tree/main/skills/sample',
         owner: 'example',
         repository: 'repo',
-        path: 'skills/sample'
+        path: 'skills/sample',
       },
       paths: {
         metadata: 'chatmodes/examples/sample/metadata.json',
-        chatmode: 'chatmodes/examples/sample/sample-chatmode.chatmode.md'
+        chatmode: 'chatmodes/examples/sample/sample-chatmode.chatmode.md',
       },
       updatedAt: new Date().toISOString(),
-      slug: 'examples/sample'
-    }
-  ]
+      slug: 'examples/sample',
+    },
+  ],
 };
 
 describe('useChatmodesData', () => {
@@ -48,7 +48,7 @@ describe('useChatmodesData', () => {
       ok: true,
       status: 200,
       statusText: 'OK',
-      json: () => Promise.resolve(SAMPLE_INDEX)
+      json: () => Promise.resolve(SAMPLE_INDEX),
     });
     vi.stubGlobal('fetch', mockFetch);
 
@@ -68,7 +68,7 @@ describe('useChatmodesData', () => {
     const mockFetch = vi.fn().mockResolvedValue({
       ok: false,
       status: 500,
-      statusText: 'Internal Server Error'
+      statusText: 'Internal Server Error',
     });
     vi.stubGlobal('fetch', mockFetch);
 
@@ -82,4 +82,3 @@ describe('useChatmodesData', () => {
     expect(result.current.chatmodes).toHaveLength(0);
   });
 });
-

@@ -1,4 +1,4 @@
-import { readFile, readdir, stat, writeFile } from 'node:fs/promises';
+import { readFile, readdir, writeFile } from 'node:fs/promises';
 import { dirname, join, relative, resolve } from 'node:path';
 
 import type { ChatmodeMetadata, ChatmodeDifficulty, SkillCategory } from '@chatmode/types';
@@ -37,7 +37,7 @@ export interface ChatmodeIndexDocument {
 }
 
 export async function generateChatmodeIndex(
-  options: GenerateChatmodeIndexOptions
+  options: GenerateChatmodeIndexOptions,
 ): Promise<ChatmodeIndexDocument> {
   const inputRoot = resolve(options.input);
   const outputPath = resolve(options.output);
@@ -51,7 +51,7 @@ export async function generateChatmodeIndex(
   }
 
   const document: ChatmodeIndexDocument = {
-    chatmodes: entries.sort((left, right) => left.name.localeCompare(right.name))
+    chatmodes: entries.sort((left, right) => left.name.localeCompare(right.name)),
   };
 
   await writeFile(outputPath, `${JSON.stringify(document, null, 2)}\n`, { encoding: 'utf8' });
@@ -113,10 +113,10 @@ async function buildIndexEntry(metadataPath: string, root: string): Promise<Inde
     updatedAt: metadata.updatedAt,
     paths: {
       metadata: toPosix(relative(root, metadataPath)),
-      chatmode: toPosix(relative(root, chatmodePath))
+      chatmode: toPosix(relative(root, chatmodePath)),
     },
     ...(supportingFiles.length > 0 && { supportingFiles }),
-    slug
+    slug,
   };
 }
 
@@ -149,7 +149,7 @@ async function discoverSupportingFiles(chatmodeDir: string, root: string): Promi
         }
       }
     }
-  } catch (error) {
+  } catch {
     // If we can't read the directory, return empty array
   }
 
@@ -172,7 +172,7 @@ async function collectFilesRecursively(dir: string, root: string): Promise<strin
         files.push(toPosix(relative(root, fullPath)));
       }
     }
-  } catch (error) {
+  } catch {
     // Ignore errors
   }
 
@@ -182,4 +182,3 @@ async function collectFilesRecursively(dir: string, root: string): Promise<strin
 function toPosix(path: string): string {
   return path.replace(/\\/gu, '/');
 }
-

@@ -3,7 +3,7 @@ import { z } from 'zod';
 export const difficultySchema = z.union([
   z.literal('introductory'),
   z.literal('intermediate'),
-  z.literal('advanced')
+  z.literal('advanced'),
 ]);
 
 export const categorySchema = z.union([
@@ -19,14 +19,14 @@ export const categorySchema = z.union([
   z.literal('collaboration'),
   z.literal('git-workflow'),
   z.literal('meta'),
-  z.literal('general')
+  z.literal('general'),
 ]);
 
 export const chatmodeMetadataSourceSchema = z.object({
   url: z.string().url('Source URL must be valid.'),
   owner: z.string().optional(),
   repository: z.string().optional(),
-  path: z.string().optional()
+  path: z.string().optional(),
 });
 
 export const chatmodeEntrySchema = z.object({
@@ -45,14 +45,14 @@ export const chatmodeEntrySchema = z.object({
   source: chatmodeMetadataSourceSchema,
   paths: z.object({
     metadata: z.string().min(1, 'Metadata path is required'),
-    chatmode: z.string().min(1, 'Chatmode path is required')
+    chatmode: z.string().min(1, 'Chatmode path is required'),
   }),
   updatedAt: z.string().datetime({ offset: true }),
-  slug: z.string().min(1, 'Slug is required')
+  slug: z.string().min(1, 'Slug is required'),
 });
 
 export const chatmodeIndexSchema = z.object({
-  chatmodes: z.array(chatmodeEntrySchema).min(1, 'At least one chatmode must be present')
+  chatmodes: z.array(chatmodeEntrySchema).min(1, 'At least one chatmode must be present'),
 });
 
 export type Difficulty = z.infer<typeof difficultySchema>;
@@ -60,5 +60,8 @@ export type Category = z.infer<typeof categorySchema>;
 export type ChatmodeEntry = z.infer<typeof chatmodeEntrySchema>;
 export type ChatmodeIndexDocument = z.infer<typeof chatmodeIndexSchema>;
 
-export const orderedDifficulties: ReadonlyArray<Difficulty> = ['introductory', 'intermediate', 'advanced'];
-
+export const orderedDifficulties: ReadonlyArray<Difficulty> = [
+  'introductory',
+  'intermediate',
+  'advanced',
+];

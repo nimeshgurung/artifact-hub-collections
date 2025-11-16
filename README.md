@@ -38,11 +38,13 @@ This repository contains professionally curated chatmodes across multiple catego
 ### Option 2: Manual Installation
 
 1. Create the chatmodes directory in your project:
+
    ```bash
    mkdir -p .github/chatmodes
    ```
 
 2. Download a chatmode:
+
    ```bash
    curl -o .github/chatmodes/test-driven-development.chatmode.md \
      https://gitlab.com/ai8994945/chatmode/-/raw/main/chatmodes/generated/obra/superpowers/test-driven-development/test-driven-development.chatmode.md
@@ -53,22 +55,26 @@ This repository contains professionally curated chatmodes across multiple catego
 ## 📚 Featured Chatmodes
 
 ### Development
+
 - **Test-Driven Development** - Enforce RED-GREEN-REFACTOR TDD cycle
 - **Systematic Debugging** - Four-phase debugging framework
 - **Code Reviewer** - Comprehensive code review for multiple languages
 - **Senior Architect** - System design and architecture patterns
 
 ### Testing
+
 - **Testing Anti-Patterns** - Prevent common testing mistakes
 - **Verification Before Completion** - Ensure work is actually complete
 - **Condition-Based Waiting** - Handle race conditions in tests
 
 ### Product & Design
+
 - **Product Manager Toolkit** - RICE prioritization, PRDs, discovery
 - **UX Researcher & Designer** - User research and design workflows
 - **Agile Product Owner** - INVEST user stories, sprint planning
 
 ### Collaboration
+
 - **Requesting Code Review** - Systematic review requests
 - **Receiving Code Review** - Handle feedback professionally
 - **Writing Plans** - Create detailed implementation plans
@@ -128,15 +134,18 @@ model: gpt-4o
 You are a specialized assistant for [task].
 
 ## Your Capabilities
+
 [What you can do]
 
 ## Guidelines
+
 [How to operate]
 ```
 
 ## 📋 Catalog Format
 
 The `copilot-catalog.json` follows the Artifact Hub schema with:
+
 - **Required fields**: `id`, `type`, `name`, `description`, `path`, `version`
 - **Optional fields**: `author`, `category`, `tags`, `keywords`, `dependencies`, `metadata`
 - **Repository**: GitLab with proper URL structure
@@ -158,6 +167,7 @@ MIT License - See LICENSE file for details
 ## 🙏 Acknowledgments
 
 Chatmodes converted from high-quality Claude skills from:
+
 - [obra/superpowers](https://github.com/obra/superpowers)
 - [anthropics/skills](https://github.com/anthropics/skills)
 - [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills)

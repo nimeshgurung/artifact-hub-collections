@@ -5,7 +5,7 @@ import {
   isChatmodeMetadata,
   parseChatmodeDocument,
   parseChatmodeFrontmatter,
-  parseChatmodeMetadata
+  parseChatmodeMetadata,
 } from '../src/index.js';
 
 const SAMPLE_CHATMODE = `---
@@ -38,9 +38,9 @@ const SAMPLE_METADATA = {
     url: 'https://github.com/example/repo/tree/main/skills/sample',
     owner: 'example',
     repository: 'repo',
-    path: 'skills/sample'
+    path: 'skills/sample',
   },
-  updatedAt: new Date().toISOString()
+  updatedAt: new Date().toISOString(),
 };
 
 describe('chatmode schema', () => {
@@ -52,7 +52,7 @@ describe('chatmode schema', () => {
     const frontmatter = parseChatmodeFrontmatter({
       description: 'Run a workflow',
       tools: ['codebase'],
-      model: 'gpt-4o'
+      model: 'gpt-4o',
     });
     expect(frontmatter.tools).toContain('codebase');
 
@@ -67,4 +67,3 @@ describe('chatmode schema', () => {
     expect(isChatmodeMetadata(metadata)).toBe(true);
   });
 });
-

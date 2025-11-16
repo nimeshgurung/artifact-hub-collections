@@ -17,29 +17,29 @@
 
 ### Tier 1: Primary Sources (MUST DOWNLOAD)
 
-| # | Repository | URL | License | Skills | Priority | Notes |
-|---|------------|-----|---------|--------|----------|-------|
-| 1 | **obra/superpowers** | https://github.com/obra/superpowers | MIT | 20+ | P0 | Best quality, production-proven |
-| 2 | **anthropics/skills** | https://github.com/anthropics/skills | Apache 2.0 | 12 | P0 | Official examples |
-| 3 | **dfinke/awesome-copilot-chatmodes** | https://github.com/dfinke/awesome-copilot-chatmodes | - | 10+ | P0 | Already in chatmode format! |
-| 4 | **Code-and-Sorts/awesome-copilot-agents** | https://github.com/Code-and-Sorts/awesome-copilot-instructions | MIT | 15+ | P0 | Chatmode examples |
+| #   | Repository                                | URL                                                            | License    | Skills | Priority | Notes                           |
+| --- | ----------------------------------------- | -------------------------------------------------------------- | ---------- | ------ | -------- | ------------------------------- |
+| 1   | **obra/superpowers**                      | https://github.com/obra/superpowers                            | MIT        | 20+    | P0       | Best quality, production-proven |
+| 2   | **anthropics/skills**                     | https://github.com/anthropics/skills                           | Apache 2.0 | 12     | P0       | Official examples               |
+| 3   | **dfinke/awesome-copilot-chatmodes**      | https://github.com/dfinke/awesome-copilot-chatmodes            | -          | 10+    | P0       | Already in chatmode format!     |
+| 4   | **Code-and-Sorts/awesome-copilot-agents** | https://github.com/Code-and-Sorts/awesome-copilot-instructions | MIT        | 15+    | P0       | Chatmode examples               |
 
 ### Tier 2: Community Sources (SHOULD DOWNLOAD)
 
-| # | Repository | URL | License | Skills | Priority | Notes |
-|---|------------|-----|---------|--------|----------|-------|
-| 5 | **BehiSecc/awesome-claude-skills** | https://github.com/BehiSecc/awesome-claude-skills | Various | 20+ | P1 | Curated directory |
-| 6 | **travisvn/awesome-claude-skills** | https://github.com/travisvn/awesome-claude-skills | - | Directory | P1 | Comprehensive list |
-| 7 | **alirezarezvani/claude-skills** | https://github.com/alirezarezvani/claude-skills | MIT | 42 | P1 | Domain expert skills |
-| 8 | **mrgoonie/claudekit-skills** | https://github.com/mrgoonie/claudekit-skills | MIT | 10+ | P1 | ClaudeKit workflows |
+| #   | Repository                         | URL                                               | License | Skills    | Priority | Notes                |
+| --- | ---------------------------------- | ------------------------------------------------- | ------- | --------- | -------- | -------------------- |
+| 5   | **BehiSecc/awesome-claude-skills** | https://github.com/BehiSecc/awesome-claude-skills | Various | 20+       | P1       | Curated directory    |
+| 6   | **travisvn/awesome-claude-skills** | https://github.com/travisvn/awesome-claude-skills | -       | Directory | P1       | Comprehensive list   |
+| 7   | **alirezarezvani/claude-skills**   | https://github.com/alirezarezvani/claude-skills   | MIT     | 42        | P1       | Domain expert skills |
+| 8   | **mrgoonie/claudekit-skills**      | https://github.com/mrgoonie/claudekit-skills      | MIT     | 10+       | P1       | ClaudeKit workflows  |
 
 ### Tier 3: Additional Sources (NICE TO HAVE)
 
-| # | Repository | URL | License | Skills | Priority | Notes |
-|---|------------|-----|---------|--------|----------|-------|
-| 9 | **alirezarezvani/claude-code-skill-factory** | https://github.com/alirezarezvani/claude-code-skill-factory | MIT | Generators | P2 | Skill generation tools |
-| 10 | **simonw/claude-skills** | https://github.com/simonw/claude-skills | - | Archive | P2 | Historical reference |
-| 11 | **github/awesome-copilot** | https://github.com/github/awesome-copilot | MIT | 80+ | P2 | Official GitHub examples |
+| #   | Repository                                   | URL                                                         | License | Skills     | Priority | Notes                    |
+| --- | -------------------------------------------- | ----------------------------------------------------------- | ------- | ---------- | -------- | ------------------------ |
+| 9   | **alirezarezvani/claude-code-skill-factory** | https://github.com/alirezarezvani/claude-code-skill-factory | MIT     | Generators | P2       | Skill generation tools   |
+| 10  | **simonw/claude-skills**                     | https://github.com/simonw/claude-skills                     | -       | Archive    | P2       | Historical reference     |
+| 11  | **github/awesome-copilot**                   | https://github.com/github/awesome-copilot                   | MIT     | 80+        | P2       | Official GitHub examples |
 
 ---
 
@@ -50,6 +50,7 @@
 **Path**: `skills/`
 
 **Testing Skills**:
+
 ```
 skills/testing/test-driven-development/
 skills/testing/condition-based-waiting/
@@ -57,6 +58,7 @@ skills/testing/testing-anti-patterns/
 ```
 
 **Debugging Skills**:
+
 ```
 skills/debugging/systematic-debugging/
 skills/debugging/root-cause-tracing/
@@ -65,6 +67,7 @@ skills/debugging/defense-in-depth/
 ```
 
 **Collaboration Skills**:
+
 ```
 skills/collaboration/brainstorming/
 skills/collaboration/writing-plans/
@@ -78,6 +81,7 @@ skills/collaboration/subagent-driven-development/
 ```
 
 **Meta Skills**:
+
 ```
 skills/meta/writing-skills/
 skills/meta/sharing-skills/
@@ -143,6 +147,7 @@ chatmodes/task-execution.chatmode.md
 ### From BehiSecc/awesome-claude-skills
 
 **Individual skills to cherry-pick**:
+
 ```
 claude-epub-skill/
 git-pushing/
@@ -165,15 +170,15 @@ content-research-writer/
 
 ### Summary
 
-| Source | Type | Count | Already Chatmode | Needs Conversion |
-|--------|------|-------|------------------|------------------|
-| obra/superpowers | Claude | 20 | No | Yes |
-| anthropics/skills | Claude | 12 | No | Yes |
-| dfinke/awesome-copilot-chatmodes | Chatmode | 10 | Yes | No |
-| Code-and-Sorts | Chatmode | 15 | Yes | No |
-| BehiSecc | Claude | 20 | No | Yes |
-| Other sources | Mixed | 20 | Mixed | Some |
-| **TOTAL** | | **97** | **25** | **72** |
+| Source                           | Type     | Count  | Already Chatmode | Needs Conversion |
+| -------------------------------- | -------- | ------ | ---------------- | ---------------- |
+| obra/superpowers                 | Claude   | 20     | No               | Yes              |
+| anthropics/skills                | Claude   | 12     | No               | Yes              |
+| dfinke/awesome-copilot-chatmodes | Chatmode | 10     | Yes              | No               |
+| Code-and-Sorts                   | Chatmode | 15     | Yes              | No               |
+| BehiSecc                         | Claude   | 20     | No               | Yes              |
+| Other sources                    | Mixed    | 20     | Mixed            | Some             |
+| **TOTAL**                        |          | **97** | **25**           | **72**           |
 
 ---
 
@@ -239,13 +244,13 @@ echo "📥 Downloading all repositories..."
 for repo in "${REPOS[@]}"; do
   echo ""
   echo "Cloning $repo..."
-  
+
   owner=$(echo $repo | cut -d'/' -f1)
   name=$(echo $repo | cut -d'/' -f2)
-  
+
   git clone --depth 1 "https://github.com/$repo" \
     "$DOWNLOAD_DIR/$owner/$name"
-  
+
   echo "✅ $repo downloaded"
 done
 
@@ -307,7 +312,7 @@ for skill_dir in ./downloaded-skills/claude/*; do
   if [ -d "$skill_dir" ]; then
     name=$(basename "$skill_dir")
     echo "Converting $name..."
-    
+
     npm run convert -- "$skill_dir" \
       --output "./chatmodes/$name.chatmode.md" \
       --validate
@@ -436,24 +441,28 @@ copilot-chatmodes/
 ## 🎯 Key Features
 
 ### 1. Smart Conversion
+
 - Detects Claude skill format
 - Transforms to chatmode persona
 - Infers required tools
 - Generates proper frontmatter
 
 ### 2. One-Click Install
+
 - Direct download
 - Copy install command
 - GitHub PR creation
 - Multiple install methods
 
 ### 3. Native Display
+
 - Shows chatmode file as-is
 - Syntax highlighting
 - No "converted from" language
 - Focus on what it does
 
 ### 4. Search & Filter
+
 - Full-text search
 - Category filtering
 - Tool filtering
@@ -465,13 +474,13 @@ copilot-chatmodes/
 
 **Target**: 50+ high-quality chatmodes
 
-| Metric | Target | Status |
-|--------|--------|--------|
-| Total chatmodes | 50+ | 🎯 |
-| P0 repos downloaded | 4/4 | ✅ |
-| Conversion accuracy | >90% | 🎯 |
-| Website deployed | Yes | 🎯 |
-| Install working | Yes | 🎯 |
+| Metric              | Target | Status |
+| ------------------- | ------ | ------ |
+| Total chatmodes     | 50+    | 🎯     |
+| P0 repos downloaded | 4/4    | ✅     |
+| Conversion accuracy | >90%   | 🎯     |
+| Website deployed    | Yes    | 🎯     |
+| Install working     | Yes    | 🎯     |
 
 ---
 
@@ -500,15 +509,18 @@ npm install
 ## 📚 Additional Resources
 
 ### Documentation
+
 - [Chatmode Format Spec](https://code.visualstudio.com/docs/copilot/customization/custom-chat-modes)
 - [Conversion Guide](./chatmode-conversion-plan.md)
 - [Installer Guide](./chatmode-installer-frontend.md)
 
 ### Example Chatmodes
+
 - [dfinke's chatmodes](https://github.com/dfinke/awesome-copilot-chatmodes)
 - [GitHub awesome-copilot](https://github.com/github/awesome-copilot)
 
 ### Tools
+
 - [VSCode Copilot](https://code.visualstudio.com/docs/copilot)
 - [GitHub Copilot Docs](https://docs.github.com/copilot)
 
@@ -517,6 +529,7 @@ npm install
 ## 🤝 Contributing
 
 Add new chatmodes:
+
 1. Create `.chatmode.md` file
 2. Follow format spec
 3. Test in VS Code

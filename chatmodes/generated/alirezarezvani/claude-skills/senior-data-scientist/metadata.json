@@ -4,15 +4,9 @@
   "summary": "World-class data science skill for statistical modeling, experimentation, causal inference, and advanced analytics.",
   "description": "World-class data science skill for statistical modeling, experimentation, causal inference, and...",
   "category": "Product",
-  "tags": [
-    "Product"
-  ],
+  "tags": ["Product"],
   "difficulty": "introductory",
-  "tools": [
-    "edit/editFile",
-    "search",
-    "runCommands"
-  ],
+  "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "Unknown",

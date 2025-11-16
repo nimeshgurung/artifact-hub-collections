@@ -4,15 +4,9 @@
   "summary": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration.",
   "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter...",
   "category": "Product",
-  "tags": [
-    "Product"
-  ],
+  "tags": ["Product"],
   "difficulty": "introductory",
-  "tools": [
-    "edit/editFile",
-    "search",
-    "runCommands"
-  ],
+  "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "Complete terms in LICENSE.txt",

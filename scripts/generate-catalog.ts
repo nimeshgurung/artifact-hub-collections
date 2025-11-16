@@ -107,7 +107,7 @@ function transformChatmodeToArtifact(chatmode: ChatmodeIndexEntry): CatalogArtif
   const authorUrl = chatmode.source.url;
 
   // Include supporting files with proper chatmodes/ prefix
-  const supportingFiles = chatmode.supportingFiles?.map(file => `chatmodes/${file}`);
+  const supportingFiles = chatmode.supportingFiles?.map((file) => `chatmodes/${file}`);
 
   return {
     id: chatmode.id,
@@ -147,15 +147,14 @@ function generateCatalog(): void {
 
   const index = parsed;
 
-  console.log(`✅ Found ${String(index.chatmodes.length)} chatmodes`)
-
+  console.log(`✅ Found ${String(index.chatmodes.length)} chatmodes`);
 
   // Transform all chatmodes to catalog artifacts
   const artifacts = index.chatmodes.map(transformChatmodeToArtifact);
 
   // Extract unique categories and tags for catalog metadata
-  const categories = [...new Set(index.chatmodes.map(c => c.category))];
-  const allTags = [...new Set(index.chatmodes.flatMap(c => c.tags))];
+  const categories = [...new Set(index.chatmodes.map((c) => c.category))];
+  const allTags = [...new Set(index.chatmodes.flatMap((c) => c.tags))];
 
   // Create the catalog
   const catalog: CopilotCatalog = {
@@ -164,7 +163,8 @@ function generateCatalog(): void {
     catalog: {
       id: 'chatmode-collection',
       name: 'Chatmode Collection',
-      description: 'Comprehensive collection of GitHub Copilot chatmodes converted from high-quality Claude skills',
+      description:
+        'Comprehensive collection of GitHub Copilot chatmodes converted from high-quality Claude skills',
       author: {
         name: 'Chatmode Collection',
         url: 'https://gitlab.com/ai8994945/chatmode',
@@ -200,4 +200,3 @@ try {
   console.error('❌ Error generating catalog:', error);
   process.exit(1);
 }
-

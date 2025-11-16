@@ -11,6 +11,7 @@ The Claude skills ecosystem has matured significantly since its October 2025 lau
 ## Key Repositories
 
 ### 1. **anthropics/skills** (Official Repository)
+
 - **URL**: https://github.com/anthropics/skills
 - **License**: Apache 2.0 (example-skills), Source-available (document-skills)
 - **Status**: Actively maintained by Anthropic
@@ -20,6 +21,7 @@ The Claude skills ecosystem has matured significantly since its October 2025 lau
   - Skill creator templates
 
 ### 2. **obra/superpowers** (Community Flagship)
+
 - **URL**: https://github.com/obra/superpowers
 - **License**: MIT
 - **Status**: Highly active community project
@@ -27,16 +29,19 @@ The Claude skills ecosystem has matured significantly since its October 2025 lau
 - **Special Value**: These are the most production-proven skills for development workflows
 
 ### 3. **travisvn/awesome-claude-skills** (Curated Directory)
+
 - **URL**: https://github.com/travisvn/awesome-claude-skills
 - **Purpose**: Comprehensive directory of all available Claude skills
 - **Value**: Discovery and tracking of community skills
 
 ### 4. **alirezarezvani/claude-code-skill-factory**
+
 - **URL**: https://github.com/alirezarezvani/claude-code-skill-factory
 - **Purpose**: Toolkit for generating production-ready skills at scale
 - **Notable**: Includes 69 professional prompt presets
 
 ### 5. **alirezarezvani/claude-skills** (Domain Expert Collection)
+
 - **URL**: https://github.com/alirezarezvani/claude-skills
 - **Contents**: 42 production-ready skills across domains
 - **Focus**: Marketing, executive leadership, product development, engineering
@@ -251,6 +256,7 @@ These are highly specialized but may be valuable for specific domains:
 ### Document Manipulation Skills
 
 From anthropics/skills document-skills folder:
+
 - **docx**: Microsoft Word document manipulation
 - **pdf**: PDF creation and manipulation
 - **pptx**: PowerPoint presentation creation
@@ -267,6 +273,7 @@ From anthropics/skills document-skills folder:
 ### Phase 1: Core Development Workflows (Start Here)
 
 **Priority Skills to Port:**
+
 1. test-driven-development
 2. systematic-debugging
 3. brainstorming
@@ -278,6 +285,7 @@ From anthropics/skills document-skills folder:
 ### Phase 2: Git & Collaboration
 
 **Priority Skills:**
+
 1. using-git-worktrees
 2. finishing-a-development-branch
 3. git-pushing
@@ -288,6 +296,7 @@ From anthropics/skills document-skills folder:
 ### Phase 3: Testing Workflows
 
 **Priority Skills:**
+
 1. condition-based-waiting
 2. testing-anti-patterns
 3. test-fixing
@@ -298,6 +307,7 @@ From anthropics/skills document-skills folder:
 ### Phase 4: Advanced Patterns
 
 **Priority Skills:**
+
 1. SPARC methodology
 2. subagent-driven-development
 3. defense-in-depth
@@ -315,10 +325,12 @@ From anthropics/skills document-skills folder:
 # Example: TDD Skill
 
 ## Original (Claude)
+
 Triggers: When implementing features, writing code, adding functionality
 Dependencies: Claude's bash tool, file system access
 
 ## Adapted (Copilot)
+
 Triggers: When user mentions "TDD", "test first", or starts implementing features
 Dependencies: Copilot's ability to edit multiple files, run terminal commands
 Integration: VS Code Testing API, language-specific test frameworks
@@ -330,10 +342,12 @@ Integration: VS Code Testing API, language-specific test frameworks
 # Example: Webapp Testing
 
 ## Original (Claude)
+
 Uses: Playwright via Python scripts in skill folder
 Executes: Python scripts with subprocess
 
 ## Adapted (Copilot)
+
 Uses: Playwright via TypeScript/JavaScript
 Generates: Test files that user can run in VS Code
 Integration: VS Code Test Explorer, debugging tools
@@ -345,7 +359,9 @@ Integration: VS Code Test Explorer, debugging tools
 # Example: Code Review Request
 
 ## Original (Claude)
+
 Process:
+
 1. Run tests
 2. Check linting
 3. Review changes
@@ -353,7 +369,9 @@ Process:
 5. Create pull request
 
 ## Adapted (Copilot)
+
 Process:
+
 1. Integrate with VS Code Git
 2. Run pre-commit hooks
 3. Generate PR template
@@ -368,11 +386,13 @@ Process:
 ### Context Window Management
 
 **Claude Skills Approach:**
+
 - Progressive disclosure: metadata → SKILL.md → resources
 - Skills trigger based on frontmatter description
 - Full content loaded only when relevant
 
 **Copilot Chatmode Adaptation:**
+
 - Similar progressive pattern
 - Use VS Code's context APIs
 - Implement smart skill triggering based on user intent and workspace context
@@ -380,6 +400,7 @@ Process:
 ### Skill Structure Translation
 
 **Claude Format:**
+
 ```
 skill-name/
 ├── SKILL.md (required)
@@ -391,6 +412,7 @@ skill-name/
 ```
 
 **Suggested Copilot Format:**
+
 ```
 skill-name/
 ├── skill.json (metadata, triggers, dependencies)
@@ -402,11 +424,13 @@ skill-name/
 ### Triggering Mechanisms
 
 **Claude:**
+
 - Automatic based on description matching task
 - Manual via skill name mention
 - Always-on for certain foundational skills
 
 **Copilot Suggestions:**
+
 - Intent detection from user messages
 - Keyword/pattern matching
 - Context-aware (current file, workspace type)
@@ -419,6 +443,7 @@ skill-name/
 ### For Individual Developers
 
 **High Priority:**
+
 1. test-driven-development
 2. systematic-debugging
 3. code review skills
@@ -429,6 +454,7 @@ skill-name/
 ### For Teams
 
 **High Priority:**
+
 1. All individual developer skills
 2. brainstorming
 3. writing-plans
@@ -440,6 +466,7 @@ skill-name/
 ### For Open Source Projects
 
 **High Priority:**
+
 1. Contributing workflow skills
 2. Code review patterns
 3. Documentation skills
@@ -452,26 +479,31 @@ skill-name/
 ## Implementation Roadmap
 
 ### Week 1-2: Foundation
+
 - Port skill-creator pattern
 - Implement skill loading system
 - Create 3 pilot skills (TDD, debugging, brainstorming)
 
 ### Week 3-4: Core Workflows
+
 - Port all Tier 1 workflow skills
 - Test with real development scenarios
 - Gather feedback
 
 ### Week 5-6: Git Integration
+
 - Port Git-related skills
 - Integrate with VS Code Git APIs
 - Add GitHub CLI support
 
 ### Week 7-8: Testing Framework
+
 - Port testing-related skills
 - Integrate with language-specific test runners
 - Add quality gates
 
 ### Week 9-10: Polish & Documentation
+
 - Refine triggering logic
 - Write comprehensive docs
 - Create example projects
@@ -481,20 +513,24 @@ skill-name/
 ## Resources & References
 
 ### Official Documentation
+
 - [Claude Skills Announcement](https://www.anthropic.com/news/skills)
 - [Equipping Agents with Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)
 - [Skills API Documentation](https://docs.claude.com/en/api/skills)
 
 ### Key Repositories
+
 - [anthropics/skills](https://github.com/anthropics/skills)
 - [obra/superpowers](https://github.com/obra/superpowers)
 - [travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills)
 
 ### Community Articles
+
 - [Superpowers for Claude Code](https://blog.fsck.com/2025/10/09/superpowers/)
 - [Claude Code Best Practices](https://www.anthropic.com/engineering/claude-code-best-practices)
 
 ### Tools
+
 - [tdd-guard](https://github.com/nizos/tdd-guard) - Automated TDD enforcement
 - [claude-code-skill-factory](https://github.com/alirezarezvani/claude-code-skill-factory) - Skill generation toolkit
 
@@ -529,6 +565,7 @@ The key insight: **Skills are not about AI capabilities—they're about encoding
 ## Appendix: Skill Metadata Comparison
 
 ### Claude Skill Frontmatter
+
 ```yaml
 ---
 name: test-driven-development
@@ -537,6 +574,7 @@ description: Enforces RED-GREEN-REFACTOR TDD cycle when implementing features
 ```
 
 ### Suggested Copilot Skill Metadata
+
 ```json
 {
   "name": "test-driven-development",
@@ -558,6 +596,7 @@ description: Enforces RED-GREEN-REFACTOR TDD cycle when implementing features
 ```
 
 This metadata enables:
+
 - Smart triggering based on context
 - Dependency checking
 - Language-specific adaptations

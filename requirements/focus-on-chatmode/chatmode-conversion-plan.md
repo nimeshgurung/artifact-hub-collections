@@ -8,20 +8,21 @@
 
 ### Primary Repositories (Must Download)
 
-| Repository | URL | Stars | Skills | License | Priority |
-|------------|-----|-------|--------|---------|----------|
-| **obra/superpowers** | https://github.com/obra/superpowers | ~500 | 20+ | MIT | P0 |
-| **anthropics/skills** | https://github.com/anthropics/skills | ~1000 | 12 | Apache 2.0 | P0 |
-| **BehiSecc/awesome-claude-skills** | https://github.com/BehiSecc/awesome-claude-skills | ~100 | Directory | Various | P1 |
-| **travisvn/awesome-claude-skills** | https://github.com/travisvn/awesome-claude-skills | ~300 | Directory | - | P1 |
-| **alirezarezvani/claude-skills** | https://github.com/alirezarezvani/claude-skills | ~50 | 42 | MIT | P1 |
-| **alirezarezvani/claude-code-skill-factory** | https://github.com/alirezarezvani/claude-code-skill-factory | ~50 | Generators | MIT | P2 |
-| **mrgoonie/claudekit-skills** | https://github.com/mrgoonie/claudekit-skills | ~30 | 10+ | MIT | P2 |
-| **simonw/claude-skills** | https://github.com/simonw/claude-skills | ~200 | Archive | - | P2 |
+| Repository                                   | URL                                                         | Stars | Skills     | License    | Priority |
+| -------------------------------------------- | ----------------------------------------------------------- | ----- | ---------- | ---------- | -------- |
+| **obra/superpowers**                         | https://github.com/obra/superpowers                         | ~500  | 20+        | MIT        | P0       |
+| **anthropics/skills**                        | https://github.com/anthropics/skills                        | ~1000 | 12         | Apache 2.0 | P0       |
+| **BehiSecc/awesome-claude-skills**           | https://github.com/BehiSecc/awesome-claude-skills           | ~100  | Directory  | Various    | P1       |
+| **travisvn/awesome-claude-skills**           | https://github.com/travisvn/awesome-claude-skills           | ~300  | Directory  | -          | P1       |
+| **alirezarezvani/claude-skills**             | https://github.com/alirezarezvani/claude-skills             | ~50   | 42         | MIT        | P1       |
+| **alirezarezvani/claude-code-skill-factory** | https://github.com/alirezarezvani/claude-code-skill-factory | ~50   | Generators | MIT        | P2       |
+| **mrgoonie/claudekit-skills**                | https://github.com/mrgoonie/claudekit-skills                | ~30   | 10+        | MIT        | P2       |
+| **simonw/claude-skills**                     | https://github.com/simonw/claude-skills                     | ~200  | Archive    | -          | P2       |
 
 ### Skills to Extract Per Repository
 
 **From obra/superpowers** (`skills/` directory):
+
 ```
 skills/testing/
 ├── test-driven-development/
@@ -52,6 +53,7 @@ skills/meta/
 ```
 
 **From anthropics/skills**:
+
 ```
 example-skills/
 ├── algorithmic-art/
@@ -80,21 +82,26 @@ model: optional-model-name
 You are [role/persona description].
 
 ## Your Responsibilities
+
 [What this mode does]
 
 ## Guidelines
+
 [How to operate]
 
 ## Workflow
+
 [Step-by-step process]
 
 ## Examples
+
 [Usage examples]
 ```
 
 ### Frontmatter Fields
 
 **description** (required):
+
 - Max 100 characters
 - Task-oriented (what it does)
 - Should start with a verb
@@ -104,19 +111,21 @@ You are [role/persona description].
   - ❌ "A skill for test-driven development" (too vague)
 
 **tools** (optional array):
+
 ```yaml
 tools:
-  - codebase       # Read workspace files
-  - search         # Web search
-  - editFiles      # Modify files (requires confirmation)
-  - terminal       # Run commands
-  - fetch          # External resources
+  - codebase # Read workspace files
+  - search # Web search
+  - editFiles # Modify files (requires confirmation)
+  - terminal # Run commands
+  - fetch # External resources
 ```
 
 **model** (optional):
+
 ```yaml
 model: gpt-4o          # Default, best balance
-model: gpt-4o-mini     # Faster, cheaper  
+model: gpt-4o-mini     # Faster, cheaper
 model: o1-preview      # Advanced reasoning
 model: o1-mini         # Reasoning, faster
 ```
@@ -254,7 +263,7 @@ export class RepositoryDownloader {
 
   async downloadAll(priorityFilter?: string): Promise<number> {
     const repos = priorityFilter
-      ? REPOSITORIES.filter(r => r.priority === priorityFilter)
+      ? REPOSITORIES.filter((r) => r.priority === priorityFilter)
       : REPOSITORIES;
 
     let totalSkills = 0;
@@ -272,7 +281,7 @@ export class RepositoryDownloader {
     console.log(`\n📥 Downloading ${repo.owner}/${repo.repo}...`);
 
     const repoPath = path.join(this.tempDir, repo.owner, repo.repo);
-    
+
     // Create temp directory
     await fs.mkdir(repoPath, { recursive: true });
 
@@ -282,7 +291,7 @@ export class RepositoryDownloader {
         `git clone --depth 1 --branch ${repo.branch} \
          https://github.com/${repo.owner}/${repo.repo} \
          ${repoPath}`,
-        { cwd: this.tempDir }
+        { cwd: this.tempDir },
       );
     } catch (error) {
       console.error(`❌ Failed to clone ${repo.owner}/${repo.repo}`);
@@ -303,7 +312,7 @@ export class RepositoryDownloader {
   private async extractSkills(
     repoPath: string,
     skillPath: string,
-    repo: Repository
+    repo: Repository,
   ): Promise<number> {
     const fullPath = path.join(repoPath, skillPath);
 
@@ -320,12 +329,7 @@ export class RepositoryDownloader {
       const skillName = path.basename(skillDir);
 
       // Copy entire skill directory
-      const outputPath = path.join(
-        this.outputDir,
-        repo.owner,
-        repo.repo,
-        skillName
-      );
+      const outputPath = path.join(this.outputDir, repo.owner, repo.repo, skillName);
 
       await fs.mkdir(outputPath, { recursive: true });
       await fs.cp(skillDir, outputPath, { recursive: true });
@@ -412,7 +416,7 @@ export class ChatmodeConverter {
   private async parseClaudeSkill(skillPath: string): Promise<ClaudeSkill> {
     const skillMdPath = path.join(skillPath, 'SKILL.md');
     const content = await fs.readFile(skillMdPath, 'utf-8');
-    
+
     const { data, content: body } = matter(content);
 
     // Find resources
@@ -636,3 +640,4 @@ ${this.extractSection(sections, ['examples', 'usage'], skill)}
       return `**Example interaction:**
 
 User: "I need help with ${skill.name.toLowerCase().replace(/-/g, ' ')}"
+```

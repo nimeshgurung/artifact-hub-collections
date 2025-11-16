@@ -3,7 +3,12 @@ import { dirname, join, resolve } from 'node:path';
 import { exit, stderr, stdout } from 'node:process';
 import { fileURLToPath } from 'node:url';
 
-import type { ChatmodeMetadata, ChatmodeMetadataSource, ChatmodeDifficulty, SkillCategory } from '@chatmode/types';
+import type {
+  ChatmodeMetadata,
+  ChatmodeMetadataSource,
+  ChatmodeDifficulty,
+  SkillCategory,
+} from '@chatmode/types';
 import { ensureChatmodeMetadata, parseChatmodeDocument } from '@chatmode/validation';
 
 interface RawFrontMatter {
@@ -43,7 +48,9 @@ const DEFAULT_MODEL = 'GPT-4o';
 const DEFAULT_TOOLS = ['edit/editFile', 'search', 'runCommands'];
 const DEFAULT_LICENSE = 'Unknown';
 
-export async function convertSkillDocument(options: ConvertSkillOptions): Promise<ConvertedSkillResult> {
+export async function convertSkillDocument(
+  options: ConvertSkillOptions,
+): Promise<ConvertedSkillResult> {
   const { inputPath, outputDirectory } = options;
   const absoluteInput = resolve(inputPath);
   const absoluteOutput = resolve(outputDirectory);
@@ -51,7 +58,9 @@ export async function convertSkillDocument(options: ConvertSkillOptions): Promis
   const raw = await readFile(absoluteInput, { encoding: 'utf8' });
   const parsed = parsePilotDocument(raw);
   const fallbackSourceLink = parsed.metadata.source ?? buildFallbackSourceLink(absoluteInput);
-  const metadata = ensureChatmodeMetadata(buildChatmodeMetadata(parsed, options, fallbackSourceLink));
+  const metadata = ensureChatmodeMetadata(
+    buildChatmodeMetadata(parsed, options, fallbackSourceLink),
+  );
   const chatmodeContent = renderChatmodeFile(metadata, parsed.body);
 
   parseChatmodeDocument(chatmodeContent);
@@ -74,12 +83,20 @@ export async function convertSkillDocument(options: ConvertSkillOptions): Promis
 
 async function copySupportingFiles(sourceDir: string, targetDir: string): Promise<void> {
   const supportingDirs = ['scripts', 'reference', 'references', 'resources', 'examples', 'assets'];
-  const excludeFiles = ['SKILL.md', 'skill.md', 'README.md', 'readme.md', 'LICENSE', 'LICENSE.txt', 'license.txt'];
+  const excludeFiles = [
+    'SKILL.md',
+    'skill.md',
+    'README.md',
+    'readme.md',
+    'LICENSE',
+    'LICENSE.txt',
+    'license.txt',
+  ];
   const excludePatterns = [
-    /^example[._-]/i,           // example.py, example_asset.txt, etc.
-    /[._-]example\./i,          // file_example.txt, test_example.py
-    /placeholder/i,             // any file with 'placeholder' in name
-    /^template[._-]/i,          // template.py, template_file.txt
+    /^example[._-]/i, // example.py, example_asset.txt, etc.
+    /[._-]example\./i, // file_example.txt, test_example.py
+    /placeholder/i, // any file with 'placeholder' in name
+    /^template[._-]/i, // template.py, template_file.txt
   ];
 
   try {
@@ -113,13 +130,16 @@ async function copySupportingFiles(sourceDir: string, targetDir: string): Promis
         }
 
         // Skip placeholder/example files
-        if (excludePatterns.some(pattern => pattern.test(fileName))) {
+        if (excludePatterns.some((pattern) => pattern.test(fileName))) {
           continue;
         }
 
         // Copy markdown, config, and data files
         const ext = fileName.split('.').pop()?.toLowerCase();
-        if (ext && ['md', 'yaml', 'yml', 'json', 'xml', 'txt', 'toml', 'ini', 'conf'].includes(ext)) {
+        if (
+          ext &&
+          ['md', 'yaml', 'yml', 'json', 'xml', 'txt', 'toml', 'ini', 'conf'].includes(ext)
+        ) {
           const sourcePath = join(sourceDir, fileName);
 
           // Check if file is a placeholder by reading its content
@@ -138,19 +158,14 @@ async function copySupportingFiles(sourceDir: string, targetDir: string): Promis
         }
       }
     }
-  } catch (error: unknown) {
+  } catch {
     // If we can't read the directory, just continue
     // (e.g., skill might not have any supporting files)
   }
 }
 
 async function copyDirectoryWithFiltering(sourceDir: string, targetDir: string): Promise<void> {
-  const excludePatterns = [
-    /^example[._-]/i,
-    /[._-]example\./i,
-    /placeholder/i,
-    /^template[._-]/i,
-  ];
+  const excludePatterns = [/^example[._-]/i, /[._-]example\./i, /placeholder/i, /^template[._-]/i];
 
   await mkdir(targetDir, { recursive: true });
   const entries = await readdir(sourceDir, { withFileTypes: true });
@@ -166,7 +181,7 @@ async function copyDirectoryWithFiltering(sourceDir: string, targetDir: string):
     }
 
     // Skip placeholder/example files by name
-    if (excludePatterns.some(pattern => pattern.test(entry.name))) {
+    if (excludePatterns.some((pattern) => pattern.test(entry.name))) {
       continue;
     }
 
@@ -212,7 +227,7 @@ async function isPlaceholderFile(filePath: string): Promise<boolean> {
       'delete if not needed',
     ];
 
-    return placeholderIndicators.some(indicator => lowerContent.includes(indicator));
+    return placeholderIndicators.some((indicator) => lowerContent.includes(indicator));
   } catch {
     // If we can't read the file, assume it's not a placeholder
     return false;
@@ -298,7 +313,7 @@ function parseFrontMatter(lines: readonly string[]): RawFrontMatter {
 
   const result: RawFrontMatter = {
     name,
-    description
+    description,
   };
 
   if (license !== undefined) {
@@ -359,14 +374,14 @@ function extractTitleAndContent(body: string): { title: string; content: string 
 
   return {
     title: 'Chatmode Skill',
-    content: trimmed
+    content: trimmed,
   };
 }
 
 function buildChatmodeMetadata(
   parsed: ParsedSkillDocument,
   options: ConvertSkillOptions,
-  fallbackSource: string | null
+  fallbackSource: string | null,
 ): ChatmodeMetadata {
   const id = normaliseIdentifier(parsed.metadata.name);
   const name = parsed.title !== '' ? parsed.title : titleCase(parsed.metadata.name);
@@ -398,7 +413,7 @@ function buildChatmodeMetadata(
     license,
     version,
     source,
-    updatedAt
+    updatedAt,
   };
 }
 
@@ -557,20 +572,41 @@ function mapCategory(rawCategory: string): SkillCategory {
   if (normalised.includes('test') || normalised.includes('qa')) {
     return 'Testing';
   }
-  if (normalised.includes('ci') || normalised.includes('cd') || normalised.includes('pipeline') ||
-      normalised.includes('deploy') || normalised.includes('devops')) {
+  if (
+    normalised.includes('ci') ||
+    normalised.includes('cd') ||
+    normalised.includes('pipeline') ||
+    normalised.includes('deploy') ||
+    normalised.includes('devops')
+  ) {
     return 'CI CD Pipeline';
   }
-  if (normalised.includes('code') || normalised.includes('quality') || normalised.includes('review') ||
-      normalised.includes('architect') || normalised.includes('debug') || normalised.includes('security')) {
+  if (
+    normalised.includes('code') ||
+    normalised.includes('quality') ||
+    normalised.includes('review') ||
+    normalised.includes('architect') ||
+    normalised.includes('debug') ||
+    normalised.includes('security')
+  ) {
     return 'Code Quality';
   }
-  if (normalised.includes('ai') || normalised.includes('ml') || normalised.includes('prompt') ||
-      normalised.includes('mcp') || normalised.includes('llm')) {
+  if (
+    normalised.includes('ai') ||
+    normalised.includes('ml') ||
+    normalised.includes('prompt') ||
+    normalised.includes('mcp') ||
+    normalised.includes('llm')
+  ) {
     return 'AI Engineering';
   }
-  if (normalised.includes('product') || normalised.includes('ux') || normalised.includes('design') ||
-      normalised.includes('plan') || normalised.includes('agile')) {
+  if (
+    normalised.includes('product') ||
+    normalised.includes('ux') ||
+    normalised.includes('design') ||
+    normalised.includes('plan') ||
+    normalised.includes('agile')
+  ) {
     return 'Product';
   }
 
@@ -629,7 +665,7 @@ function deriveSource(sourceLink: string, fallback?: string | null): ChatmodeMet
         url: url.toString(),
         owner,
         repository,
-        ...(path !== '' ? { path } : {})
+        ...(path !== '' ? { path } : {}),
       };
     } catch {
       // try next candidate
@@ -705,7 +741,10 @@ async function runFromCli(): Promise<void> {
   try {
     const [, , ...rest] = process.argv;
     const args = parseCliArguments(rest);
-    const result = await convertSkillDocument({ inputPath: args.input, outputDirectory: args.output });
+    const result = await convertSkillDocument({
+      inputPath: args.input,
+      outputDirectory: args.output,
+    });
     stdout.write(`Converted pilot skill to ${result.outputDirectory}\n`);
   } catch (error: unknown) {
     if (error instanceof Error) {
@@ -728,4 +767,3 @@ if (entryPath === executedPath) {
 }
 
 export { convertSkillDocument as convertPilotSkill };
-

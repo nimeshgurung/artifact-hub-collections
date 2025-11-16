@@ -20,4 +20,3 @@
 - Promote the pilot types (`ConvertedSkill`, CLI argument parsing helpers) into a shared `packages/types` module in Phase 3 once the monorepo scaffolding exists.
 - Replace the manual keyword seeds with data-driven derivations when more repositories land, potentially leveraging NLP heuristics.
 - Migrate the dependency management to the root pnpm workspace during Phase 2 to avoid duplicated node_modules.
-

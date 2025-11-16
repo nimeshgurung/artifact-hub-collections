@@ -32,7 +32,7 @@ const CLAUDE_REPOSITORIES: readonly RepositoryDefinition[] = [
     name: 'superpowers',
     ref: 'main',
     priority: 'P0',
-    skillRoots: ['skills']
+    skillRoots: ['skills'],
   },
   {
     owner: 'anthropics',
@@ -51,22 +51,22 @@ const CLAUDE_REPOSITORIES: readonly RepositoryDefinition[] = [
       'slack-gif-creator',
       'template-skill',
       'theme-factory',
-      'webapp-testing'
-    ]
+      'webapp-testing',
+    ],
   },
   {
     owner: 'BehiSecc',
     name: 'awesome-claude-skills',
     ref: 'main',
     priority: 'P1',
-    skillRoots: []
+    skillRoots: [],
   },
   {
     owner: 'travisvn',
     name: 'awesome-claude-skills',
     ref: 'main',
     priority: 'P1',
-    skillRoots: []
+    skillRoots: [],
   },
   {
     owner: 'alirezarezvani',
@@ -78,9 +78,9 @@ const CLAUDE_REPOSITORIES: readonly RepositoryDefinition[] = [
       'engineering-team',
       'marketing-skill',
       'product-team',
-      'ra-qm-team'
-    ]
-  }
+      'ra-qm-team',
+    ],
+  },
 ];
 
 async function main(): Promise<void> {
@@ -105,7 +105,7 @@ async function main(): Promise<void> {
       repositories: CLAUDE_REPOSITORIES,
       priorities,
       cloneRoot,
-      outputRoot: rawSkillRoot
+      outputRoot: rawSkillRoot,
     });
 
     await rm(cloneRoot, { recursive: true, force: true });
@@ -126,7 +126,7 @@ async function main(): Promise<void> {
   const indexOutputPath = join(chatmodeRoot, 'index.json');
   const document = await generateChatmodeIndex({ input: chatmodeRoot, output: indexOutputPath });
   process.stdout.write(
-    `Indexed ${document.chatmodes.length.toString()} chatmode(s) into ${indexOutputPath}\n`
+    `Indexed ${document.chatmodes.length.toString()} chatmode(s) into ${indexOutputPath}\n`,
   );
 }
 
@@ -136,20 +136,25 @@ async function downloadAndExtractClaudeSkills(options: {
   readonly cloneRoot: string;
   readonly outputRoot: string;
 }): Promise<void> {
-  const filtered = options.repositories.filter((repo) => options.priorities.includes(repo.priority));
+  const filtered = options.repositories.filter((repo) =>
+    options.priorities.includes(repo.priority),
+  );
 
   for (const repository of filtered) {
     const cloneTarget = join(options.cloneRoot, repository.owner, repository.name);
     await cloneRepository(repository, cloneTarget);
     const extracted = await extractSkillDirectories(repository, cloneTarget, options.outputRoot);
     process.stdout.write(
-      `Extracted ${extracted.toString()} skill(s) from ${repository.owner}/${repository.name}\n`
+      `Extracted ${extracted.toString()} skill(s) from ${repository.owner}/${repository.name}\n`,
     );
     await rm(cloneTarget, { recursive: true, force: true });
   }
 }
 
-async function cloneRepository(repository: RepositoryDefinition, targetDirectory: string): Promise<void> {
+async function cloneRepository(
+  repository: RepositoryDefinition,
+  targetDirectory: string,
+): Promise<void> {
   await rm(targetDirectory, { recursive: true, force: true });
   await mkdir(targetDirectory, { recursive: true });
 
@@ -159,12 +164,12 @@ async function cloneRepository(repository: RepositoryDefinition, targetDirectory
   process.stdout.write(`Cloning ${repository.owner}/${repository.name} (${ref})...\n`);
 
   await runCommand('git', ['clone', '--depth', '1', '--branch', ref, url, targetDirectory]);
-  }
+}
 
 async function extractSkillDirectories(
   repository: RepositoryDefinition,
   cloneRoot: string,
-  outputRoot: string
+  outputRoot: string,
 ): Promise<number> {
   let extractedCount = 0;
 
@@ -303,12 +308,15 @@ function isErrnoWithCode(value: unknown): value is NodeJS.ErrnoException {
 async function convertSkillGroup(
   skills: readonly SkillDiscovery[],
   outputRoot: string,
-  stats: ConversionStats
+  stats: ConversionStats,
 ): Promise<void> {
   for (const skill of skills) {
     const targetBase = resolveTargetBase(outputRoot, skill.repositorySlug);
     try {
-      const result = await convertSkillDocument({ inputPath: skill.path, outputDirectory: targetBase });
+      const result = await convertSkillDocument({
+        inputPath: skill.path,
+        outputDirectory: targetBase,
+      });
       stats.success += 1;
       process.stdout.write(`Converted ${skill.path} → ${result.chatmodePath}\n`);
     } catch (error: unknown) {
@@ -343,4 +351,3 @@ main().catch((error: unknown) => {
   }
   process.exit(1);
 });
-

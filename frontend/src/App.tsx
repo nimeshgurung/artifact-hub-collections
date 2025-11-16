@@ -71,7 +71,6 @@ export function App(): ReactElement {
     setActiveIndex(-1);
   }, []);
 
-
   const registerCardRef = useCallback((index: number) => {
     return (element: HTMLDivElement | null) => {
       cardRefs.current[index] = element;
@@ -121,21 +120,18 @@ export function App(): ReactElement {
         focusCardAtIndex(lastIndex);
       }
     },
-    [activeIndex, filteredChatmodes, focusCardAtIndex]
+    [activeIndex, filteredChatmodes, focusCardAtIndex],
   );
 
   const handleCardFocus = useCallback((index: number) => {
     setActiveIndex(index);
   }, []);
 
-  const handleCardClick = useCallback(
-    (chatmode: ChatmodeEntry, index: number) => {
-      setActiveIndex(index);
-      setSelectedChatmode(chatmode);
-      setIsDetailOpen(true);
-    },
-    []
-  );
+  const handleCardClick = useCallback((chatmode: ChatmodeEntry, index: number) => {
+    setActiveIndex(index);
+    setSelectedChatmode(chatmode);
+    setIsDetailOpen(true);
+  }, []);
 
   const handleResetFilters = useCallback(() => {
     setSelectedTag(null);
@@ -158,7 +154,9 @@ export function App(): ReactElement {
     }
 
     if (!isDetailOpen) {
-      setActiveIndex((current) => (current === -1 ? 0 : Math.min(current, filteredChatmodes.length - 1)));
+      setActiveIndex((current) =>
+        current === -1 ? 0 : Math.min(current, filteredChatmodes.length - 1),
+      );
       return;
     }
 
@@ -188,13 +186,15 @@ export function App(): ReactElement {
         const resolvedPath = resolveChatmodeAssetPath(selectedChatmode.paths.chatmode);
         const response = await fetch(resolvedPath, { cache: 'no-cache' });
         if (!response.ok) {
-          throw new Error(`Failed to load chatmode content: ${response.status.toString()} ${response.statusText}`);
+          throw new Error(
+            `Failed to load chatmode content: ${response.status.toString()} ${response.statusText}`,
+          );
         }
         const text = await response.text();
         if (!cancelled) {
           if (isLikelyHtmlDocument(text)) {
             throw new Error(
-              'Received HTML instead of chatmode markdown. Ensure static assets in `frontend/public/chatmodes/` include the requested file.'
+              'Received HTML instead of chatmode markdown. Ensure static assets in `frontend/public/chatmodes/` include the requested file.',
             );
           }
           const contentWithoutFrontmatter = stripFrontmatter(text).trim();
@@ -206,7 +206,10 @@ export function App(): ReactElement {
         }
       } catch (thrown) {
         if (!cancelled) {
-          const err = thrown instanceof Error ? thrown : new Error('Unknown error while loading chatmode content.');
+          const err =
+            thrown instanceof Error
+              ? thrown
+              : new Error('Unknown error while loading chatmode content.');
           setContentError(err);
           setIsContentLoading(false);
         }
@@ -227,15 +230,17 @@ export function App(): ReactElement {
     setContentReloadKey((value) => value + 1);
   }, [selectedChatmode]);
 
-  const resolvedChatmodePath = selectedChatmode ? resolveChatmodeAssetPath(selectedChatmode.paths.chatmode) : null;
+  const resolvedChatmodePath = selectedChatmode
+    ? resolveChatmodeAssetPath(selectedChatmode.paths.chatmode)
+    : null;
 
   return (
     <div id="main-content" className="app-root" role="application" aria-label="Chatmode explorer">
       <header className="app-header">
         <h1>Chatmode Library</h1>
         <p>
-          Browse curated GitHub Copilot chatmodes with instant previews and installation helpers. Refine by search
-          and tags to jump straight to the workflows you need.
+          Browse curated GitHub Copilot chatmodes with instant previews and installation helpers.
+          Refine by search and tags to jump straight to the workflows you need.
         </p>
       </header>
 
@@ -243,7 +248,7 @@ export function App(): ReactElement {
         query={query}
         totalResults={filteredChatmodes.length}
         onQueryChange={setQuery}
-onClear={handleResetFilters}
+        onClear={handleResetFilters}
       />
 
       <FilterPanel tags={tagIndex} selectedTag={selectedTag} onSelectTag={handleTagSelect} />
@@ -265,7 +270,9 @@ onClear={handleResetFilters}
             {filteredChatmodes.length ? (
               <span>{filteredChatmodes.length} chatmode(s) match your criteria.</span>
             ) : (
-              <span role="status">No chatmodes match your current search and filter combination.</span>
+              <span role="status">
+                No chatmodes match your current search and filter combination.
+              </span>
             )}
           </section>
 
@@ -309,4 +316,3 @@ onClear={handleResetFilters}
     </div>
   );
 }
-

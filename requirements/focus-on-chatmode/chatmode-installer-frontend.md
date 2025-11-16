@@ -97,7 +97,7 @@ export class ChatmodeInstaller {
         </div>
       </div>
     `;
-    
+
     document.body.appendChild(modal);
   }
 }
@@ -114,7 +114,7 @@ export class ChatmodeInstaller {
    */
   async copyInstallCommand(chatmodeName: string): Promise<void> {
     const fileUrl = `${window.location.origin}/chatmodes/${chatmodeName}.chatmode.md`;
-    
+
     // Generate curl command to download directly to .github/chatmodes/
     const command = `
 # Run this in your project root
@@ -133,9 +133,9 @@ curl -o .github/chatmodes/${chatmodeName}.chatmode.md \\
    */
   async copyNpmInstallCommand(chatmodeName: string): Promise<void> {
     const command = `npx @copilot-skills/cli install ${chatmodeName}`;
-    
+
     await navigator.clipboard.writeText(command);
-    
+
     this.showToast('✅ npm command copied to clipboard!');
   }
 
@@ -143,13 +143,13 @@ curl -o .github/chatmodes/${chatmodeName}.chatmode.md \\
     const toast = document.createElement('div');
     toast.className = 'toast';
     toast.textContent = message;
-    
+
     document.body.appendChild(toast);
-    
+
     setTimeout(() => {
       toast.classList.add('show');
     }, 100);
-    
+
     setTimeout(() => {
       toast.classList.remove('show');
       setTimeout(() => toast.remove(), 300);
@@ -170,7 +170,7 @@ export class GitHubInstaller {
   async installViaGitHub(chatmodeName: string, repoUrl: string): Promise<void> {
     // Parse repo URL
     const { owner, repo } = this.parseGitHubUrl(repoUrl);
-    
+
     if (!owner || !repo) {
       alert('Please enter a valid GitHub repository URL');
       return;
@@ -217,7 +217,7 @@ export class GitHubInstaller {
   }): string {
     // Use GitHub's file creation flow
     const base = `https://github.com/${params.owner}/${params.repo}`;
-    
+
     // Parameters for new file creation
     const queryParams = new URLSearchParams({
       filename: params.filePath,
@@ -238,7 +238,7 @@ export class GitHubInstaller {
 
 <div class="install-widget">
   <h4>📥 Install This Chatmode</h4>
-  
+
   <div class="install-options">
     <!-- Option 1: Direct Download -->
     <button class="install-btn primary" onclick="installer.installViaDownload(chatmodeName)">
@@ -299,6 +299,7 @@ export class GitHubInstaller {
 ### Design Philosophy
 
 **OLD APPROACH** (❌ Don't do this):
+
 ```
 "This is a Claude skill that has been converted to Copilot chatmode"
 "Original source: obra/superpowers"
@@ -306,6 +307,7 @@ export class GitHubInstaller {
 ```
 
 **NEW APPROACH** (✅ Do this):
+
 ```
 Display the chatmode file directly as if it's native content
 Show the actual markdown that users will use
@@ -413,7 +415,7 @@ export class ChatmodeDisplay extends HTMLElement {
     if (!this.chatmode.frontmatter.tools) return '';
 
     return this.chatmode.frontmatter.tools
-      .map(tool => `<span class="badge tool">${tool}</span>`)
+      .map((tool) => `<span class="badge tool">${tool}</span>`)
       .join('');
   }
 
@@ -522,17 +524,17 @@ export class ChatmodeList extends HTMLElement {
   private async loadChatmodes() {
     const response = await fetch('/data/chatmodes.json');
     const data = await response.json();
-    
+
     this.chatmodes = data.chatmodes;
     this.filteredChatmodes = this.chatmodes;
-    
+
     this.render();
   }
 
   private render() {
     this.innerHTML = `
       <div class="chatmode-list">
-        ${this.filteredChatmodes.map(chatmode => this.renderCard(chatmode)).join('')}
+        ${this.filteredChatmodes.map((chatmode) => this.renderCard(chatmode)).join('')}
       </div>
     `;
 
@@ -546,9 +548,11 @@ export class ChatmodeList extends HTMLElement {
         <p class="description">${chatmode.frontmatter.description}</p>
         
         <div class="tools">
-          ${chatmode.frontmatter.tools?.map(t => 
-            `<span class="tool-badge">${t}</span>`
-          ).join('') || ''}
+          ${
+            chatmode.frontmatter.tools
+              ?.map((t) => `<span class="tool-badge">${t}</span>`)
+              .join('') || ''
+          }
         </div>
         
         <div class="actions">
@@ -560,7 +564,7 @@ export class ChatmodeList extends HTMLElement {
   }
 
   private attachCardClickHandlers() {
-    this.querySelectorAll('.chatmode-card').forEach(card => {
+    this.querySelectorAll('.chatmode-card').forEach((card) => {
       card.querySelector('.btn-view')?.addEventListener('click', (e) => {
         e.stopPropagation();
         const id = card.getAttribute('data-id');
@@ -580,15 +584,15 @@ export class ChatmodeList extends HTMLElement {
   }
 
   filter(query: string, category?: string, tools?: string[]) {
-    this.filteredChatmodes = this.chatmodes.filter(chatmode => {
+    this.filteredChatmodes = this.chatmodes.filter((chatmode) => {
       // Text search
       if (query) {
         const searchText = (
-          chatmode.name + 
-          chatmode.frontmatter.description + 
+          chatmode.name +
+          chatmode.frontmatter.description +
           chatmode.content
         ).toLowerCase();
-        
+
         if (!searchText.includes(query.toLowerCase())) {
           return false;
         }
@@ -601,9 +605,7 @@ export class ChatmodeList extends HTMLElement {
 
       // Tools filter
       if (tools && tools.length > 0) {
-        const hasAllTools = tools.every(tool =>
-          chatmode.frontmatter.tools?.includes(tool)
-        );
+        const hasAllTools = tools.every((tool) => chatmode.frontmatter.tools?.includes(tool));
         if (!hasAllTools) {
           return false;
         }
@@ -649,7 +651,7 @@ class ChatmodeApp {
 
   private setupSearch() {
     const searchInput = document.getElementById('search-input') as HTMLInputElement;
-    
+
     searchInput.addEventListener('input', (e) => {
       const query = (e.target as HTMLInputElement).value;
       this.chatmodeList.filter(query);
@@ -664,9 +666,9 @@ class ChatmodeApp {
   private async showChatmode(id: string) {
     const response = await fetch(`/chatmodes/${id}.json`);
     const chatmode = await response.json();
-    
+
     this.chatmodeDisplay.chatmodeData = chatmode;
-    
+
     document.querySelector('.list-view')?.classList.add('hidden');
     document.querySelector('.detail-view')?.classList.remove('hidden');
   }
@@ -774,14 +776,14 @@ export class ChatmodeBuilder {
   private async writeChatmode(chatmode: ChatmodeFile): Promise<void> {
     const outputPath = `./output/chatmodes/${chatmode.filename}`;
     const content = this.formatChatmodeFile(chatmode);
-    
+
     await fs.writeFile(outputPath, content, 'utf-8');
   }
 
   private formatChatmodeFile(chatmode: ChatmodeFile): string {
     const yaml = require('js-yaml');
     const frontmatter = yaml.dump(chatmode.frontmatter);
-    
+
     return `---\n${frontmatter}---\n\n${chatmode.body}`;
   }
 }

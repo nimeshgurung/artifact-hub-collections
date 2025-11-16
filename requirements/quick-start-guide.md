@@ -144,7 +144,7 @@ program
   .action(async (input, options) => {
     console.log(`Converting ${input}...`);
     console.log('Options:', options);
-    
+
     // TODO: Implement conversion
     console.log('✓ Conversion complete (stub)');
   });
@@ -157,7 +157,7 @@ program
   .option('-o, --output <path>', 'Output directory')
   .action(async (repo, skill, options) => {
     console.log(`Importing ${skill} from ${repo}...`);
-    
+
     // TODO: Implement import
     console.log('✓ Import complete (stub)');
   });
@@ -355,7 +355,7 @@ async function loadSkills() {
   try {
     const response = await fetch('/data/skills.json');
     const data = await response.json();
-    
+
     displaySkills(data.skills);
   } catch (error) {
     console.error('Error loading skills:', error);
@@ -365,7 +365,7 @@ async function loadSkills() {
 
 function displaySkills(skills) {
   const container = document.getElementById('skills-list');
-  
+
   container.innerHTML = skills.map(skill => `
     <div class="skill-card">
       <h3>${skill.name}</h3>
@@ -490,13 +490,13 @@ export class ClaudeSkillParser {
   async parse(skillPath: string): Promise<ClaudeSkill> {
     // Read SKILL.md
     const content = await fs.readFile(`${skillPath}/SKILL.md`, 'utf-8');
-    
+
     // Parse frontmatter
     const { data, content: body } = matter(content);
-    
+
     // Find resources
     const resources = await this.findResources(skillPath);
-    
+
     return {
       name: data.name,
       description: data.description,
@@ -504,23 +504,23 @@ export class ClaudeSkillParser {
       resources,
     };
   }
-  
+
   private async findResources(skillPath: string) {
     const resources = {
       scripts: [],
       references: [],
       assets: [],
     };
-    
+
     // Check for resources directories
     try {
       const dirs = ['scripts', 'references', 'assets'];
-      
+
       for (const dir of dirs) {
         const dirPath = `${skillPath}/${dir}`;
         try {
           const files = await fs.readdir(dirPath);
-          resources[dir] = files.map(f => `${dir}/${f}`);
+          resources[dir] = files.map((f) => `${dir}/${f}`);
         } catch {
           // Directory doesn't exist
         }
@@ -528,7 +528,7 @@ export class ClaudeSkillParser {
     } catch (error) {
       console.error('Error finding resources:', error);
     }
-    
+
     return resources;
   }
 }
@@ -567,7 +567,7 @@ export class CopilotPromptGenerator {
       prompt: this.generatePrompt(claudeSkill),
     };
   }
-  
+
   private generatePrompt(skill: ClaudeSkill): string {
     return `# ${skill.name}
 
@@ -583,22 +583,20 @@ When the user's query relates to ${skill.name.toLowerCase()},
 activate this skill and follow the instructions above.
 `;
   }
-  
+
   private slugify(text: string): string {
     return text.toLowerCase().replace(/\s+/g, '-');
   }
-  
+
   private extractFirstParagraph(text: string): string {
     const paragraphs = text.split('\n\n');
     return paragraphs[0] || '';
   }
-  
+
   private extractTags(text: string): string[] {
     // Simple tag extraction - improve this
     const commonWords = ['test', 'debug', 'git', 'workflow'];
-    return commonWords.filter(word => 
-      text.toLowerCase().includes(word)
-    );
+    return commonWords.filter((word) => text.toLowerCase().includes(word));
   }
 }
 ```
@@ -617,35 +615,35 @@ import path from 'path';
 .action(async (input, options) => {
   const parser = new ClaudeSkillParser();
   const generator = new CopilotPromptGenerator();
-  
+
   console.log(`📖 Parsing ${input}...`);
   const claudeSkill = await parser.parse(input);
-  
+
   console.log(`🔄 Converting to Copilot format...`);
   const copilotSkill = generator.generate(claudeSkill);
-  
+
   if (options.dryRun) {
     console.log('Dry run - would create:');
     console.log(JSON.stringify(copilotSkill.metadata, null, 2));
     return;
   }
-  
+
   // Write output
   const outputDir = options.output;
   await fs.mkdir(outputDir, { recursive: true });
-  
+
   // Write skill.json
   await fs.writeFile(
     path.join(outputDir, 'skill.json'),
     JSON.stringify(copilotSkill.metadata, null, 2)
   );
-  
+
   // Write prompt.md
   await fs.writeFile(
     path.join(outputDir, 'prompt.md'),
     copilotSkill.prompt
   );
-  
+
   console.log(`✅ Skill converted to ${outputDir}`);
 });
 ```
@@ -754,15 +752,18 @@ git push origin feature/add-debugging-skill
 ## Resources
 
 ### Documentation
+
 - [GitLab Pages](https://docs.gitlab.com/ee/user/project/pages/)
 - [TypeScript Handbook](https://www.typescriptlang.org/docs/)
 - [Commander.js](https://github.com/tj/commander.js)
 
 ### Example Skills
+
 - [obra/superpowers](https://github.com/obra/superpowers)
 - [anthropics/skills](https://github.com/anthropics/skills)
 
 ### Community
+
 - [Your GitLab Project](https://gitlab.com/YOUR_USERNAME/copilot-skills-library)
 - Issues: Report bugs
 - MRs: Contribute skills
@@ -772,6 +773,7 @@ git push origin feature/add-debugging-skill
 ## Success Checklist
 
 After first hour:
+
 - [ ] Repository created and pushed
 - [ ] Node.js project setup
 - [ ] CLI tool working (stubs)
@@ -779,6 +781,7 @@ After first hour:
 - [ ] Website deployed
 
 After first day:
+
 - [ ] Parser implemented
 - [ ] Generator implemented
 - [ ] 5+ skills ported
@@ -786,6 +789,7 @@ After first day:
 - [ ] Filters working
 
 After first week:
+
 - [ ] 15+ skills ported
 - [ ] Documentation complete
 - [ ] Tests passing
@@ -794,6 +798,6 @@ After first week:
 
 ---
 
-**You're Ready!** Start with `git init` and follow the minute-by-minute guide above. 
+**You're Ready!** Start with `git init` and follow the minute-by-minute guide above.
 
 Good luck! 🚀

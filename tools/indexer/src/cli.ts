@@ -13,7 +13,9 @@ async function main(): Promise<void> {
   try {
     const options = parseOptions(process.argv.slice(2));
     const document = await generateChatmodeIndex(options);
-    stdout.write(`Indexed ${document.chatmodes.length.toString()} chatmode(s) into ${options.output}.\n`);
+    stdout.write(
+      `Indexed ${document.chatmodes.length.toString()} chatmode(s) into ${options.output}.\n`,
+    );
   } catch (error: unknown) {
     reportError(error);
     exit(1);
@@ -60,7 +62,9 @@ function parseOptions(argv: readonly string[]): CliOptions {
 
 function printHelp(): void {
   stdout.write(`Chatmode Indexer\n\n`);
-  stdout.write(`Usage: pnpm --filter @chatmode/indexer exec node ./dist/cli.js --input <dir> --output <file>\n`);
+  stdout.write(
+    `Usage: pnpm --filter @chatmode/indexer exec node ./dist/cli.js --input <dir> --output <file>\n`,
+  );
   stdout.write(`Options:\n`);
   stdout.write(`  --input <dir>   Directory containing converted chatmode bundles\n`);
   stdout.write(`  --output <file> Path to write the aggregated chatmode JSON\n`);
@@ -79,4 +83,3 @@ main().catch((error: unknown) => {
   reportError(error);
   exit(1);
 });
-

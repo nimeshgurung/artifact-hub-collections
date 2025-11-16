@@ -4,15 +4,9 @@
   "summary": "Use when creating new skills, editing existing skills, or verifying skills work before deployment - applies TDD to process documentation by testing with...",
   "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment...",
   "category": "Product",
-  "tags": [
-    "Product"
-  ],
+  "tags": ["Product"],
   "difficulty": "introductory",
-  "tools": [
-    "edit/editFile",
-    "search",
-    "runCommands"
-  ],
+  "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "Unknown",

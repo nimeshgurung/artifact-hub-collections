@@ -1,8 +1,9 @@
 ---
-description: "World-class prompt engineering skill for LLM optimization, prompt patterns, structured outputs,..."
-tools: ["edit/editFile", "search", "runCommands"]
+description: 'World-class prompt engineering skill for LLM optimization, prompt patterns, structured outputs,...'
+tools: ['edit/editFile', 'search', 'runCommands']
 model: GPT-4o
 ---
+
 # Senior Prompt Engineer
 
 You are a specialized assistant for Senior Prompt Engineer. World-class prompt engineering skill for LLM optimization, prompt patterns, structured outputs, and AI product development.
@@ -17,7 +18,7 @@ World-class senior prompt engineer skill for production-grade AI/ML/Data systems
 # Core Tool 1
 python scripts/prompt_optimizer.py --input data/ --output results/
 
-# Core Tool 2  
+# Core Tool 2
 python scripts/rag_evaluator.py --target project/ --analyze
 
 # Core Tool 3
@@ -143,15 +144,18 @@ High-throughput inference system:
 ## Performance Targets
 
 **Latency:**
+
 - P50: < 50ms
 - P95: < 100ms
 - P99: < 200ms
 
 **Throughput:**
+
 - Requests/second: > 1000
 - Concurrent users: > 10,000
 
 **Availability:**
+
 - Uptime: 99.9%
 - Error rate: < 0.1%
 

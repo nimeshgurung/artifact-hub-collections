@@ -20,7 +20,7 @@ This document enumerates the non-negotiable TypeScript rules that govern the Cha
 ## Compiler Strictness
 
 - Enable `strict`, `noImplicitAny`, `noImplicitThis`, `useUnknownInCatchVariables`, `noUncheckedIndexedAccess`, `exactOptionalPropertyTypes`, and `noPropertyAccessFromIndexSignature`.
-- Disallow *all* type assertions (`as`, angle-bracket syntax) and the `satisfies` operator for downcasting. Prefer explicit types or discriminated unions instead of asserting.
+- Disallow _all_ type assertions (`as`, angle-bracket syntax) and the `satisfies` operator for downcasting. Prefer explicit types or discriminated unions instead of asserting.
 - Ban the `any` keyword entirely (enforced via ESLint `@typescript-eslint/no-explicit-any` set to `"error"`). Use `unknown` + type guards where uncertainty exists.
 - Require explicit return types for exported functions and class members.
 - For JSON imports and dynamic data, introduce parsing layers (Zod/Valibot) to narrow types rather than assertion.
@@ -61,4 +61,3 @@ This document enumerates the non-negotiable TypeScript rules that govern the Cha
 - [ ] Pilot repository conversion obeys this document in first PR.
 
 Once these items are complete and approved, subsequent phases can inherit without renegotiating strictness.
-

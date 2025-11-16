@@ -4,15 +4,9 @@
   "summary": "Toolkit for creating animated GIFs optimized for Slack, with validators for size constraints and composable animation primitives.",
   "description": "Toolkit for creating animated GIFs optimized for Slack, with validators for size constraints and...",
   "category": "Product",
-  "tags": [
-    "Product"
-  ],
+  "tags": ["Product"],
   "difficulty": "introductory",
-  "tools": [
-    "edit/editFile",
-    "search",
-    "runCommands"
-  ],
+  "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "Complete terms in LICENSE.txt",

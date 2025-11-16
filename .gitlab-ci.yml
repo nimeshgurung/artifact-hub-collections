@@ -9,11 +9,11 @@ stages:
 
 variables:
   NODE_ENV: test
-  PNPM_HOME: "$CI_PROJECT_DIR/.pnpm"
-  PNPM_CACHE_DIR: "$CI_PROJECT_DIR/.pnpm-store"
+  PNPM_HOME: '$CI_PROJECT_DIR/.pnpm'
+  PNPM_CACHE_DIR: '$CI_PROJECT_DIR/.pnpm-store'
 
 cache:
-  key: "$CI_COMMIT_REF_SLUG"
+  key: '$CI_COMMIT_REF_SLUG'
   paths:
     - .pnpm-store/
   policy: pull-push
@@ -32,19 +32,19 @@ lint:
 
 typecheck:
   stage: typecheck
-  needs: ["lint"]
+  needs: ['lint']
   script:
     - pnpm typecheck
 
 test:
   stage: test
-  needs: ["typecheck"]
+  needs: ['typecheck']
   script:
     - pnpm test
 
 build:
   stage: build
-  needs: ["test"]
+  needs: ['test']
   script:
     - pnpm build
   artifacts:
@@ -55,7 +55,7 @@ build:
 
 pages:
   stage: deploy
-  needs: ["build"]
+  needs: ['build']
   script:
     # Generate chatmodes from skills
     - pnpm run generate

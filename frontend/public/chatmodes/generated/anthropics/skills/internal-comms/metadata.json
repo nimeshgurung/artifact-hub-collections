@@ -4,15 +4,9 @@
   "summary": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use.",
   "description": "A set of resources to help me write all kinds of internal communications, using the formats that...",
   "category": "Product",
-  "tags": [
-    "Product"
-  ],
+  "tags": ["Product"],
   "difficulty": "introductory",
-  "tools": [
-    "edit/editFile",
-    "search",
-    "runCommands"
-  ],
+  "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "Complete terms in LICENSE.txt",

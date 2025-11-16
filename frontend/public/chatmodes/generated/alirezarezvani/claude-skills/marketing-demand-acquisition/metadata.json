@@ -4,15 +4,9 @@
   "summary": "Multi-channel demand generation, paid media optimization, SEO strategy, and partnership programs for Series A+ startups.",
   "description": "Multi-channel demand generation, paid media optimization, SEO strategy, and partnership programs...",
   "category": "Product",
-  "tags": [
-    "Product"
-  ],
+  "tags": ["Product"],
   "difficulty": "introductory",
-  "tools": [
-    "edit/editFile",
-    "search",
-    "runCommands"
-  ],
+  "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "MIT",

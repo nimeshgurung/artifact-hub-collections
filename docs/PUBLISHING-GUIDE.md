@@ -85,15 +85,15 @@ To publish chatmodes for the extension, you need:
 
 ```json
 {
-  "id": "my-chatmode",                    // REQUIRED: [a-z0-9-]+
-  "type": "chatmode",                     // REQUIRED: "chatmode" | "instructions" | "prompt"
-  "name": "Display Name",                 // REQUIRED: 1-100 chars
-  "description": "What it does",          // REQUIRED: 1-500 chars
+  "id": "my-chatmode", // REQUIRED: [a-z0-9-]+
+  "type": "chatmode", // REQUIRED: "chatmode" | "instructions" | "prompt"
+  "name": "Display Name", // REQUIRED: 1-100 chars
+  "description": "What it does", // REQUIRED: 1-500 chars
   "path": "chatmodes/my-chatmode.chatmode.md", // REQUIRED: relative to repo root
-  "version": "1.0.0",                     // REQUIRED: semver format (X.Y.Z)
-  "category": "Development",              // REQUIRED
-  "tags": ["tag1"],                       // REQUIRED: 1-20 tags
-  "dependencies": []                      // REQUIRED: can be empty array
+  "version": "1.0.0", // REQUIRED: semver format (X.Y.Z)
+  "category": "Development", // REQUIRED
+  "tags": ["tag1"], // REQUIRED: 1-20 tags
+  "dependencies": [] // REQUIRED: can be empty array
 }
 ```
 
@@ -101,33 +101,37 @@ To publish chatmodes for the extension, you need:
 
 ```json
 {
-  "id": "chatmode-id",                    // REQUIRED: ^[a-z0-9-]+$
-  "type": "chatmode",                     // REQUIRED
-  "name": "Chatmode Name",                // REQUIRED: 1-100 chars
-  "description": "Full description",      // REQUIRED: 1-500 chars
-  "path": "chatmodes/file.chatmode.md",  // REQUIRED
-  "version": "1.0.0",                     // REQUIRED: ^\d+\.\d+\.\d+$
-  "author": {                             // OPTIONAL
+  "id": "chatmode-id", // REQUIRED: ^[a-z0-9-]+$
+  "type": "chatmode", // REQUIRED
+  "name": "Chatmode Name", // REQUIRED: 1-100 chars
+  "description": "Full description", // REQUIRED: 1-500 chars
+  "path": "chatmodes/file.chatmode.md", // REQUIRED
+  "version": "1.0.0", // REQUIRED: ^\d+\.\d+\.\d+$
+  "author": {
+    // OPTIONAL
     "name": "Author Name",
     "url": "https://author.com"
   },
-  "category": "Development",              // REQUIRED
-  "tags": ["typescript", "expert"],       // REQUIRED: min 1, max 20
-  "keywords": ["typescript", "types"],    // OPTIONAL
-  "language": ["TypeScript"],             // OPTIONAL
-  "framework": ["React", "Node"],         // OPTIONAL
-  "difficulty": "intermediate",           // OPTIONAL: "beginner" | "intermediate" | "advanced"
-  "estimatedTime": "Immediate",           // OPTIONAL
-  "compatibility": {                      // OPTIONAL
+  "category": "Development", // REQUIRED
+  "tags": ["typescript", "expert"], // REQUIRED: min 1, max 20
+  "keywords": ["typescript", "types"], // OPTIONAL
+  "language": ["TypeScript"], // OPTIONAL
+  "framework": ["React", "Node"], // OPTIONAL
+  "difficulty": "intermediate", // OPTIONAL: "beginner" | "intermediate" | "advanced"
+  "estimatedTime": "Immediate", // OPTIONAL
+  "compatibility": {
+    // OPTIONAL
     "vscode": ">=1.95.0",
     "copilot": ">=1.200.0"
   },
-  "dependencies": [],                     // REQUIRED: array of artifact IDs
-  "supportingFiles": [                    // OPTIONAL: paths to scripts, references, etc.
+  "dependencies": [], // REQUIRED: array of artifact IDs
+  "supportingFiles": [
+    // OPTIONAL: paths to scripts, references, etc.
     "chatmodes/my-chatmode/scripts/tool.py",
     "chatmodes/my-chatmode/references/guide.md"
   ],
-  "metadata": {                           // OPTIONAL: any additional metadata
+  "metadata": {
+    // OPTIONAL: any additional metadata
     "downloads": 1234,
     "rating": 4.8,
     "lastUpdated": "2025-11-13T19:42:37.219Z",
@@ -143,10 +147,11 @@ To publish chatmodes for the extension, you need:
 
 ```markdown
 ---
-description: "Concise description (under 100 chars recommended)"
-tools: ["edit/editFile", "search", "runCommands"]
+description: 'Concise description (under 100 chars recommended)'
+tools: ['edit/editFile', 'search', 'runCommands']
 model: GPT-4o
 ---
+
 # Chatmode Title
 
 Your chatmode instructions go here...
@@ -154,11 +159,11 @@ Your chatmode instructions go here...
 
 ### Frontmatter Requirements
 
-| Field | Type | Required | Values | Notes |
-|-------|------|----------|--------|-------|
-| `description` | string | ✅ | Any text | Keep concise, under 100 chars |
-| `tools` | array | ✅ | See below | Array format: `["tool1", "tool2"]` |
-| `model` | string | ✅ | See below | Model identifier |
+| Field         | Type   | Required | Values    | Notes                              |
+| ------------- | ------ | -------- | --------- | ---------------------------------- |
+| `description` | string | ✅       | Any text  | Keep concise, under 100 chars      |
+| `tools`       | array  | ✅       | See below | Array format: `["tool1", "tool2"]` |
+| `model`       | string | ✅       | See below | Model identifier                   |
 
 ### Valid Tool Names
 
@@ -169,6 +174,7 @@ Must use these exact names (VSCode chatmode standard):
 ```
 
 **DO NOT USE:**
+
 - ❌ `"codebase"` → Use `"search"` instead
 - ❌ `"editFiles"` → Use `"edit/editFile"` (singular!)
 - ❌ `"terminal"` → Use `"runCommands"` instead
@@ -218,11 +224,13 @@ The extension will copy these file types:
 ### File Naming Conventions
 
 **DO:**
+
 - ✅ Use descriptive names: `user_story_generator.py`
 - ✅ Use underscores or hyphens: `api-guide.md`, `api_reference.md`
 - ✅ Include real content, not placeholders
 
 **DON'T:**
+
 - ❌ Use placeholder names: `example.py`, `example_asset.txt`, `template.md`
 - ❌ Include empty placeholder files
 - ❌ Use files with "this is a placeholder" content
@@ -277,6 +285,7 @@ my-chatmodes-repo/
 ### Catalog Validation
 
 ✅ **Must Have:**
+
 - `version` field (semver: "1.0.0")
 - `catalog.id` (lowercase, hyphens only: `^[a-z0-9-]+$`)
 - `catalog.name` (1-100 characters)
@@ -290,6 +299,7 @@ my-chatmodes-repo/
 ### Artifact Validation
 
 ✅ **Must Have:**
+
 - `id` (lowercase, hyphens only: `^[a-z0-9-]+$`)
 - `type` (chatmode/instructions/prompt/task/profile)
 - `name` (1-100 characters)
@@ -303,6 +313,7 @@ my-chatmodes-repo/
 ### Chatmode File Validation
 
 ✅ **Must Have:**
+
 - YAML frontmatter delimiters (`---`)
 - `description` field
 - `tools` field (array format)
@@ -310,6 +321,7 @@ my-chatmodes-repo/
 - At least one line of content after frontmatter
 
 ❌ **Common Errors:**
+
 ```yaml
 # WRONG - tools as YAML list
 tools:
@@ -365,6 +377,7 @@ skills/my-chatmode/
 ### Step 3: Convert to Chatmode Format
 
 **Option A: Use our converter**
+
 ```bash
 git clone https://gitlab.com/ai8994945/chatmode.git
 cd chatmode
@@ -383,10 +396,11 @@ Create `.chatmode.md` file with proper frontmatter:
 
 ```markdown
 ---
-description: "Short description under 100 chars"
-tools: ["edit/editFile", "search", "runCommands"]
+description: 'Short description under 100 chars'
+tools: ['edit/editFile', 'search', 'runCommands']
 model: GPT-4o
 ---
+
 # Your Chatmode Title
 
 Instructions here...
@@ -452,51 +466,53 @@ git push origin main
 
 ### Catalog Object
 
-| Field | Type | Required | Format | Example |
-|-------|------|----------|--------|---------|
-| `id` | string | ✅ | `^[a-z0-9-]+$` | `"my-chatmodes"` |
-| `name` | string | ✅ | 1-100 chars | `"My Collection"` |
-| `description` | string | ✅ | 1-500 chars | `"Specialized chatmodes for..."` |
-| `author.name` | string | ✅ | Any | `"John Doe"` |
-| `author.email` | string | ❌ | Valid email | `"john@example.com"` |
-| `author.url` | string | ❌ | Valid URL | `"https://john.com"` |
-| `repository.type` | string | ✅ | See below | `"gitlab"` |
-| `repository.url` | string | ✅ | Valid URL | `"https://gitlab.com/..."` |
-| `repository.branch` | string | ❌ | Any | `"main"` (default) |
-| `license` | string | ✅ | Any | `"MIT"` |
-| `homepage` | string | ❌ | Valid URL | `"https://docs.site.com"` |
-| `tags` | string[] | ❌ | Any | `["ai", "coding"]` |
-| `categories` | string[] | ❌ | Any | `["Development"]` |
+| Field               | Type     | Required | Format         | Example                          |
+| ------------------- | -------- | -------- | -------------- | -------------------------------- |
+| `id`                | string   | ✅       | `^[a-z0-9-]+$` | `"my-chatmodes"`                 |
+| `name`              | string   | ✅       | 1-100 chars    | `"My Collection"`                |
+| `description`       | string   | ✅       | 1-500 chars    | `"Specialized chatmodes for..."` |
+| `author.name`       | string   | ✅       | Any            | `"John Doe"`                     |
+| `author.email`      | string   | ❌       | Valid email    | `"john@example.com"`             |
+| `author.url`        | string   | ❌       | Valid URL      | `"https://john.com"`             |
+| `repository.type`   | string   | ✅       | See below      | `"gitlab"`                       |
+| `repository.url`    | string   | ✅       | Valid URL      | `"https://gitlab.com/..."`       |
+| `repository.branch` | string   | ❌       | Any            | `"main"` (default)               |
+| `license`           | string   | ✅       | Any            | `"MIT"`                          |
+| `homepage`          | string   | ❌       | Valid URL      | `"https://docs.site.com"`        |
+| `tags`              | string[] | ❌       | Any            | `["ai", "coding"]`               |
+| `categories`        | string[] | ❌       | Any            | `["Development"]`                |
 
 **Repository Types:**
+
 - `"gitlab"` - GitLab repositories
 - `"github"` - GitHub repositories
 - `"generic"` - Any other public URL
 
 ### Artifact Object
 
-| Field | Type | Required | Format | Example |
-|-------|------|----------|--------|---------|
-| `id` | string | ✅ | `^[a-z0-9-]+$` | `"typescript-expert"` |
-| `type` | string | ✅ | See below | `"chatmode"` |
-| `name` | string | ✅ | 1-100 chars | `"TypeScript Expert"` |
-| `description` | string | ✅ | 1-500 chars | `"Expert guidance for..."` |
-| `path` | string | ✅ | Relative path | `"chatmodes/ts.chatmode.md"` |
-| `version` | string | ✅ | `^\d+\.\d+\.\d+$` | `"1.2.3"` |
-| `author` | object | ❌ | See catalog author | `{"name": "..."}` |
-| `category` | string | ✅ | Any | `"Development"` |
-| `tags` | string[] | ✅ | 1-20 items | `["typescript", "expert"]` |
-| `keywords` | string[] | ❌ | Any | `["type-safety", "patterns"]` |
-| `language` | string[] | ❌ | Any | `["TypeScript", "JavaScript"]` |
-| `framework` | string[] | ❌ | Any | `["React", "Vue"]` |
-| `difficulty` | string | ❌ | See below | `"intermediate"` |
-| `estimatedTime` | string | ❌ | Any | `"Immediate"`, `"5 minutes"` |
-| `compatibility` | object | ❌ | Version ranges | `{"vscode": ">=1.95.0"}` |
-| `dependencies` | string[] | ✅ | Array of IDs | `["other-chatmode"]` |
-| `supportingFiles` | string[] | ❌ | Relative paths | See below |
-| `metadata` | object | ❌ | Any key-value | Custom fields |
+| Field             | Type     | Required | Format             | Example                        |
+| ----------------- | -------- | -------- | ------------------ | ------------------------------ |
+| `id`              | string   | ✅       | `^[a-z0-9-]+$`     | `"typescript-expert"`          |
+| `type`            | string   | ✅       | See below          | `"chatmode"`                   |
+| `name`            | string   | ✅       | 1-100 chars        | `"TypeScript Expert"`          |
+| `description`     | string   | ✅       | 1-500 chars        | `"Expert guidance for..."`     |
+| `path`            | string   | ✅       | Relative path      | `"chatmodes/ts.chatmode.md"`   |
+| `version`         | string   | ✅       | `^\d+\.\d+\.\d+$`  | `"1.2.3"`                      |
+| `author`          | object   | ❌       | See catalog author | `{"name": "..."}`              |
+| `category`        | string   | ✅       | Any                | `"Development"`                |
+| `tags`            | string[] | ✅       | 1-20 items         | `["typescript", "expert"]`     |
+| `keywords`        | string[] | ❌       | Any                | `["type-safety", "patterns"]`  |
+| `language`        | string[] | ❌       | Any                | `["TypeScript", "JavaScript"]` |
+| `framework`       | string[] | ❌       | Any                | `["React", "Vue"]`             |
+| `difficulty`      | string   | ❌       | See below          | `"intermediate"`               |
+| `estimatedTime`   | string   | ❌       | Any                | `"Immediate"`, `"5 minutes"`   |
+| `compatibility`   | object   | ❌       | Version ranges     | `{"vscode": ">=1.95.0"}`       |
+| `dependencies`    | string[] | ✅       | Array of IDs       | `["other-chatmode"]`           |
+| `supportingFiles` | string[] | ❌       | Relative paths     | See below                      |
+| `metadata`        | object   | ❌       | Any key-value      | Custom fields                  |
 
 **Artifact Types:**
+
 - `"chatmode"` - GitHub Copilot chatmode
 - `"instructions"` - GitHub Copilot instructions
 - `"prompt"` - Reusable prompt
@@ -504,11 +520,13 @@ git push origin main
 - `"profile"` - Collection of artifacts
 
 **Difficulty Levels:**
+
 - `"beginner"` or `"introductory"`
 - `"intermediate"`
 - `"advanced"`
 
 **Supporting Files Format:**
+
 ```json
 "supportingFiles": [
   "chatmodes/chatmode-id/scripts/tool.py",
@@ -523,6 +541,7 @@ git push origin main
 Suggested categories for better discoverability:
 
 ### Software Engineering
+
 - `"Development"` - General coding assistance
 - `"Testing"` - Testing strategies and tools
 - `"CI/CD"` or `"CI CD Pipeline"` - DevOps and deployment
@@ -530,11 +549,13 @@ Suggested categories for better discoverability:
 - `"AI Engineering"` - LLM, prompt engineering, MCP
 
 ### Product & Design
+
 - `"Product"` - Product management
 - `"Design"` - UI/UX design
 - `"Documentation"` - Technical writing
 
 ### Business
+
 - `"Strategy"` - Business strategy
 - `"Leadership"` - Management and leadership
 - `"Marketing"` - Marketing and content
@@ -544,11 +565,13 @@ Suggested categories for better discoverability:
 Use specific, searchable tags:
 
 **Good Tags:**
+
 - `"typescript"`, `"python"`, `"react"`
 - `"api-design"`, `"code-review"`, `"tdd"`
 - `"product-strategy"`, `"user-stories"`
 
 **Avoid Generic Tags:**
+
 - ❌ `"coding"`, `"programming"`, `"development"` (too broad)
 - ❌ `"help"`, `"assistant"`, `"ai"` (not descriptive)
 
@@ -557,27 +580,32 @@ Use specific, searchable tags:
 ### GitLab Repositories
 
 **Catalog URL:**
+
 ```
 https://gitlab.com/username/repo/-/raw/main/catalog.json
 ```
 
 **File URLs (auto-generated by extension):**
+
 ```
 https://gitlab.com/username/repo/-/raw/main/{path}
 ```
 
 Example:
+
 - Main: `https://gitlab.com/username/repo/-/raw/main/chatmodes/my-chatmode.chatmode.md`
 - Script: `https://gitlab.com/username/repo/-/raw/main/chatmodes/my-chatmode/scripts/tool.py`
 
 ### GitHub Repositories
 
 **Catalog URL:**
+
 ```
 https://raw.githubusercontent.com/username/repo/main/catalog.json
 ```
 
 **File URLs:**
+
 ```
 https://raw.githubusercontent.com/username/repo/main/{path}
 ```
@@ -587,6 +615,7 @@ https://raw.githubusercontent.com/username/repo/main/{path}
 ### Description Writing
 
 **Good Descriptions:**
+
 ```
 "Expert TypeScript guidance with type-safe patterns and architectural best practices"
 "Generate INVEST-compliant user stories with automated acceptance criteria"
@@ -594,6 +623,7 @@ https://raw.githubusercontent.com/username/repo/main/{path}
 ```
 
 **Poor Descriptions:**
+
 ```
 "A chatmode for TypeScript"  // Too vague
 "This helps with coding"      // Not specific
@@ -603,6 +633,7 @@ https://raw.githubusercontent.com/username/repo/main/{path}
 ### Supporting Files Best Practices
 
 **DO:**
+
 - ✅ Include only files referenced in the chatmode
 - ✅ Use meaningful names
 - ✅ Add comments/docstrings in scripts
@@ -610,6 +641,7 @@ https://raw.githubusercontent.com/username/repo/main/{path}
 - ✅ Include dependencies (like `requirements.txt`)
 
 **DON'T:**
+
 - ❌ Include placeholder files
 - ❌ Include binary files (images should be minimal)
 - ❌ Include generated files
@@ -697,6 +729,7 @@ Here's a complete working example:
 ### Issue: Chatmode not loading
 
 **Check:**
+
 1. Is `path` correct relative to repo root?
 2. Is file publicly accessible?
 3. Is frontmatter valid YAML?
@@ -705,6 +738,7 @@ Here's a complete working example:
 ### Issue: Supporting files not downloading
 
 **Check:**
+
 1. Are paths in `supportingFiles` correct?
 2. Are files publicly accessible?
 3. Are paths relative to repo root?
@@ -713,6 +747,7 @@ Here's a complete working example:
 ### Issue: Extension shows validation error
 
 **Check:**
+
 1. Is `version` in semver format (X.Y.Z)?
 2. Is `id` lowercase with hyphens only?
 3. Does `tags` array have at least one item?
@@ -721,11 +756,13 @@ Here's a complete working example:
 ## Reference Implementation
 
 See our catalog for a complete example:
+
 ```
 https://gitlab.com/ai8994945/chatmode/-/raw/main/copilot-catalog.json
 ```
 
 Browse chatmodes with supporting files:
+
 - `ceo-advisor` - 3 references + 2 scripts
 - `mcp-builder` - 4 references + 3 scripts
 - `agile-product-owner` - 1 script
@@ -764,10 +801,7 @@ To get your catalog listed in the default extension repositories:
 ## Support
 
 For questions or issues:
+
 - 📖 Documentation: https://gitlab.com/ai8994945/chatmode
 - 🐛 Issues: https://gitlab.com/ai8994945/chatmode/-/issues
 - 💬 Discussions: https://gitlab.com/ai8994945/chatmode/-/merge_requests
-
-
-
-

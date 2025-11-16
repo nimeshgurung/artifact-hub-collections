@@ -7,7 +7,7 @@ const skillCategories: [SkillCategory, ...SkillCategory[]] = [
   'collaboration',
   'git-workflow',
   'meta',
-  'general'
+  'general',
 ];
 
 const nonEmptyString = z.string().trim().min(1);
@@ -17,26 +17,26 @@ const keywordArray = z.array(nonEmptyString).min(1, 'At least one keyword is req
 const skillTriggerKeywordsSchema = z.object({
   strong: keywordArray,
   medium: z.array(nonEmptyString).default([]),
-  weak: z.array(nonEmptyString).default([])
+  weak: z.array(nonEmptyString).default([]),
 });
 
 const skillTriggersSchema = z.object({
   keywords: skillTriggerKeywordsSchema,
   guardrails: z.array(nonEmptyString).optional(),
-  conversationStarters: z.array(nonEmptyString).optional()
+  conversationStarters: z.array(nonEmptyString).optional(),
 });
 
 const skillPromptSchema = z.object({
   overview: nonEmptyString,
   instructions: nonEmptyString,
   triggers: skillTriggersSchema,
-  reminders: z.array(nonEmptyString).optional()
+  reminders: z.array(nonEmptyString).optional(),
 });
 
 const skillMetadataLinksSchema = z.object({
   source: nonEmptyString,
   documentation: nonEmptyString.optional(),
-  repository: nonEmptyString.optional()
+  repository: nonEmptyString.optional(),
 });
 
 const semverPattern = /^\d+\.\d+\.\d+(?:-[0-9A-Za-z-.]+)?$/u;
@@ -54,7 +54,7 @@ const skillMetadataSchema = z.object({
   tags: z.array(nonEmptyString).default([]),
   license: nonEmptyString,
   author: nonEmptyString,
-  links: skillMetadataLinksSchema
+  links: skillMetadataLinksSchema,
 });
 
 const skillExampleSchema = z.object({
@@ -63,20 +63,20 @@ const skillExampleSchema = z.object({
   description: nonEmptyString.optional(),
   language: nonEmptyString,
   prompt: nonEmptyString,
-  response: nonEmptyString.optional()
+  response: nonEmptyString.optional(),
 });
 
 const skillTemplateSchema = z.object({
   id: z.string().trim().min(1),
   title: nonEmptyString,
   language: nonEmptyString,
-  content: nonEmptyString
+  content: nonEmptyString,
 });
 
 const skillResourceSchema = z.object({
   title: nonEmptyString,
   url: nonEmptyString.url('Resource URL must be valid.'),
-  description: nonEmptyString.optional()
+  description: nonEmptyString.optional(),
 });
 
 export const skillDocumentSchema = z.object({
@@ -84,7 +84,7 @@ export const skillDocumentSchema = z.object({
   prompt: skillPromptSchema,
   examples: z.array(skillExampleSchema).optional(),
   templates: z.array(skillTemplateSchema).optional(),
-  resources: z.array(skillResourceSchema).optional()
+  resources: z.array(skillResourceSchema).optional(),
 });
 
 type SkillDocument = z.infer<typeof skillDocumentSchema>;
@@ -101,4 +101,3 @@ export function parseSkillDocument(input: unknown): CopilotSkill {
 export function isSkillDocument(input: unknown): input is CopilotSkill {
   return skillDocumentSchema.safeParse(input).success;
 }
-

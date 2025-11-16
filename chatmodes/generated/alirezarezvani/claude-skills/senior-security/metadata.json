@@ -4,15 +4,9 @@
   "summary": "Comprehensive security engineering skill for application security, penetration testing, security architecture, and compliance auditing.",
   "description": "Comprehensive security engineering skill for application security, penetration testing, security...",
   "category": "Product",
-  "tags": [
-    "Product"
-  ],
+  "tags": ["Product"],
   "difficulty": "introductory",
-  "tools": [
-    "edit/editFile",
-    "search",
-    "runCommands"
-  ],
+  "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "Unknown",

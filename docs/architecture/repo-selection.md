@@ -12,4 +12,3 @@
   2. Unit tests validate metadata mapping and Markdown body transfer.
   3. Verification log (`docs/architecture/pilot-findings.md`) records conversion outcome and issues.
 - **Dependencies:** None beyond local TypeScript toolchain. Generalized monorepo tooling comes in Phase 2.
-

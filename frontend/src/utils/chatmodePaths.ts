@@ -15,10 +15,3 @@ export function resolveChatmodeAssetPath(input: string): string {
 
   return `/chatmodes/${trimmed.replace(/^\/+/, '')}`;
 }
-
-
-
-
-
-
-

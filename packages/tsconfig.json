@@ -1,9 +1,5 @@
 {
   "extends": "../tsconfig.base.json",
   "files": [],
-  "references": [
-    { "path": "./types" },
-    { "path": "./validation" }
-  ]
+  "references": [{ "path": "./types" }, { "path": "./validation" }]
 }
-

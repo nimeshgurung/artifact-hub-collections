@@ -9,7 +9,7 @@ This repository now ships an end-to-end workflow for converting Claude skills in
 3. **Chatmode conversion** – Each `SKILL.md` is processed by `@chatmode/tools-converter`. The converter now emits:
    - `<chatmode-id>.chatmode.md` (VS Code custom mode markdown)
    - `metadata.json` (normalized metadata compatible with the explorer and API consumers)
-   Validation leverages `@chatmode/validation` to guarantee frontmatter constraints and schema compliance.
+     Validation leverages `@chatmode/validation` to guarantee frontmatter constraints and schema compliance.
 4. **Indexing** – `@chatmode/indexer` aggregates the generated chatmodes into `chatmodes/index.json`, which is consumed by the frontend.
 
 Running the full pipeline:
@@ -48,11 +48,3 @@ The explorer has been refactored to load `chatmodes/index.json` at runtime and l
 - Add new repositories by extending `CLAUDE_REPOSITORIES` in `scripts/index.ts` and re-running the pipeline.
 - Use `CHATMODE_SKIP_DOWNLOAD=1 pnpm --filter @chatmode/scripts generate` to reconvert existing raw skills without cloning.
 - The frontend automatically refreshes when `chatmodes/index.json` updates; no additional bundler configuration is required.
-
-
-
-
-
-
-
-

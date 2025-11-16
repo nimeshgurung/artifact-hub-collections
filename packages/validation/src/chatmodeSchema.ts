@@ -8,21 +8,21 @@ const chatmodeHandoffSchema = z.object({
   label: nonEmptyString,
   agent: nonEmptyString,
   prompt: nonEmptyString.optional(),
-  send: z.boolean().optional()
+  send: z.boolean().optional(),
 });
 
 const chatmodeFrontmatterSchema = z.object({
   description: nonEmptyString.max(100, 'Chatmode description must be at most 100 characters.'),
   tools: z.array(nonEmptyString).default([]),
   model: nonEmptyString.optional(),
-  handoffs: z.array(chatmodeHandoffSchema).optional()
+  handoffs: z.array(chatmodeHandoffSchema).optional(),
 });
 
 const chatmodeMetadataSourceSchema = z.object({
   url: nonEmptyString.url('Source URL must be valid.'),
   owner: nonEmptyString.optional(),
   repository: nonEmptyString.optional(),
-  path: nonEmptyString.optional()
+  path: nonEmptyString.optional(),
 });
 
 const chatmodeMetadataSchemaInternal = z.object({
@@ -42,7 +42,7 @@ const chatmodeMetadataSchemaInternal = z.object({
     'collaboration',
     'git-workflow',
     'meta',
-    'general'
+    'general',
   ]),
   tags: z.array(nonEmptyString).default([]),
   difficulty: z.enum(['introductory', 'intermediate', 'advanced']),
@@ -53,7 +53,7 @@ const chatmodeMetadataSchemaInternal = z.object({
   version: nonEmptyString,
   source: chatmodeMetadataSourceSchema,
   updatedAt: z.string().datetime({ offset: true }),
-  handoffs: z.array(chatmodeHandoffSchema).optional()
+  handoffs: z.array(chatmodeHandoffSchema).optional(),
 });
 
 export type ChatmodeFrontmatter = z.infer<typeof chatmodeFrontmatterSchema>;
@@ -103,7 +103,7 @@ export function parseChatmodeDocument(raw: string): ChatmodeDocument {
 
   return {
     frontmatter: parsedFrontmatter,
-    body
+    body,
   };
 }
 
@@ -127,4 +127,3 @@ function parseYamlSafe(input: string): unknown {
   }
   return parser(input);
 }
-

@@ -16,12 +16,8 @@
     },
     "license": "MIT",
     "homepage": "https://gitlab.com/ai8994945/chatmode",
-    "tags": [
-      "Product"
-    ],
-    "categories": [
-      "Product"
-    ]
+    "tags": ["Product"],
+    "categories": ["Product"]
   },
   "artifacts": [
     {
@@ -36,23 +32,15 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/agile-product-owner"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/agile-product-owner/scripts/user_story_generator.py"
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.291Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/agile-product-owner"
       }
@@ -69,20 +57,12 @@
         "url": "https://github.com/anthropics/skills/tree/main/brand-guidelines"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.476Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/brand-guidelines"
       }
@@ -99,12 +79,8 @@
         "url": "https://github.com/anthropics/skills/tree/main/artifacts-builder"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/anthropics/skills/artifacts-builder/scripts/bundle-artifact.sh",
@@ -113,11 +89,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.466Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/artifacts-builder"
       }
@@ -134,20 +106,12 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/brainstorming"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.681Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/brainstorming"
       }
@@ -164,12 +128,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/ceo-advisor"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/ceo-advisor/references/board_governance_investor_relations.md",
@@ -180,11 +140,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:39.906Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/ceo-advisor"
       }
@@ -201,20 +157,12 @@
         "url": "https://github.com/anthropics/skills/tree/main/algorithmic-art"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.461Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/algorithmic-art"
       }
@@ -231,20 +179,12 @@
         "url": "https://github.com/anthropics/skills/tree/main/canvas-design"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.479Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/canvas-design"
       }
@@ -261,12 +201,8 @@
         "url": "https://github.com/anthropics/skills/tree/main/internal-comms"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/anthropics/skills/internal-comms/examples/3p-updates.md",
@@ -276,11 +212,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.580Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/internal-comms"
       }
@@ -297,20 +229,12 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/using-superpowers"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.839Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/using-superpowers"
       }
@@ -327,20 +251,12 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/receiving-code-review"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.709Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/receiving-code-review"
       }
@@ -357,12 +273,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/code-reviewer"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/code-reviewer/references/code_review_checklist.md",
@@ -374,11 +286,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:39.960Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/code-reviewer"
       }
@@ -395,20 +303,12 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/condition-based-waiting"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.686Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/condition-based-waiting"
       }
@@ -425,12 +325,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/content-creator"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/content-creator/assets/content_calendar_template.md",
@@ -442,11 +338,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.265Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/content-creator"
       }
@@ -463,12 +355,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/cto-advisor"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/cto-advisor/references/architecture_decision_records.md",
@@ -479,11 +367,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:39.941Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/cto-advisor"
       }
@@ -500,20 +384,12 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/defense-in-depth"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.690Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/defense-in-depth"
       }
@@ -530,20 +406,12 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/dispatching-parallel-agents"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.693Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/dispatching-parallel-agents"
       }
@@ -560,12 +428,8 @@
         "url": "https://github.com/anthropics/skills/tree/main/document-skills/docx"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/anthropics/skills/docx/docx-js.md",
@@ -581,11 +445,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.483Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/document-skills/docx"
       }
@@ -602,20 +462,12 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/executing-plans"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.699Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/executing-plans"
       }
@@ -632,20 +484,12 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/finishing-a-development-branch"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.703Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/finishing-a-development-branch"
       }
@@ -662,20 +506,12 @@
         "url": "https://github.com/anthropics/skills/tree/main/template-skill"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.647Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/template-skill"
       }
@@ -692,23 +528,15 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/marketing-demand-acquisition"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/marketing-demand-acquisition/scripts/calculate_cac.py"
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.279Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/marketing-demand-acquisition"
       }
@@ -725,20 +553,12 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/marketing-strategy-pmm"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.287Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/marketing-strategy-pmm"
       }
@@ -755,12 +575,8 @@
         "url": "https://github.com/anthropics/skills/tree/main/mcp-builder"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/anthropics/skills/mcp-builder/reference/evaluation.md",
@@ -773,11 +589,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.596Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/mcp-builder"
       }
@@ -794,12 +606,8 @@
         "url": "https://github.com/anthropics/skills/tree/main/document-skills/pdf"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/anthropics/skills/pdf/forms.md",
@@ -815,11 +623,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.517Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/document-skills/pdf"
       }
@@ -836,12 +640,8 @@
         "url": "https://github.com/anthropics/skills/tree/main/document-skills/pptx"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/anthropics/skills/pptx/html2pptx.md",
@@ -854,11 +654,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.550Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/document-skills/pptx"
       }
@@ -875,12 +671,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/product-manager-toolkit"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/product-manager-toolkit/references/prd_templates.md",
@@ -889,11 +681,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.296Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/product-manager-toolkit"
       }
@@ -910,23 +698,15 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/product-strategist"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/product-strategist/scripts/okr_cascade_generator.py"
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.307Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/product-strategist"
       }
@@ -943,23 +723,15 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/requesting-code-review"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/obra/superpowers/requesting-code-review/code-reviewer.md"
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.713Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/requesting-code-review"
       }
@@ -976,20 +748,12 @@
         "url": "https://github.com/anthropics/skills/tree/main/document-skills/xlsx"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.577Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/document-skills/xlsx"
       }
@@ -1006,20 +770,12 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/root-cause-tracing"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.721Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/root-cause-tracing"
       }
@@ -1036,12 +792,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-architect"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/senior-architect/references/architecture_patterns.md",
@@ -1053,11 +805,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:39.985Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-architect"
       }
@@ -1074,12 +822,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-backend"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/senior-backend/references/api_design_patterns.md",
@@ -1091,11 +835,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.010Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-backend"
       }
@@ -1112,20 +852,12 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/capa-officer"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.379Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/capa-officer"
       }
@@ -1142,12 +874,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-computer-vision"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/senior-computer-vision/references/computer_vision_architectures.md",
@@ -1159,11 +887,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.027Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-computer-vision"
       }
@@ -1180,12 +904,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-data-engineer"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/senior-data-engineer/references/data_modeling_patterns.md",
@@ -1197,11 +917,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.046Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-data-engineer"
       }
@@ -1218,12 +934,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-data-scientist"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/senior-data-scientist/references/experiment_design_frameworks.md",
@@ -1235,11 +947,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.061Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-data-scientist"
       }
@@ -1256,12 +964,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-devops"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/senior-devops/references/cicd_pipeline_guide.md",
@@ -1273,11 +977,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.078Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-devops"
       }
@@ -1294,20 +994,12 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/fda-consultant-specialist"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.386Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/fda-consultant-specialist"
       }
@@ -1324,12 +1016,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-frontend"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/senior-frontend/references/frontend_best_practices.md",
@@ -1341,11 +1029,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.100Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-frontend"
       }
@@ -1362,12 +1046,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-fullstack"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/senior-fullstack/references/architecture_patterns.md",
@@ -1379,11 +1059,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.123Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-fullstack"
       }
@@ -1400,20 +1076,12 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/gdpr-dsgvo-expert"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.393Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/gdpr-dsgvo-expert"
       }
@@ -1430,20 +1098,12 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/information-security-manager-iso27001"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.401Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/information-security-manager-iso27001"
       }
@@ -1460,20 +1120,12 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/isms-audit-expert"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.407Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/isms-audit-expert"
       }
@@ -1490,20 +1142,12 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/mdr-745-specialist"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.413Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/mdr-745-specialist"
       }
@@ -1520,12 +1164,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-ml-engineer"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/senior-ml-engineer/references/llm_integration_guide.md",
@@ -1537,11 +1177,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.154Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-ml-engineer"
       }
@@ -1558,12 +1194,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-prompt-engineer"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/senior-prompt-engineer/references/agentic_system_design.md",
@@ -1575,11 +1207,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.184Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-prompt-engineer"
       }
@@ -1596,12 +1224,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-qa"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/senior-qa/references/qa_best_practices.md",
@@ -1613,11 +1237,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.208Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-qa"
       }
@@ -1634,20 +1254,12 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/qms-audit-expert"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.419Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/qms-audit-expert"
       }
@@ -1664,20 +1276,12 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/quality-documentation-manager"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.425Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/quality-documentation-manager"
       }
@@ -1694,20 +1298,12 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/quality-manager-qms-iso13485"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.439Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/quality-manager-qms-iso13485"
       }
@@ -1724,20 +1320,12 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/quality-manager-qmr"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.432Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/quality-manager-qmr"
       }
@@ -1754,12 +1342,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/regulatory-affairs-head"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/regulatory-affairs-head/references/eu-mdr-submission-guide.md",
@@ -1768,11 +1352,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.444Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/regulatory-affairs-head"
       }
@@ -1789,20 +1369,12 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/risk-management-specialist"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.455Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/risk-management-specialist"
       }
@@ -1819,12 +1391,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-secops"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/senior-secops/references/compliance_requirements.md",
@@ -1836,11 +1404,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.231Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-secops"
       }
@@ -1857,12 +1421,8 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-security"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/senior-security/references/cryptography_implementation.md",
@@ -1874,11 +1434,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.253Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-security"
       }
@@ -1895,20 +1451,12 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/sharing-skills"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.749Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/sharing-skills"
       }
@@ -1925,12 +1473,8 @@
         "url": "https://github.com/anthropics/skills/tree/main/skill-creator"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/anthropics/skills/skill-creator/scripts/package_skill.py",
@@ -1938,11 +1482,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.624Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/skill-creator"
       }
@@ -1959,23 +1499,15 @@
         "url": "https://github.com/anthropics/skills/tree/main/slack-gif-creator"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/anthropics/skills/slack-gif-creator/requirements.txt"
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.638Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/slack-gif-creator"
       }
@@ -1992,20 +1524,12 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/subagent-driven-development"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.789Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/subagent-driven-development"
       }
@@ -2022,12 +1546,8 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/systematic-debugging"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/obra/superpowers/systematic-debugging/CREATION-LOG.md",
@@ -2038,11 +1558,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.793Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/systematic-debugging"
       }
@@ -2059,20 +1575,12 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/test-driven-development"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.813Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/test-driven-development"
       }
@@ -2089,20 +1597,12 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/testing-anti-patterns"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.818Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/testing-anti-patterns"
       }
@@ -2119,23 +1619,15 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/testing-skills-with-subagents"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/obra/superpowers/testing-skills-with-subagents/examples/CLAUDE_MD_TESTING.md"
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.825Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/testing-skills-with-subagents"
       }
@@ -2152,20 +1644,12 @@
         "url": "https://github.com/anthropics/skills/tree/main/theme-factory"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.653Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/theme-factory"
       }
@@ -2182,23 +1666,15 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/ui-design-system"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/ui-design-system/scripts/design_token_generator.py"
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.314Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/ui-design-system"
       }
@@ -2215,20 +1691,12 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/using-git-worktrees"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.835Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/using-git-worktrees"
       }
@@ -2245,23 +1713,15 @@
         "url": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/ux-researcher-designer"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/alirezarezvani/claude-skills/ux-researcher-designer/scripts/persona_generator.py"
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.320Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/ux-researcher-designer"
       }
@@ -2278,20 +1738,12 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/verification-before-completion"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.843Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/verification-before-completion"
       }
@@ -2308,12 +1760,8 @@
         "url": "https://github.com/anthropics/skills/tree/main/webapp-testing"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/anthropics/skills/webapp-testing/examples/console_logging.py",
@@ -2323,11 +1771,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.656Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/webapp-testing"
       }
@@ -2344,20 +1788,12 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/writing-plans"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.853Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/writing-plans"
       }
@@ -2374,12 +1810,8 @@
         "url": "https://github.com/obra/superpowers/tree/main/skills/writing-skills"
       },
       "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "keywords": [
-        "Product"
-      ],
+      "tags": ["Product"],
+      "keywords": ["Product"],
       "dependencies": [],
       "supportingFiles": [
         "chatmodes/generated/obra/superpowers/writing-skills/anthropic-best-practices.md",
@@ -2387,11 +1819,7 @@
       ],
       "metadata": {
         "lastUpdated": "2025-11-13T20:01:40.859Z",
-        "tools": [
-          "edit/editFile",
-          "search",
-          "runCommands"
-        ],
+        "tools": ["edit/editFile", "search", "runCommands"],
         "model": "GPT-4o",
         "sourceUrl": "https://github.com/obra/superpowers/tree/main/skills/writing-skills"
       }

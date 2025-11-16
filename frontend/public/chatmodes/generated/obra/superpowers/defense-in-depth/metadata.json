@@ -4,15 +4,9 @@
   "summary": "Use when invalid data causes failures deep in execution, requiring validation at multiple system layers - validates at every layer data passes through to...",
   "description": "Use when invalid data causes failures deep in execution, requiring validation at multiple system...",
   "category": "Product",
-  "tags": [
-    "Product"
-  ],
+  "tags": ["Product"],
   "difficulty": "introductory",
-  "tools": [
-    "edit/editFile",
-    "search",
-    "runCommands"
-  ],
+  "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "Unknown",

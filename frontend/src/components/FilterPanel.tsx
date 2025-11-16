@@ -49,7 +49,7 @@ export function FilterPanel({ tags, selectedTag, onSelectTag }: FilterPanelProps
     const scrollAmount = 200;
     container.scrollBy({
       left: direction === 'left' ? -scrollAmount : scrollAmount,
-      behavior: 'smooth'
+      behavior: 'smooth',
     });
   };
 
@@ -129,4 +129,3 @@ export function FilterPanel({ tags, selectedTag, onSelectTag }: FilterPanelProps
     </nav>
   );
 }
-

@@ -86,25 +86,26 @@ echo "✅ All repositories downloaded to ./repos/"
 
 ## 📊 Repository Statistics
 
-| Repository | Stars | Files | Size | Last Updated |
-|------------|-------|-------|------|--------------|
-| obra/superpowers | ~500 | 20+ skills | ~2MB | Active |
-| anthropics/skills | ~1000 | 12 skills | ~5MB | Active |
-| dfinke/awesome-copilot-chatmodes | ~100 | 10+ chatmodes | ~1MB | Active |
-| Code-and-Sorts/awesome-copilot-instructions | ~50 | 15+ files | ~500KB | Active |
-| BehiSecc/awesome-claude-skills | ~100 | 20+ skills | ~3MB | Active |
-| travisvn/awesome-claude-skills | ~300 | Directory | ~1MB | Active |
-| alirezarezvani/claude-skills | ~50 | 42 skills | ~10MB | Active |
-| mrgoonie/claudekit-skills | ~30 | 10+ skills | ~2MB | Active |
-| alirezarezvani/claude-code-skill-factory | ~50 | Generators | ~5MB | Active |
-| simonw/claude-skills | ~200 | Archive | ~1MB | Inactive |
-| github/awesome-copilot | ~500 | 80+ files | ~3MB | Active |
+| Repository                                  | Stars | Files         | Size   | Last Updated |
+| ------------------------------------------- | ----- | ------------- | ------ | ------------ |
+| obra/superpowers                            | ~500  | 20+ skills    | ~2MB   | Active       |
+| anthropics/skills                           | ~1000 | 12 skills     | ~5MB   | Active       |
+| dfinke/awesome-copilot-chatmodes            | ~100  | 10+ chatmodes | ~1MB   | Active       |
+| Code-and-Sorts/awesome-copilot-instructions | ~50   | 15+ files     | ~500KB | Active       |
+| BehiSecc/awesome-claude-skills              | ~100  | 20+ skills    | ~3MB   | Active       |
+| travisvn/awesome-claude-skills              | ~300  | Directory     | ~1MB   | Active       |
+| alirezarezvani/claude-skills                | ~50   | 42 skills     | ~10MB  | Active       |
+| mrgoonie/claudekit-skills                   | ~30   | 10+ skills    | ~2MB   | Active       |
+| alirezarezvani/claude-code-skill-factory    | ~50   | Generators    | ~5MB   | Active       |
+| simonw/claude-skills                        | ~200  | Archive       | ~1MB   | Inactive     |
+| github/awesome-copilot                      | ~500  | 80+ files     | ~3MB   | Active       |
 
 ---
 
 ## 📁 Where to Find Skills in Each Repo
 
 ### obra/superpowers
+
 ```
 skills/
 ├── testing/
@@ -130,6 +131,7 @@ skills/
 ```
 
 ### anthropics/skills
+
 ```
 example-skills/
 ├── algorithmic-art/SKILL.md
@@ -141,6 +143,7 @@ example-skills/
 ```
 
 ### dfinke/awesome-copilot-chatmodes
+
 ```
 chatmodes/
 ├── clean-code-refactor.chatmode.md        ← Already chatmode!
@@ -152,6 +155,7 @@ chatmodes/
 ```
 
 ### Code-and-Sorts/awesome-copilot-instructions
+
 ```
 .github/
 ├── instructions/
@@ -167,6 +171,7 @@ chatmodes/
 ```
 
 ### BehiSecc/awesome-claude-skills
+
 ```
 skills/                                    # Individual repos
 ├── claude-epub-skill/
@@ -182,6 +187,7 @@ skills/                                    # Individual repos
 ## 🔍 Quick Stats by Type
 
 ### Claude Skills (Need Conversion)
+
 - **obra/superpowers**: 20 skills
 - **anthropics/skills**: 12 skills
 - **BehiSecc/awesome-claude-skills**: 20 skills
@@ -190,11 +196,13 @@ skills/                                    # Individual repos
 - **Total**: ~104 Claude skills to convert
 
 ### Already Chatmode Format (Use As-Is)
+
 - **dfinke/awesome-copilot-chatmodes**: 10 chatmodes
 - **Code-and-Sorts**: 15 items
 - **Total**: ~25 ready-to-use chatmodes
 
 ### Grand Total
+
 **~129 items** across all repositories
 
 ---
@@ -202,6 +210,7 @@ skills/                                    # Individual repos
 ## ⚡ Fastest Path to 50 Chatmodes
 
 ### Step 1: Download P0 Only (5 minutes)
+
 ```bash
 git clone --depth 1 https://github.com/obra/superpowers &
 git clone --depth 1 https://github.com/anthropics/skills &
@@ -213,6 +222,7 @@ wait
 **Result**: Access to 57 items (32 Claude + 25 chatmode)
 
 ### Step 2: Copy Existing Chatmodes (2 minutes)
+
 ```bash
 cp dfinke/awesome-copilot-chatmodes/chatmodes/*.chatmode.md ./chatmodes/
 cp Code-and-Sorts/awesome-copilot-instructions/.github/chatmodes/*.chatmode.md ./chatmodes/
@@ -221,6 +231,7 @@ cp Code-and-Sorts/awesome-copilot-instructions/.github/chatmodes/*.chatmode.md .
 **Result**: 25 chatmodes ready immediately
 
 ### Step 3: Convert Top 25 Claude Skills (30 minutes)
+
 ```bash
 # Convert top skills from obra/superpowers
 npm run convert -- obra/superpowers/skills/testing/test-driven-development
@@ -237,6 +248,7 @@ npm run convert -- obra/superpowers/skills/debugging/systematic-debugging
 ## 📥 Download Commands by Priority
 
 ### Critical (Do First)
+
 ```bash
 # These 4 repos give you 57 items
 git clone --depth 1 https://github.com/obra/superpowers
@@ -246,6 +258,7 @@ git clone --depth 1 https://github.com/Code-and-Sorts/awesome-copilot-instructio
 ```
 
 ### Important (Do Second)
+
 ```bash
 # These add 72 more items
 git clone --depth 1 https://github.com/BehiSecc/awesome-claude-skills
@@ -254,6 +267,7 @@ git clone --depth 1 https://github.com/mrgoonie/claudekit-skills
 ```
 
 ### Optional (Do Last)
+
 ```bash
 # These add tools and references
 git clone --depth 1 https://github.com/alirezarezvani/claude-code-skill-factory
@@ -266,6 +280,7 @@ git clone --depth 1 https://github.com/github/awesome-copilot
 ## 🎯 Recommended Extraction Order
 
 ### Phase 1: Get the Best First (Day 1)
+
 1. ✅ Copy existing chatmodes from dfinke (10 files)
 2. ✅ Copy existing chatmodes from Code-and-Sorts (15 files)
 3. ✅ Convert obra/superpowers testing skills (3 skills)
@@ -275,6 +290,7 @@ git clone --depth 1 https://github.com/github/awesome-copilot
 **Result**: 41 chatmodes
 
 ### Phase 2: Fill Gaps (Day 2)
+
 1. ✅ Convert anthropics/skills examples (12 skills)
 2. ✅ Pick top 10 from BehiSecc
 3. ✅ Pick top 5 from alirezarezvani
@@ -282,6 +298,7 @@ git clone --depth 1 https://github.com/github/awesome-copilot
 **Result**: 68 chatmodes
 
 ### Phase 3: Polish & Deploy (Day 3)
+
 1. ✅ Validate all chatmodes
 2. ✅ Build website
 3. ✅ Deploy to GitLab Pages
@@ -293,6 +310,7 @@ git clone --depth 1 https://github.com/github/awesome-copilot
 ## 💡 Pro Tips
 
 ### Tip 1: Use Parallel Downloads
+
 ```bash
 # Download all P0 repos simultaneously
 git clone --depth 1 https://github.com/obra/superpowers &
@@ -303,6 +321,7 @@ wait
 ```
 
 ### Tip 2: Extract Just What You Need
+
 ```bash
 # Don't copy entire repos, just the skills
 find ./repos/obra/superpowers/skills -name "SKILL.md" -exec dirname {} \; | \
@@ -310,6 +329,7 @@ find ./repos/obra/superpowers/skills -name "SKILL.md" -exec dirname {} \; | \
 ```
 
 ### Tip 3: Batch Convert
+
 ```bash
 # Convert all skills in one command
 find ./extracted-skills -name "SKILL.md" -exec dirname {} \; | \
@@ -322,17 +342,17 @@ find ./extracted-skills -name "SKILL.md" -exec dirname {} \; | \
 
 After downloading and converting:
 
-| Category | Count | Source |
-|----------|-------|--------|
-| Development Workflow | 15 | obra/superpowers |
-| Testing | 8 | obra/superpowers |
-| Debugging | 6 | obra/superpowers |
-| Collaboration | 12 | obra/superpowers |
-| Creative | 5 | anthropics/skills |
-| Technical | 8 | anthropics/skills |
-| Pre-existing | 25 | dfinke + Code-and-Sorts |
-| Community | 20+ | Various |
-| **TOTAL** | **99+** | All sources |
+| Category             | Count   | Source                  |
+| -------------------- | ------- | ----------------------- |
+| Development Workflow | 15      | obra/superpowers        |
+| Testing              | 8       | obra/superpowers        |
+| Debugging            | 6       | obra/superpowers        |
+| Collaboration        | 12      | obra/superpowers        |
+| Creative             | 5       | anthropics/skills       |
+| Technical            | 8       | anthropics/skills       |
+| Pre-existing         | 25      | dfinke + Code-and-Sorts |
+| Community            | 20+     | Various                 |
+| **TOTAL**            | **99+** | All sources             |
 
 ---
 
@@ -377,6 +397,7 @@ echo "Claude skills: $(ls -d extracted-skills/* 2>/dev/null | wc -l)"
 **Result**: You now have all source repositories downloaded and skills extracted. Ready to convert!
 
 **Next Steps**:
+
 1. Install conversion tools (see chatmode-conversion-plan.md)
 2. Run batch conversion
 3. Build website
