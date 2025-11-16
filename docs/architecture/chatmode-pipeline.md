@@ -33,7 +33,7 @@ The explorer has been refactored to load `chatmodes/index.json` at runtime and l
 - Selecting a chatmode previews the markdown, shows model/tools metadata, and surfaces install helpers:
   - Quick download (browser blob download)
   - Copy-to-clipboard curl command
-  - GitHub PR shortcut for `.github/chatmode/`
+  - GitHub PR shortcut for `.github/chatmodes/`
   - Raw view link
 - `frontend/public/chatmodes/` contains a sample index and markdown file so the UI works before running the converter. The pipeline overwrites these samples with real data.
 

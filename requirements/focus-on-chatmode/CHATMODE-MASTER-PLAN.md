@@ -132,7 +132,7 @@ chatmodes/technical-writer.chatmode.md
 
 ### From Code-and-Sorts/awesome-copilot-agents
 
-**Paths**: `.github/instructions/`, `.github/prompts/`, `.github/chatmode/`
+**Paths**: `.github/instructions/`, `.github/prompts/`, `.github/chatmodes/`
 
 **Already in GitHub Copilot format!**
 
@@ -291,7 +291,7 @@ cp ./downloaded-repos/dfinke/awesome-copilot-chatmodes/chatmodes/*.chatmode.md \
 echo "  ✓ Chatmodes copied"
 
 echo "Processing Code-and-Sorts/awesome-copilot-instructions..."
-cp ./downloaded-repos/Code-and-Sorts/awesome-copilot-instructions/.github/chatmode/*.chatmode.md \
+cp ./downloaded-repos/Code-and-Sorts/awesome-copilot-instructions/.github/chatmodes/*.chatmode.md \
    ./downloaded-skills/chatmode/ 2>/dev/null || true
 echo "  ✓ Chatmodes copied"
 
