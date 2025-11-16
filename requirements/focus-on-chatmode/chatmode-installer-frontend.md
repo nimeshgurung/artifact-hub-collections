@@ -19,7 +19,7 @@ Method 1: Browser Download + VS Code Extension
 ├── User clicks "Install" button
 ├── Browser downloads .chatmode.md file
 ├── VS Code extension watches Downloads folder
-├── Automatically moves file to .github/chatmodes/
+├── Automatically moves file to .github/chatmode/
 └── Shows notification in VS Code
 
 Method 2: Copy to Clipboard + Command Palette
@@ -32,14 +32,14 @@ Method 2: Copy to Clipboard + Command Palette
 Method 3: GitHub Action Install
 ├── User clicks "Install via GitHub"
 ├── Creates PR to their repo
-├── Adds chatmode file to .github/chatmodes/
+├── Adds chatmode file to .github/chatmode/
 ├── User reviews and merges PR
 └── Chatmode available in workspace
 
 Method 4: Direct Download
 ├── User clicks "Download"
 ├── File downloads to Downloads folder
-├── User manually copies to .github/chatmodes/
+├── User manually copies to .github/chatmode/
 └── Simple, works everywhere
 ```
 
@@ -84,7 +84,7 @@ export class ChatmodeInstaller {
         
         <ol>
           <li>Open your workspace in VS Code</li>
-          <li>Create folder: <code>.github/chatmodes/</code></li>
+          <li>Create folder: <code>.github/chatmode/</code></li>
           <li>Move the downloaded file to this folder</li>
           <li>Restart VS Code or run: <code>Developer: Reload Window</code></li>
           <li>Access via Copilot Chat mode selector</li>
@@ -115,11 +115,11 @@ export class ChatmodeInstaller {
   async copyInstallCommand(chatmodeName: string): Promise<void> {
     const fileUrl = `${window.location.origin}/chatmodes/${chatmodeName}.chatmode.md`;
 
-    // Generate curl command to download directly to .github/chatmodes/
+    // Generate curl command to download directly to .github/chatmode/
     const command = `
 # Run this in your project root
-mkdir -p .github/chatmodes && \\
-curl -o .github/chatmodes/${chatmodeName}.chatmode.md \\
+mkdir -p .github/chatmode && \\
+curl -o .github/chatmode/${chatmodeName}.chatmode.md \\
   ${fileUrl}
     `.trim();
 
@@ -182,7 +182,7 @@ export class GitHubInstaller {
 
     // Create GitHub PR URL with pre-filled file
     const branch = `add-chatmode-${chatmodeName}`;
-    const filePath = `.github/chatmodes/${chatmodeName}.chatmode.md`;
+    const filePath = `.github/chatmode/${chatmodeName}.chatmode.md`;
     const message = `Add ${chatmodeName} chatmode`;
 
     const encodedContent = btoa(content);
@@ -281,9 +281,9 @@ export class GitHubInstaller {
     <details>
       <summary>📖 Manual Installation Instructions</summary>
       <ol>
-        <li>Create <code>.github/chatmodes/</code> in your workspace</li>
+        <li>Create <code>.github/chatmode/</code> in your workspace</li>
         <li>Download the <code>.chatmode.md</code> file</li>
-        <li>Move it to <code>.github/chatmodes/</code></li>
+        <li>Move it to <code>.github/chatmode/</code></li>
         <li>Reload VS Code</li>
         <li>Access via Copilot Chat mode selector</li>
       </ol>
@@ -468,7 +468,7 @@ export class ChatmodeDisplay extends HTMLElement {
           <div class="help-content">
             <ol>
               <li>Download the chatmode file</li>
-              <li>Create <code>.github/chatmodes/</code> in your workspace</li>
+              <li>Create <code>.github/chatmode/</code> in your workspace</li>
               <li>Move the file to this folder</li>
               <li>Reload VS Code</li>
               <li>Select the mode in Copilot Chat</li>

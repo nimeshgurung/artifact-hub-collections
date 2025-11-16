@@ -231,8 +231,8 @@ Before publishing, test that your chatmode installs correctly:
 2. Search for your chatmode
 3. Click Install
 4. Verify:
-   - Main `.chatmode.md` file created in `.github/chatmodes/`
-   - Supporting files created in `.github/chatmodes/{id}/`
+   - Main `.chatmode.md` file created in `.github/chatmode/`
+   - Supporting files created in `.{id}/`
    - Relative paths work (scripts can be executed, references can be read)
 
 ## File Structure After Installation
@@ -240,14 +240,14 @@ Before publishing, test that your chatmode installs correctly:
 Users will see this structure:
 
 ```
-.github/chatmodes/
-├── your-chatmode.chatmode.md           # Main chatmode
-└── your-chatmode/                      # Supporting files
-    ├── scripts/
-    │   ├── tool.py
-    │   └── requirements.txt
-    └── references/
-        └── guide.md
+.github/chatmode/
+└── your-chatmode.chatmode.md           # Main chatmode
+.your-chatmode/                         # Supporting files (hidden sibling)
+├── scripts/
+│   ├── tool.py
+│   └── requirements.txt
+└── references/
+    └── guide.md
 ```
 
 ## Real-World Example

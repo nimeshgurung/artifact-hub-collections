@@ -33,20 +33,20 @@ This repository contains professionally curated chatmodes across multiple catego
    - Use the Search view to find chatmodes
    - Click "Preview" to view details
    - Click "Install" to add to your workspace
-   - Chatmodes are installed to `.github/chatmodes/`
+   - Chatmodes are installed to `.github/chatmode/`
 
 ### Option 2: Manual Installation
 
 1. Create the chatmodes directory in your project:
 
    ```bash
-   mkdir -p .github/chatmodes
+   mkdir -p .github/chatmode
    ```
 
 2. Download a chatmode:
 
    ```bash
-   curl -o .github/chatmodes/test-driven-development.chatmode.md \
+   curl -o .github/chatmode/test-driven-development.chatmode.md \
      https://gitlab.com/ai8994945/chatmode/-/raw/main/chatmodes/generated/obra/superpowers/test-driven-development/test-driven-development.chatmode.md
    ```
 

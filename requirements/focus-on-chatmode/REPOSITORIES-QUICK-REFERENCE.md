@@ -225,7 +225,7 @@ wait
 
 ```bash
 cp dfinke/awesome-copilot-chatmodes/chatmodes/*.chatmode.md ./chatmodes/
-cp Code-and-Sorts/awesome-copilot-instructions/.github/chatmodes/*.chatmode.md ./chatmodes/
+cp Code-and-Sorts/awesome-copilot-instructions/.github/chatmode/*.chatmode.md ./chatmodes/
 ```
 
 **Result**: 25 chatmodes ready immediately
@@ -376,7 +376,7 @@ cd ..
 
 # Copy ready chatmodes
 cp repos/dfinke/awesome-copilot-chatmodes/chatmodes/*.chatmode.md chatmodes/
-cp repos/Code-and-Sorts/awesome-copilot-instructions/.github/chatmodes/*.chatmode.md chatmodes/ 2>/dev/null || true
+cp repos/Code-and-Sorts/awesome-copilot-instructions/.github/chatmode/*.chatmode.md chatmodes/ 2>/dev/null || true
 
 # Extract Claude skills
 find repos/obra/superpowers/skills -name "SKILL.md" -exec dirname {} \; | \

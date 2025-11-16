@@ -415,7 +415,7 @@ Conversion date: 2025-11-05
 ## ❓ FAQ
 
 **Q: Can I use these chatmodes in VS Code right now?**
-A: Yes! Download any `.chatmode.md` file, put it in `.github/chatmodes/` in your workspace, reload VS Code, and select it from the mode dropdown.
+A: Yes! Download any `.chatmode.md` file, put it in `.github/chatmode/` in your workspace, reload VS Code, and select it from the mode dropdown.
 
 **Q: Do I need to convert ALL the skills?**
 A: No! Start with the 25 ready-to-use chatmodes from dfinke and Code-and-Sorts, then add more as needed.
