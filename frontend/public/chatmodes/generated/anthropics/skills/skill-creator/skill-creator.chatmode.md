@@ -1,11 +1,7 @@
 ---
 description: "Guide for creating effective skills. This skill should be used when users want to create a new..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Skill Creator
 

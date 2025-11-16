@@ -1,11 +1,7 @@
 ---
 description: "Senior FDA consultant and specialist for medical device companies including HIPAA compliance and..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Senior FDA Consultant and Specialist
 

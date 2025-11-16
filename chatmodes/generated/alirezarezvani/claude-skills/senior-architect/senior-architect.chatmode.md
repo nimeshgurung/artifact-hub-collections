@@ -1,11 +1,7 @@
 ---
 description: "Comprehensive software architecture skill for designing scalable, maintainable systems using..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Senior Architect
 

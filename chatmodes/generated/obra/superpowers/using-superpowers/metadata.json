@@ -3,18 +3,17 @@
   "name": "Chatmode Skill",
   "summary": "Use when starting any conversation - establishes mandatory workflows for finding and using skills, including using Skill tool before announcing usage,...",
   "description": "Use when starting any conversation - establishes mandatory workflows for finding and using...",
-  "category": "Code Quality",
+  "category": "Product",
   "tags": [
-    "Code Quality"
+    "Product"
   ],
   "difficulty": "introductory",
   "tools": [
-    "codebase",
-    "editFiles",
-    "terminal",
-    "search"
+    "edit/editFile",
+    "search",
+    "runCommands"
   ],
-  "model": "gpt-4o",
+  "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "Unknown",
   "version": "1.0.0",
@@ -24,5 +23,5 @@
     "repository": "superpowers",
     "path": "skills/using-superpowers"
   },
-  "updatedAt": "2025-11-06T06:05:48.363Z"
+  "updatedAt": "2025-11-13T20:01:40.839Z"
 }

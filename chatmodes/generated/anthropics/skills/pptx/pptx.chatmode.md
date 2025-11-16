@@ -1,11 +1,7 @@
 ---
 description: "\"Presentation creation, editing, and analysis. When Claude needs to work with presentations..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # PPTX creation, editing, and analysis
 

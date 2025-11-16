@@ -1,11 +1,7 @@
 ---
 description: "UI design system toolkit for Senior UI Designer including design token generation, component..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # UI Design System
 

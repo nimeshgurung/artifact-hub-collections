@@ -9,12 +9,11 @@
   ],
   "difficulty": "introductory",
   "tools": [
-    "codebase",
-    "editFiles",
-    "terminal",
-    "search"
+    "edit/editFile",
+    "search",
+    "runCommands"
   ],
-  "model": "gpt-4o",
+  "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "Complete terms in LICENSE.txt",
   "version": "1.0.0",
@@ -24,5 +23,5 @@
     "repository": "skills",
     "path": "slack-gif-creator"
   },
-  "updatedAt": "2025-11-06T06:05:48.331Z"
+  "updatedAt": "2025-11-13T20:01:40.638Z"
 }

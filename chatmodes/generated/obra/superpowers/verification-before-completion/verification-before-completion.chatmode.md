@@ -1,11 +1,7 @@
 ---
 description: "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs -..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Verification Before Completion
 

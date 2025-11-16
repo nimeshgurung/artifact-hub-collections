@@ -1,11 +1,7 @@
 ---
 description: "\"Comprehensive document creation, editing, and analysis with support for tracked changes,..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # DOCX creation, editing, and analysis
 

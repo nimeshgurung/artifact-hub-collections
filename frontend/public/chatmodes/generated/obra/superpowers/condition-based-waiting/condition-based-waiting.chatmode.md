@@ -1,11 +1,7 @@
 ---
 description: "Use when tests have race conditions, timing dependencies, or inconsistent pass/fail behavior -..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Condition-Based Waiting
 

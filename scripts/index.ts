@@ -85,15 +85,12 @@ const CLAUDE_REPOSITORIES: readonly RepositoryDefinition[] = [
 
 async function main(): Promise<void> {
   const repositoryRoot = resolve(fileURLToPath(new URL('..', import.meta.url)));
-  const pilotRoot = join(repositoryRoot, 'skills', 'pilot');
   const rawSkillRoot = join(repositoryRoot, 'skills', 'raw');
   const chatmodeRoot = join(repositoryRoot, 'chatmodes');
-  const examplesRoot = join(chatmodeRoot, 'examples');
   const generatedRoot = join(chatmodeRoot, 'generated');
   const cloneRoot = join(repositoryRoot, '.cache', 'repos');
 
   await refreshDirectory(chatmodeRoot);
-  await refreshDirectory(examplesRoot);
   await refreshDirectory(generatedRoot);
 
   const skipDownloadFlag = process.env['CHATMODE_SKIP_DOWNLOAD'];
@@ -116,16 +113,10 @@ async function main(): Promise<void> {
     await mkdir(rawSkillRoot, { recursive: true });
   }
 
-  const pilotSkills = await discoverSkillDocuments(pilotRoot, 1);
-  if (pilotSkills.length === 0) {
-    throw new Error(`No pilot skills found under ${pilotRoot}`);
-  }
-
   const rawSkills = await discoverSkillDocuments(rawSkillRoot, 2);
 
   const stats: ConversionStats = { success: 0, failure: 0 };
 
-  await convertSkillGroup(pilotSkills, examplesRoot, stats);
   await convertSkillGroup(rawSkills, generatedRoot, stats);
 
   if (stats.failure > 0) {

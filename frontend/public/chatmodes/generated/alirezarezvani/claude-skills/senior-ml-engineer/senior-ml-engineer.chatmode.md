@@ -1,11 +1,7 @@
 ---
 description: "World-class ML engineering skill for productionizing ML models, MLOps, and building scalable ML..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Senior ML/AI Engineer
 

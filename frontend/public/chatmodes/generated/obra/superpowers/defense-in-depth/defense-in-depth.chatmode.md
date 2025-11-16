@@ -1,11 +1,7 @@
 ---
 description: "Use when invalid data causes failures deep in execution, requiring validation at multiple system..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Defense-in-Depth Validation
 

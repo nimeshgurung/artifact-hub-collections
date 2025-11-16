@@ -1,11 +1,7 @@
 ---
 description: "Toolkit for interacting with and testing local web applications using Playwright."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Web Application Testing
 

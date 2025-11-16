@@ -1,11 +1,7 @@
 ---
 description: "Use when executing implementation plans with independent tasks in the current session -..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Subagent-Driven Development
 

@@ -1,11 +1,7 @@
 ---
 description: "Multi-channel demand generation, paid media optimization, SEO strategy, and partnership programs..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Marketing Demand & Acquisition
 

@@ -1,11 +1,7 @@
 ---
 description: "Use when you've developed a broadly useful skill and want to contribute it upstream via pull..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Sharing Skills
 

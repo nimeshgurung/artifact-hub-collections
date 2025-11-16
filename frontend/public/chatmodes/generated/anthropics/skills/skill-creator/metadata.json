@@ -3,18 +3,17 @@
   "name": "Skill Creator",
   "summary": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Claude's...",
   "description": "Guide for creating effective skills. This skill should be used when users want to create a new...",
-  "category": "AI Engineering",
+  "category": "Product",
   "tags": [
-    "AI Engineering"
+    "Product"
   ],
   "difficulty": "introductory",
   "tools": [
-    "codebase",
-    "editFiles",
-    "terminal",
-    "search"
+    "edit/editFile",
+    "search",
+    "runCommands"
   ],
-  "model": "gpt-4o",
+  "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "Complete terms in LICENSE.txt",
   "version": "1.0.0",
@@ -24,5 +23,5 @@
     "repository": "skills",
     "path": "skill-creator"
   },
-  "updatedAt": "2025-11-06T06:05:48.330Z"
+  "updatedAt": "2025-11-13T20:01:40.624Z"
 }

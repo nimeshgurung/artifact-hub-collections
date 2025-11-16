@@ -1,11 +1,7 @@
 ---
 description: "Product marketing, positioning, GTM strategy, and competitive intelligence."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Marketing Strategy & Product Marketing
 

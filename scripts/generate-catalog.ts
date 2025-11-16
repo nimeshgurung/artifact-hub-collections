@@ -31,6 +31,7 @@ interface ChatmodeIndexEntry {
     metadata: string;
     chatmode: string;
   };
+  supportingFiles?: string[];
   slug: string;
 }
 
@@ -55,6 +56,7 @@ interface CatalogArtifact {
   language?: string[];
   framework?: string[];
   dependencies: string[];
+  supportingFiles?: string[];
   metadata?: {
     lastUpdated: string;
     tools?: string[];
@@ -104,6 +106,9 @@ function transformChatmodeToArtifact(chatmode: ChatmodeIndexEntry): CatalogArtif
   const authorName = chatmode.author || 'Unknown';
   const authorUrl = chatmode.source.url;
 
+  // Include supporting files with proper chatmodes/ prefix
+  const supportingFiles = chatmode.supportingFiles?.map(file => `chatmodes/${file}`);
+
   return {
     id: chatmode.id,
     type: 'chatmode',
@@ -119,6 +124,7 @@ function transformChatmodeToArtifact(chatmode: ChatmodeIndexEntry): CatalogArtif
     tags: chatmode.tags,
     keywords: chatmode.tags,
     dependencies: [],
+    ...(supportingFiles && supportingFiles.length > 0 && { supportingFiles }),
     metadata: {
       lastUpdated: chatmode.updatedAt,
       tools: chatmode.tools,

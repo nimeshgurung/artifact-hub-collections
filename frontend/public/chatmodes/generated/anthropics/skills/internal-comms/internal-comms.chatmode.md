@@ -1,11 +1,7 @@
 ---
 description: "A set of resources to help me write all kinds of internal communications, using the formats that..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Chatmode Skill
 

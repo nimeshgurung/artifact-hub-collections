@@ -1,11 +1,7 @@
 ---
 description: "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # MCP Server Development Guide
 

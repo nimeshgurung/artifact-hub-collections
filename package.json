@@ -12,6 +12,9 @@
     "build": "pnpm exec tsc --build tsconfig.base.json",
     "generate": "pnpm --filter \"@chatmode/scripts\" run generate",
     "generate:catalog": "pnpm exec tsx scripts/generate-catalog.ts",
+    "sync": "pnpm exec tsx scripts/sync-chatmodes.ts",
+    "generate:all": "pnpm run generate && pnpm run sync",
+    "validate": "pnpm exec tsx scripts/validate-catalog.ts",
     "test": "pnpm run -r test"
   },
   "devDependencies": {

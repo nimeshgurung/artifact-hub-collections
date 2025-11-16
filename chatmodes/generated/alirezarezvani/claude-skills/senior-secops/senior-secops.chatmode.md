@@ -1,11 +1,7 @@
 ---
 description: "Comprehensive SecOps skill for application security, vulnerability management, compliance, and..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Senior Secops
 

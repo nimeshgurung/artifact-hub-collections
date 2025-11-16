@@ -1,11 +1,7 @@
 ---
 description: "Creating algorithmic art using p5.js with seeded randomness and interactive parameter..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Chatmode Skill
 

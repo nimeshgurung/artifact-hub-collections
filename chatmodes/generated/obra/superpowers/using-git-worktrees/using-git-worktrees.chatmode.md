@@ -1,11 +1,7 @@
 ---
 description: "Use when starting feature work that needs isolation from current workspace or before executing..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Using Git Worktrees
 

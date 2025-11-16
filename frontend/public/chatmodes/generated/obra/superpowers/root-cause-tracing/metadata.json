@@ -3,18 +3,17 @@
   "name": "Root Cause Tracing",
   "summary": "Use when errors occur deep in execution and you need to trace back to find the original trigger - systematically traces bugs backward through call stack,...",
   "description": "Use when errors occur deep in execution and you need to trace back to find the original trigger -...",
-  "category": "Code Quality",
+  "category": "Product",
   "tags": [
-    "Code Quality"
+    "Product"
   ],
   "difficulty": "introductory",
   "tools": [
-    "codebase",
-    "editFiles",
-    "terminal",
-    "search"
+    "edit/editFile",
+    "search",
+    "runCommands"
   ],
-  "model": "gpt-4o",
+  "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "Unknown",
   "version": "1.0.0",
@@ -24,5 +23,5 @@
     "repository": "superpowers",
     "path": "skills/root-cause-tracing"
   },
-  "updatedAt": "2025-11-06T06:05:48.347Z"
+  "updatedAt": "2025-11-13T20:01:40.721Z"
 }

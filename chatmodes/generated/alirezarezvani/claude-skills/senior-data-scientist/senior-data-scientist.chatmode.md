@@ -1,11 +1,7 @@
 ---
 description: "World-class data science skill for statistical modeling, experimentation, causal inference, and..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Senior Data Scientist
 

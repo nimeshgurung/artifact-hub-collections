@@ -1,11 +1,7 @@
 ---
 description: "Comprehensive fullstack development skill for building complete web applications with React,..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Senior Fullstack
 

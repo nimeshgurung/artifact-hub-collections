@@ -1,11 +1,7 @@
 ---
 description: "EU MDR 2017/745 regulation specialist and consultant for medical device requirement management."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Senior MDR 2017/745 Specialist and Consultant
 

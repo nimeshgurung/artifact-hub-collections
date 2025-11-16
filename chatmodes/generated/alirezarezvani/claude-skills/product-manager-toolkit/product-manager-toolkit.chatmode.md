@@ -1,11 +1,7 @@
 ---
 description: "Comprehensive toolkit for product managers including RICE prioritization, customer interview..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Product Manager Toolkit
 

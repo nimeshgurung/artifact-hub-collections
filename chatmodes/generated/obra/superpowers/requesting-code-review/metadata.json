@@ -3,18 +3,17 @@
   "name": "Requesting Code Review",
   "summary": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements - dispatches superpowers:code-reviewer subagent...",
   "description": "Use when completing tasks, implementing major features, or before merging to verify work meets...",
-  "category": "Code Quality",
+  "category": "Product",
   "tags": [
-    "Code Quality"
+    "Product"
   ],
   "difficulty": "introductory",
   "tools": [
-    "codebase",
-    "editFiles",
-    "terminal",
-    "search"
+    "edit/editFile",
+    "search",
+    "runCommands"
   ],
-  "model": "gpt-4o",
+  "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "Unknown",
   "version": "1.0.0",
@@ -24,5 +23,5 @@
     "repository": "superpowers",
     "path": "skills/requesting-code-review"
   },
-  "updatedAt": "2025-11-06T06:05:48.345Z"
+  "updatedAt": "2025-11-13T20:01:40.713Z"
 }

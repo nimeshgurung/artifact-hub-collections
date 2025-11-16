@@ -1,11 +1,7 @@
 ---
 description: "Use when writing or changing tests, adding mocks, or tempted to add test-only methods to..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Testing Anti-Patterns
 

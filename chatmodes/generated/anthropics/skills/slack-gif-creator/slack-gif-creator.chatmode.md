@@ -1,11 +1,7 @@
 ---
 description: "Toolkit for creating animated GIFs optimized for Slack, with validators for size constraints and..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Slack GIF Creator - Flexible Toolkit
 

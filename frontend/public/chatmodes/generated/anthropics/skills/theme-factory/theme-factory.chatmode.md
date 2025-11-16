@@ -1,11 +1,7 @@
 ---
 description: "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Theme Factory Skill
 

@@ -3,18 +3,17 @@
   "name": "Senior ML/AI Engineer",
   "summary": "World-class ML engineering skill for productionizing ML models, MLOps, and building scalable ML systems.",
   "description": "World-class ML engineering skill for productionizing ML models, MLOps, and building scalable ML...",
-  "category": "AI Engineering",
+  "category": "Product",
   "tags": [
-    "AI Engineering"
+    "Product"
   ],
   "difficulty": "introductory",
   "tools": [
-    "codebase",
-    "editFiles",
-    "terminal",
-    "search"
+    "edit/editFile",
+    "search",
+    "runCommands"
   ],
-  "model": "gpt-4o",
+  "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "Unknown",
   "version": "1.0.0",
@@ -24,5 +23,5 @@
     "repository": "claude-skills",
     "path": "engineering-team/senior-ml-engineer"
   },
-  "updatedAt": "2025-11-06T06:05:48.258Z"
+  "updatedAt": "2025-11-13T20:01:40.154Z"
 }

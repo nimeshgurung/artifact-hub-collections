@@ -1,11 +1,7 @@
 ---
 description: "Use when errors occur deep in execution and you need to trace back to find the original trigger -..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Root Cause Tracing
 

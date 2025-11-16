@@ -1,11 +1,7 @@
 ---
 description: "Use when implementation is complete, all tests pass, and you need to decide how to integrate the..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Finishing a Development Branch
 

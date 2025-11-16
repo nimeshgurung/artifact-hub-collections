@@ -1,11 +1,7 @@
 ---
 description: "Comprehensive frontend development skill for building modern, performant web applications using..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Senior Frontend
 

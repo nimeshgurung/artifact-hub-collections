@@ -3,18 +3,17 @@
   "name": "Artifacts Builder",
   "summary": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui).",
   "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern...",
-  "category": "AI Engineering",
+  "category": "Product",
   "tags": [
-    "AI Engineering"
+    "Product"
   ],
   "difficulty": "introductory",
   "tools": [
-    "codebase",
-    "editFiles",
-    "terminal",
-    "search"
+    "edit/editFile",
+    "search",
+    "runCommands"
   ],
-  "model": "gpt-4o",
+  "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "Complete terms in LICENSE.txt",
   "version": "1.0.0",
@@ -24,5 +23,5 @@
     "repository": "skills",
     "path": "artifacts-builder"
   },
-  "updatedAt": "2025-11-06T06:05:48.310Z"
+  "updatedAt": "2025-11-13T20:01:40.466Z"
 }

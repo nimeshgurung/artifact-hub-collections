@@ -1,11 +1,7 @@
 ---
 description: "Comprehensive backend development skill for building scalable backend systems using NodeJS,..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Senior Backend
 

@@ -3,18 +3,17 @@
   "name": "Senior Devops",
   "summary": "Comprehensive DevOps skill for CI/CD, infrastructure automation, containerization, and cloud platforms (AWS, GCP, Azure).",
   "description": "Comprehensive DevOps skill for CI/CD, infrastructure automation, containerization, and cloud...",
-  "category": "CI CD Pipeline",
+  "category": "Product",
   "tags": [
-    "CI CD Pipeline"
+    "Product"
   ],
   "difficulty": "introductory",
   "tools": [
-    "codebase",
-    "editFiles",
-    "terminal",
-    "search"
+    "edit/editFile",
+    "search",
+    "runCommands"
   ],
-  "model": "gpt-4o",
+  "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "Unknown",
   "version": "1.0.0",
@@ -24,5 +23,5 @@
     "repository": "claude-skills",
     "path": "engineering-team/senior-devops"
   },
-  "updatedAt": "2025-11-06T06:05:48.249Z"
+  "updatedAt": "2025-11-13T20:01:40.078Z"
 }

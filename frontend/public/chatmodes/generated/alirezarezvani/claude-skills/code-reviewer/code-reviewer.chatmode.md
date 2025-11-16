@@ -1,11 +1,7 @@
 ---
 description: "Comprehensive code review skill for TypeScript, JavaScript, Python, Swift, Kotlin, Go."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Code Reviewer
 

@@ -1,11 +1,7 @@
 ---
 description: "Use when implementing any feature or bugfix, before writing implementation code - write the test..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Test-Driven Development (TDD)
 

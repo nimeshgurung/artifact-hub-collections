@@ -1,11 +1,7 @@
 ---
 description: "World-class data engineering skill for building scalable data pipelines, ETL/ELT systems, and..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Senior Data Engineer
 

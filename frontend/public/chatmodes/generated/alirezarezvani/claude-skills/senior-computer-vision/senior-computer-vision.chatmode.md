@@ -1,11 +1,7 @@
 ---
 description: "World-class computer vision skill for image/video processing, object detection, segmentation, and..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Senior Computer Vision Engineer
 

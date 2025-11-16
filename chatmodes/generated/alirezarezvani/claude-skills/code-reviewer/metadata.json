@@ -3,18 +3,17 @@
   "name": "Code Reviewer",
   "summary": "Comprehensive code review skill for TypeScript, JavaScript, Python, Swift, Kotlin, Go.",
   "description": "Comprehensive code review skill for TypeScript, JavaScript, Python, Swift, Kotlin, Go.",
-  "category": "Code Quality",
+  "category": "Product",
   "tags": [
-    "Code Quality"
+    "Product"
   ],
   "difficulty": "introductory",
   "tools": [
-    "codebase",
-    "editFiles",
-    "terminal",
-    "search"
+    "edit/editFile",
+    "search",
+    "runCommands"
   ],
-  "model": "gpt-4o",
+  "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "Unknown",
   "version": "1.0.0",
@@ -24,5 +23,5 @@
     "repository": "claude-skills",
     "path": "engineering-team/code-reviewer"
   },
-  "updatedAt": "2025-11-06T06:05:48.238Z"
+  "updatedAt": "2025-11-13T20:01:39.960Z"
 }

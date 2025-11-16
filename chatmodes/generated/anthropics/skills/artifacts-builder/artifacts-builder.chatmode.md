@@ -1,11 +1,7 @@
 ---
 description: "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Artifacts Builder
 

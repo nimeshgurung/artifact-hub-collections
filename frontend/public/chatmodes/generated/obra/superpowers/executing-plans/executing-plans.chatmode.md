@@ -1,11 +1,7 @@
 ---
 description: "Use when partner provides a complete implementation plan to execute in controlled batches with..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Executing Plans
 

@@ -1,11 +1,7 @@
 ---
 description: "Strategic product leadership toolkit for Head of Product including OKR cascade generation, market..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Product Strategist
 

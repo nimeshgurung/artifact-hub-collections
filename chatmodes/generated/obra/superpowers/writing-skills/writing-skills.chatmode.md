@@ -1,11 +1,7 @@
 ---
 description: "Use when creating new skills, editing existing skills, or verifying skills work before deployment..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Writing Skills
 

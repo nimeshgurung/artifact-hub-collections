@@ -1,11 +1,7 @@
 ---
 description: "Use when creating or editing skills, before deployment, to verify they work under pressure and..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Testing Skills With Subagents
 

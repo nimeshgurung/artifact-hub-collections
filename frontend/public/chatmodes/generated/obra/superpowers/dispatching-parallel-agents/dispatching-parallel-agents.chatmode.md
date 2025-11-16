@@ -1,11 +1,7 @@
 ---
 description: "Use when facing 3+ independent failures that can be investigated without shared state or..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Dispatching Parallel Agents
 

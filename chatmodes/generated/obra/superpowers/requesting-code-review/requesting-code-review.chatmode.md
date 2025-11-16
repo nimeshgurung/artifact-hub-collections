@@ -1,11 +1,7 @@
 ---
 description: "Use when completing tasks, implementing major features, or before merging to verify work meets..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Requesting Code Review
 

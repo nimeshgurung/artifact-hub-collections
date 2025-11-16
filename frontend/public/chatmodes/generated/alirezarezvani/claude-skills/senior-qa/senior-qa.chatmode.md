@@ -1,11 +1,7 @@
 ---
 description: "Comprehensive QA and testing skill for quality assurance, test automation, and testing strategies..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Senior Qa
 

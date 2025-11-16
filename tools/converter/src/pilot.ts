@@ -1,5 +1,5 @@
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
-import { join, resolve } from 'node:path';
+import { cp, mkdir, readdir, readFile, rm, stat, writeFile } from 'node:fs/promises';
+import { dirname, join, resolve } from 'node:path';
 import { exit, stderr, stdout } from 'node:process';
 import { fileURLToPath } from 'node:url';
 
@@ -39,8 +39,8 @@ export interface ConvertedSkillResult {
 
 const DEFAULT_AUTHOR = 'Adapted from obra/superpowers';
 const DEFAULT_VERSION = '1.0.0';
-const DEFAULT_MODEL = 'gpt-4o';
-const DEFAULT_TOOLS = ['codebase', 'editFiles', 'terminal', 'search'];
+const DEFAULT_MODEL = 'GPT-4o';
+const DEFAULT_TOOLS = ['edit/editFile', 'search', 'runCommands'];
 const DEFAULT_LICENSE = 'Unknown';
 
 export async function convertSkillDocument(options: ConvertSkillOptions): Promise<ConvertedSkillResult> {
@@ -65,7 +65,158 @@ export async function convertSkillDocument(options: ConvertSkillOptions): Promis
   await writeFile(chatmodePath, ensureTrailingNewline(chatmodeContent), { encoding: 'utf8' });
   await writeFile(metadataPath, `${JSON.stringify(metadata, null, 2)}\n`, { encoding: 'utf8' });
 
+  // Copy supporting files (scripts, reference, resources, etc.)
+  const sourceDir = dirname(absoluteInput);
+  await copySupportingFiles(sourceDir, targetDir);
+
   return { outputDirectory: targetDir, chatmodePath, metadataPath, metadata };
+}
+
+async function copySupportingFiles(sourceDir: string, targetDir: string): Promise<void> {
+  const supportingDirs = ['scripts', 'reference', 'references', 'resources', 'examples', 'assets'];
+  const excludeFiles = ['SKILL.md', 'skill.md', 'README.md', 'readme.md', 'LICENSE', 'LICENSE.txt', 'license.txt'];
+  const excludePatterns = [
+    /^example[._-]/i,           // example.py, example_asset.txt, etc.
+    /[._-]example\./i,          // file_example.txt, test_example.py
+    /placeholder/i,             // any file with 'placeholder' in name
+    /^template[._-]/i,          // template.py, template_file.txt
+  ];
+
+  try {
+    const entries = await readdir(sourceDir, { withFileTypes: true });
+
+    for (const entry of entries) {
+      // Copy supporting directories (with filtering inside)
+      if (entry.isDirectory()) {
+        const dirName = entry.name.toLowerCase();
+        if (supportingDirs.includes(dirName)) {
+          const sourcePath = join(sourceDir, entry.name);
+          const targetPath = join(targetDir, entry.name);
+
+          try {
+            await copyDirectoryWithFiltering(sourcePath, targetPath);
+          } catch (error: unknown) {
+            if (error instanceof Error) {
+              stderr.write(`Warning: Failed to copy ${entry.name}: ${error.message}\n`);
+            }
+          }
+        }
+      }
+      // Copy supporting files (markdown, yaml, json, xml, etc.)
+      else if (entry.isFile()) {
+        const fileName = entry.name;
+        const lowerName = fileName.toLowerCase();
+
+        // Skip excluded files
+        if (excludeFiles.includes(fileName) || excludeFiles.includes(lowerName)) {
+          continue;
+        }
+
+        // Skip placeholder/example files
+        if (excludePatterns.some(pattern => pattern.test(fileName))) {
+          continue;
+        }
+
+        // Copy markdown, config, and data files
+        const ext = fileName.split('.').pop()?.toLowerCase();
+        if (ext && ['md', 'yaml', 'yml', 'json', 'xml', 'txt', 'toml', 'ini', 'conf'].includes(ext)) {
+          const sourcePath = join(sourceDir, fileName);
+
+          // Check if file is a placeholder by reading its content
+          if (await isPlaceholderFile(sourcePath)) {
+            continue;
+          }
+
+          const targetPath = join(targetDir, fileName);
+          try {
+            await cp(sourcePath, targetPath);
+          } catch (error: unknown) {
+            if (error instanceof Error) {
+              stderr.write(`Warning: Failed to copy ${fileName}: ${error.message}\n`);
+            }
+          }
+        }
+      }
+    }
+  } catch (error: unknown) {
+    // If we can't read the directory, just continue
+    // (e.g., skill might not have any supporting files)
+  }
+}
+
+async function copyDirectoryWithFiltering(sourceDir: string, targetDir: string): Promise<void> {
+  const excludePatterns = [
+    /^example[._-]/i,
+    /[._-]example\./i,
+    /placeholder/i,
+    /^template[._-]/i,
+  ];
+
+  await mkdir(targetDir, { recursive: true });
+  const entries = await readdir(sourceDir, { withFileTypes: true });
+  let copiedAny = false;
+
+  for (const entry of entries) {
+    const sourcePath = join(sourceDir, entry.name);
+    const targetPath = join(targetDir, entry.name);
+
+    if (entry.isDirectory()) {
+      await copyDirectoryWithFiltering(sourcePath, targetPath);
+      continue;
+    }
+
+    // Skip placeholder/example files by name
+    if (excludePatterns.some(pattern => pattern.test(entry.name))) {
+      continue;
+    }
+
+    // For text files, check content for placeholder indicators
+    const ext = entry.name.split('.').pop()?.toLowerCase();
+    if (ext && ['md', 'py', 'js', 'ts', 'txt', 'yaml', 'yml'].includes(ext)) {
+      if (await isPlaceholderFile(sourcePath)) {
+        continue;
+      }
+    }
+
+    await cp(sourcePath, targetPath);
+    copiedAny = true;
+  }
+
+  // If directory ended up empty, remove it
+  if (!copiedAny) {
+    try {
+      await stat(targetDir);
+      const targetEntries = await readdir(targetDir);
+      if (targetEntries.length === 0) {
+        await rm(targetDir, { recursive: true });
+      }
+    } catch {
+      // Directory doesn't exist or can't be read, ignore
+    }
+  }
+}
+
+async function isPlaceholderFile(filePath: string): Promise<boolean> {
+  try {
+    const content = await readFile(filePath, { encoding: 'utf8' });
+    const lowerContent = content.toLowerCase();
+
+    // Check for common placeholder indicators
+    const placeholderIndicators = [
+      'this is a placeholder',
+      'replace with actual',
+      'example real reference',
+      'example real scripts',
+      'todo: add actual',
+      'placeholder represents',
+      'delete if not needed',
+    ];
+
+    return placeholderIndicators.some(indicator => lowerContent.includes(indicator));
+  } catch {
+    // If we can't read the file, assume it's not a placeholder
+    return false;
+  }
 }
 
 function parsePilotDocument(raw: string): ParsedSkillDocument {
@@ -367,7 +518,8 @@ function formatYamlArray(key: string, values: readonly string[]): string {
   if (values.length === 0) {
     return `${key}: []`;
   }
-  return [`${key}:`, ...values.map((value) => `  - ${formatYamlString(value)}`)].join('\n');
+  const formattedValues = values.map((value) => `"${value}"`).join(', ');
+  return `${key}: [${formattedValues}]`;
 }
 
 function formatYamlString(value: string): string {

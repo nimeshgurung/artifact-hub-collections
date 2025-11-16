@@ -3,18 +3,17 @@
   "name": "Senior Architect",
   "summary": "Comprehensive software architecture skill for designing scalable, maintainable systems using ReactJS, NextJS, NodeJS, Express, React Native, Swift, Kotlin,...",
   "description": "Comprehensive software architecture skill for designing scalable, maintainable systems using...",
-  "category": "Code Quality",
+  "category": "Product",
   "tags": [
-    "Code Quality"
+    "Product"
   ],
   "difficulty": "introductory",
   "tools": [
-    "codebase",
-    "editFiles",
-    "terminal",
-    "search"
+    "edit/editFile",
+    "search",
+    "runCommands"
   ],
-  "model": "gpt-4o",
+  "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "Unknown",
   "version": "1.0.0",
@@ -24,5 +23,5 @@
     "repository": "claude-skills",
     "path": "engineering-team/senior-architect"
   },
-  "updatedAt": "2025-11-06T06:05:48.240Z"
+  "updatedAt": "2025-11-13T20:01:39.985Z"
 }

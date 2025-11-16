@@ -3,18 +3,17 @@
   "name": "Web Application Testing",
   "summary": "Toolkit for interacting with and testing local web applications using Playwright.",
   "description": "Toolkit for interacting with and testing local web applications using Playwright.",
-  "category": "Testing",
+  "category": "Product",
   "tags": [
-    "Testing"
+    "Product"
   ],
   "difficulty": "introductory",
   "tools": [
-    "codebase",
-    "editFiles",
-    "terminal",
-    "search"
+    "edit/editFile",
+    "search",
+    "runCommands"
   ],
-  "model": "gpt-4o",
+  "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "Complete terms in LICENSE.txt",
   "version": "1.0.0",
@@ -24,5 +23,5 @@
     "repository": "skills",
     "path": "webapp-testing"
   },
-  "updatedAt": "2025-11-06T06:05:48.335Z"
+  "updatedAt": "2025-11-13T20:01:40.656Z"
 }

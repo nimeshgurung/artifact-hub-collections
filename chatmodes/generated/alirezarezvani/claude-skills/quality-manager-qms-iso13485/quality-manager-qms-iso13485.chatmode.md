@@ -1,11 +1,7 @@
 ---
 description: "ISO 13485 Quality Management System specialist for medical device companies."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Senior Quality Manager - QMS ISO 13485 Specialist
 

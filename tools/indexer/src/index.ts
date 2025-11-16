@@ -1,4 +1,4 @@
-import { readFile, readdir, writeFile } from 'node:fs/promises';
+import { readFile, readdir, stat, writeFile } from 'node:fs/promises';
 import { dirname, join, relative, resolve } from 'node:path';
 
 import type { ChatmodeMetadata, ChatmodeDifficulty, SkillCategory } from '@chatmode/types';
@@ -27,7 +27,8 @@ export interface IndexedChatmode {
     readonly metadata: string;
     readonly chatmode: string;
   };
-    readonly updatedAt: string;
+  readonly supportingFiles?: readonly string[];
+  readonly updatedAt: string;
   readonly slug: string;
 }
 
@@ -85,11 +86,15 @@ async function buildIndexEntry(metadataPath: string, root: string): Promise<Inde
   const metadataUnknown: unknown = JSON.parse(metadataRaw);
   const metadata = parseChatmodeMetadata(metadataUnknown);
 
-  const chatmodePath = join(dirname(metadataPath), `${metadata.id}.chatmode.md`);
+  const chatmodeDir = dirname(metadataPath);
+  const chatmodePath = join(chatmodeDir, `${metadata.id}.chatmode.md`);
   const chatmodeContent = await readFile(chatmodePath, { encoding: 'utf8' });
   parseChatmodeDocument(chatmodeContent);
 
-  const slug = toPosix(relative(root, dirname(metadataPath)));
+  // Discover supporting files (scripts, references, etc.)
+  const supportingFiles = await discoverSupportingFiles(chatmodeDir, root);
+
+  const slug = toPosix(relative(root, chatmodeDir));
 
   return {
     id: metadata.id,
@@ -110,8 +115,68 @@ async function buildIndexEntry(metadataPath: string, root: string): Promise<Inde
       metadata: toPosix(relative(root, metadataPath)),
       chatmode: toPosix(relative(root, chatmodePath))
     },
+    ...(supportingFiles.length > 0 && { supportingFiles }),
     slug
   };
+}
+
+async function discoverSupportingFiles(chatmodeDir: string, root: string): Promise<string[]> {
+  const files: string[] = [];
+  const supportingDirs = ['scripts', 'reference', 'references', 'resources', 'examples', 'assets'];
+
+  try {
+    const entries = await readdir(chatmodeDir, { withFileTypes: true });
+
+    for (const entry of entries) {
+      const fullPath = join(chatmodeDir, entry.name);
+
+      // Skip metadata.json and .chatmode.md files (already tracked)
+      if (entry.name === 'metadata.json' || entry.name.endsWith('.chatmode.md')) {
+        continue;
+      }
+
+      if (entry.isDirectory()) {
+        // Only include known supporting directories
+        if (supportingDirs.includes(entry.name.toLowerCase())) {
+          const dirFiles = await collectFilesRecursively(fullPath, root);
+          files.push(...dirFiles);
+        }
+      } else if (entry.isFile()) {
+        // Include standalone supporting files (like code-reviewer.md)
+        const ext = entry.name.split('.').pop()?.toLowerCase();
+        if (ext && ['md', 'py', 'js', 'ts', 'yaml', 'yml', 'json', 'xml', 'txt'].includes(ext)) {
+          files.push(toPosix(relative(root, fullPath)));
+        }
+      }
+    }
+  } catch (error) {
+    // If we can't read the directory, return empty array
+  }
+
+  return files.sort();
+}
+
+async function collectFilesRecursively(dir: string, root: string): Promise<string[]> {
+  const files: string[] = [];
+
+  try {
+    const entries = await readdir(dir, { withFileTypes: true });
+
+    for (const entry of entries) {
+      const fullPath = join(dir, entry.name);
+
+      if (entry.isDirectory()) {
+        const subFiles = await collectFilesRecursively(fullPath, root);
+        files.push(...subFiles);
+      } else if (entry.isFile()) {
+        files.push(toPosix(relative(root, fullPath)));
+      }
+    }
+  } catch (error) {
+    // Ignore errors
+  }
+
+  return files;
 }
 
 function toPosix(path: string): string {

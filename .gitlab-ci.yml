@@ -59,6 +59,8 @@ pages:
   script:
     # Generate chatmodes from skills
     - pnpm run generate
+    # Sync chatmodes to frontend public directory
+    - pnpm run sync
     # Build the frontend with generated chatmodes
     - pnpm --filter frontend build
     # Prepare public directory for GitLab Pages

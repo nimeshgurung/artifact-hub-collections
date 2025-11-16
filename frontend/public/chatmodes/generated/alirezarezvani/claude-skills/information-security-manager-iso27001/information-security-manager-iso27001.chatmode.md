@@ -1,11 +1,7 @@
 ---
 description: "Senior Information Security Manager specializing in ISO 27001 and ISO 27002 implementation for..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Senior Information Security Manager - ISO 27001/27002 Specialist
 

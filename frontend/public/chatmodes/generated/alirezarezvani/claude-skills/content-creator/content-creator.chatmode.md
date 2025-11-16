@@ -1,11 +1,7 @@
 ---
 description: "Create SEO-optimized marketing content with consistent brand voice."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Content Creator
 

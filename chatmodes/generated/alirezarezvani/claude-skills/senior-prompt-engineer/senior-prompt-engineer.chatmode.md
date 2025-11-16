@@ -1,11 +1,7 @@
 ---
 description: "World-class prompt engineering skill for LLM optimization, prompt patterns, structured outputs,..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Senior Prompt Engineer
 

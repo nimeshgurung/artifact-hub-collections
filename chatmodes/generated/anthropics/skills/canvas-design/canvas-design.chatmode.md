@@ -1,11 +1,7 @@
 ---
 description: "Create beautiful visual art in .png and .pdf documents using design philosophy."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Chatmode Skill
 

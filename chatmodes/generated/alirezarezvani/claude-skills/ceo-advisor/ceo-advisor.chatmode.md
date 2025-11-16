@@ -1,11 +1,7 @@
 ---
 description: "Executive leadership guidance for strategic decision-making, organizational development, and..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # CEO Advisor
 

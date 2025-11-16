@@ -3,18 +3,17 @@
   "name": "Using Git Worktrees",
   "summary": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - creates isolated git worktrees with...",
   "description": "Use when starting feature work that needs isolation from current workspace or before executing...",
-  "category": "CI CD Pipeline",
+  "category": "Product",
   "tags": [
-    "CI CD Pipeline"
+    "Product"
   ],
   "difficulty": "introductory",
   "tools": [
-    "codebase",
-    "editFiles",
-    "terminal",
-    "search"
+    "edit/editFile",
+    "search",
+    "runCommands"
   ],
-  "model": "gpt-4o",
+  "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "Unknown",
   "version": "1.0.0",
@@ -24,5 +23,5 @@
     "repository": "superpowers",
     "path": "skills/using-git-worktrees"
   },
-  "updatedAt": "2025-11-06T06:05:48.361Z"
+  "updatedAt": "2025-11-13T20:01:40.835Z"
 }

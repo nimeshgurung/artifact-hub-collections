@@ -1,11 +1,7 @@
 ---
 description: "Comprehensive security engineering skill for application security, penetration testing, security..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Senior Security
 

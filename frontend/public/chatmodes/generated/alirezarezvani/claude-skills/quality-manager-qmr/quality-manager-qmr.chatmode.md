@@ -1,11 +1,7 @@
 ---
 description: "Senior Quality Manager Responsible Person (QMR) for HealthTech and MedTech companies."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Senior Quality Manager Responsible Person (QMR)
 

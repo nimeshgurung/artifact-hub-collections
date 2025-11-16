@@ -3,18 +3,17 @@
   "name": "Senior Fullstack",
   "summary": "Comprehensive fullstack development skill for building complete web applications with React, Next.js, Node.js, GraphQL, and PostgreSQL.",
   "description": "Comprehensive fullstack development skill for building complete web applications with React,...",
-  "category": "Code Quality",
+  "category": "Product",
   "tags": [
-    "Code Quality"
+    "Product"
   ],
   "difficulty": "introductory",
   "tools": [
-    "codebase",
-    "editFiles",
-    "terminal",
-    "search"
+    "edit/editFile",
+    "search",
+    "runCommands"
   ],
-  "model": "gpt-4o",
+  "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "Unknown",
   "version": "1.0.0",
@@ -24,5 +23,5 @@
     "repository": "claude-skills",
     "path": "engineering-team/senior-fullstack"
   },
-  "updatedAt": "2025-11-06T06:05:48.255Z"
+  "updatedAt": "2025-11-13T20:01:40.123Z"
 }

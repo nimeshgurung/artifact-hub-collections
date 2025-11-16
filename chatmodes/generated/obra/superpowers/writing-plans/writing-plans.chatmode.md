@@ -1,11 +1,7 @@
 ---
 description: "Use when design is complete and you need detailed implementation tasks for engineers with zero..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Writing Plans
 

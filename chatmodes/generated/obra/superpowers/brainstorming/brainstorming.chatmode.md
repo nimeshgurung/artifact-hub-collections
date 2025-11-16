@@ -1,11 +1,7 @@
 ---
 description: "Use when creating or developing, before writing code or implementation plans - refines rough..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Brainstorming Ideas Into Designs
 

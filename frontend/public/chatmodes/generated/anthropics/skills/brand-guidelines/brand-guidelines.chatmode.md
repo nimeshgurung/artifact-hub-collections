@@ -1,11 +1,7 @@
 ---
 description: "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Anthropic Brand Styling
 

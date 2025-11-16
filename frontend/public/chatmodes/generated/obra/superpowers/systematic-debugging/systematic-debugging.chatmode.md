@@ -1,11 +1,7 @@
 ---
 description: "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes -..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Systematic Debugging
 

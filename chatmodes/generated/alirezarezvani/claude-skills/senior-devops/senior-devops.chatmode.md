@@ -1,11 +1,7 @@
 ---
 description: "Comprehensive DevOps skill for CI/CD, infrastructure automation, containerization, and cloud..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Senior Devops
 

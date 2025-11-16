@@ -9,12 +9,11 @@
   ],
   "difficulty": "introductory",
   "tools": [
-    "codebase",
-    "editFiles",
-    "terminal",
-    "search"
+    "edit/editFile",
+    "search",
+    "runCommands"
   ],
-  "model": "gpt-4o",
+  "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "Proprietary. LICENSE.txt has complete terms",
   "version": "1.0.0",
@@ -24,5 +23,5 @@
     "repository": "skills",
     "path": "document-skills/docx"
   },
-  "updatedAt": "2025-11-06T06:05:48.316Z"
+  "updatedAt": "2025-11-13T20:01:40.483Z"
 }

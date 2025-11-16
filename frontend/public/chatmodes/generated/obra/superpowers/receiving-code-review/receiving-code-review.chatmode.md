@@ -1,11 +1,7 @@
 ---
 description: "Use when receiving code review feedback, before implementing suggestions, especially if feedback..."
-tools:
-  - codebase
-  - editFiles
-  - terminal
-  - search
-model: gpt-4o
+tools: ["edit/editFile", "search", "runCommands"]
+model: GPT-4o
 ---
 # Code Review Reception
 
