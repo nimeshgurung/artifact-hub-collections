@@ -18,13 +18,13 @@ This skill provides three core capabilities through automated scripts:
 
 ```bash
 # Script 1: Test Suite Generator
-python scripts/test_suite_generator.py [options]
+python .senior-qa/scripts/test_suite_generator.py [options]
 
 # Script 2: Coverage Analyzer
-python scripts/coverage_analyzer.py [options]
+python .senior-qa/scripts/coverage_analyzer.py [options]
 
 # Script 3: E2E Test Scaffolder
-python scripts/e2e_test_scaffolder.py [options]
+python .senior-qa/scripts/e2e_test_scaffolder.py [options]
 ```
 
 ## Core Capabilities
@@ -43,7 +43,7 @@ Automated tool for test suite generator tasks.
 **Usage:**
 
 ```bash
-python scripts/test_suite_generator.py <project-path> [options]
+python .senior-qa/scripts/test_suite_generator.py <project-path> [options]
 ```
 
 ### 2. Coverage Analyzer
@@ -60,7 +60,7 @@ Comprehensive analysis and optimization tool.
 **Usage:**
 
 ```bash
-python scripts/coverage_analyzer.py <target-path> [--verbose]
+python .senior-qa/scripts/coverage_analyzer.py <target-path> [--verbose]
 ```
 
 ### 3. E2E Test Scaffolder
@@ -77,14 +77,14 @@ Advanced tooling for specialized tasks.
 **Usage:**
 
 ```bash
-python scripts/e2e_test_scaffolder.py [arguments] [options]
+python .senior-qa/scripts/e2e_test_scaffolder.py [arguments] [options]
 ```
 
 ## Reference Documentation
 
 ### Testing Strategies
 
-Comprehensive guide available in `references/testing_strategies.md`:
+Comprehensive guide available in `.senior-qa/references/testing_strategies.md`:
 
 - Detailed patterns and practices
 - Code examples
@@ -94,7 +94,7 @@ Comprehensive guide available in `references/testing_strategies.md`:
 
 ### Test Automation Patterns
 
-Complete workflow documentation in `references/test_automation_patterns.md`:
+Complete workflow documentation in `.senior-qa/references/test_automation_patterns.md`:
 
 - Step-by-step processes
 - Optimization strategies
@@ -104,7 +104,7 @@ Complete workflow documentation in `references/test_automation_patterns.md`:
 
 ### Qa Best Practices
 
-Technical reference guide in `references/qa_best_practices.md`:
+Technical reference guide in `.senior-qa/references/qa_best_practices.md`:
 
 - Technology stack details
 - Configuration examples
@@ -139,7 +139,7 @@ cp .env.example .env
 
 ```bash
 # Use the analyzer script
-python scripts/coverage_analyzer.py .
+python .senior-qa/scripts/coverage_analyzer.py .
 
 # Review recommendations
 # Apply fixes
@@ -149,9 +149,9 @@ python scripts/coverage_analyzer.py .
 
 Follow the patterns and practices documented in:
 
-- `references/testing_strategies.md`
-- `references/test_automation_patterns.md`
-- `references/qa_best_practices.md`
+- `.senior-qa/references/testing_strategies.md`
+- `.senior-qa/references/test_automation_patterns.md`
+- `.senior-qa/references/qa_best_practices.md`
 
 ## Best Practices Summary
 
@@ -193,8 +193,8 @@ npm run test
 npm run lint
 
 # Analysis
-python scripts/coverage_analyzer.py .
-python scripts/e2e_test_scaffolder.py --analyze
+python .senior-qa/scripts/coverage_analyzer.py .
+python .senior-qa/scripts/e2e_test_scaffolder.py --analyze
 
 # Deployment
 docker build -t app:latest .
@@ -206,7 +206,7 @@ kubectl apply -f k8s/
 
 ### Common Issues
 
-Check the comprehensive troubleshooting section in `references/qa_best_practices.md`.
+Check the comprehensive troubleshooting section in `.senior-qa/references/qa_best_practices.md`.
 
 ### Getting Help
 
@@ -217,7 +217,7 @@ Check the comprehensive troubleshooting section in `references/qa_best_practices
 
 ## Resources
 
-- Pattern Reference: `references/testing_strategies.md`
-- Workflow Guide: `references/test_automation_patterns.md`
-- Technical Guide: `references/qa_best_practices.md`
-- Tool Scripts: `scripts/` directory
+- Pattern Reference: `.senior-qa/references/testing_strategies.md`
+- Workflow Guide: `.senior-qa/references/test_automation_patterns.md`
+- Technical Guide: `.senior-qa/references/qa_best_practices.md`
+- Tool Scripts: `.senior-qa/scripts/` directory

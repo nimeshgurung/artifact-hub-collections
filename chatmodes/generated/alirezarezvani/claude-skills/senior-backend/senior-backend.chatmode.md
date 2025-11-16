@@ -18,13 +18,13 @@ This skill provides three core capabilities through automated scripts:
 
 ```bash
 # Script 1: Api Scaffolder
-python scripts/api_scaffolder.py [options]
+python .senior-backend/scripts/api_scaffolder.py [options]
 
 # Script 2: Database Migration Tool
-python scripts/database_migration_tool.py [options]
+python .senior-backend/scripts/database_migration_tool.py [options]
 
 # Script 3: Api Load Tester
-python scripts/api_load_tester.py [options]
+python .senior-backend/scripts/api_load_tester.py [options]
 ```
 
 ## Core Capabilities
@@ -43,7 +43,7 @@ Automated tool for api scaffolder tasks.
 **Usage:**
 
 ```bash
-python scripts/api_scaffolder.py <project-path> [options]
+python .senior-backend/scripts/api_scaffolder.py <project-path> [options]
 ```
 
 ### 2. Database Migration Tool
@@ -60,7 +60,7 @@ Comprehensive analysis and optimization tool.
 **Usage:**
 
 ```bash
-python scripts/database_migration_tool.py <target-path> [--verbose]
+python .senior-backend/scripts/database_migration_tool.py <target-path> [--verbose]
 ```
 
 ### 3. Api Load Tester
@@ -77,14 +77,14 @@ Advanced tooling for specialized tasks.
 **Usage:**
 
 ```bash
-python scripts/api_load_tester.py [arguments] [options]
+python .senior-backend/scripts/api_load_tester.py [arguments] [options]
 ```
 
 ## Reference Documentation
 
 ### Api Design Patterns
 
-Comprehensive guide available in `references/api_design_patterns.md`:
+Comprehensive guide available in `.senior-backend/references/api_design_patterns.md`:
 
 - Detailed patterns and practices
 - Code examples
@@ -94,7 +94,7 @@ Comprehensive guide available in `references/api_design_patterns.md`:
 
 ### Database Optimization Guide
 
-Complete workflow documentation in `references/database_optimization_guide.md`:
+Complete workflow documentation in `.senior-backend/references/database_optimization_guide.md`:
 
 - Step-by-step processes
 - Optimization strategies
@@ -104,7 +104,7 @@ Complete workflow documentation in `references/database_optimization_guide.md`:
 
 ### Backend Security Practices
 
-Technical reference guide in `references/backend_security_practices.md`:
+Technical reference guide in `.senior-backend/references/backend_security_practices.md`:
 
 - Technology stack details
 - Configuration examples
@@ -139,7 +139,7 @@ cp .env.example .env
 
 ```bash
 # Use the analyzer script
-python scripts/database_migration_tool.py .
+python .senior-backend/scripts/database_migration_tool.py .
 
 # Review recommendations
 # Apply fixes
@@ -149,9 +149,9 @@ python scripts/database_migration_tool.py .
 
 Follow the patterns and practices documented in:
 
-- `references/api_design_patterns.md`
-- `references/database_optimization_guide.md`
-- `references/backend_security_practices.md`
+- `.senior-backend/references/api_design_patterns.md`
+- `.senior-backend/references/database_optimization_guide.md`
+- `.senior-backend/references/backend_security_practices.md`
 
 ## Best Practices Summary
 
@@ -193,8 +193,8 @@ npm run test
 npm run lint
 
 # Analysis
-python scripts/database_migration_tool.py .
-python scripts/api_load_tester.py --analyze
+python .senior-backend/scripts/database_migration_tool.py .
+python .senior-backend/scripts/api_load_tester.py --analyze
 
 # Deployment
 docker build -t app:latest .
@@ -206,7 +206,7 @@ kubectl apply -f k8s/
 
 ### Common Issues
 
-Check the comprehensive troubleshooting section in `references/backend_security_practices.md`.
+Check the comprehensive troubleshooting section in `.senior-backend/references/backend_security_practices.md`.
 
 ### Getting Help
 
@@ -217,7 +217,7 @@ Check the comprehensive troubleshooting section in `references/backend_security_
 
 ## Resources
 
-- Pattern Reference: `references/api_design_patterns.md`
-- Workflow Guide: `references/database_optimization_guide.md`
-- Technical Guide: `references/backend_security_practices.md`
-- Tool Scripts: `scripts/` directory
+- Pattern Reference: `.senior-backend/references/api_design_patterns.md`
+- Workflow Guide: `.senior-backend/references/database_optimization_guide.md`
+- Technical Guide: `.senior-backend/references/backend_security_practices.md`
+- Tool Scripts: `.senior-backend/scripts/` directory

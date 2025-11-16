@@ -16,13 +16,13 @@ World-class senior prompt engineer skill for production-grade AI/ML/Data systems
 
 ```bash
 # Core Tool 1
-python scripts/prompt_optimizer.py --input data/ --output results/
+python .senior-prompt-engineer/scripts/prompt_optimizer.py --input data/ --output results/
 
 # Core Tool 2
-python scripts/rag_evaluator.py --target project/ --analyze
+python .senior-prompt-engineer/scripts/rag_evaluator.py --target project/ --analyze
 
 # Core Tool 3
-python scripts/agent_orchestrator.py --config config.yaml --deploy
+python .senior-prompt-engineer/scripts/agent_orchestrator.py --config config.yaml --deploy
 ```
 
 ## Core Expertise
@@ -54,7 +54,7 @@ This skill covers world-class capabilities in:
 
 ### 1. Prompt Engineering Patterns
 
-Comprehensive guide available in `references/prompt_engineering_patterns.md` covering:
+Comprehensive guide available in `.senior-prompt-engineer/references/prompt_engineering_patterns.md` covering:
 
 - Advanced patterns and best practices
 - Production implementation strategies
@@ -65,7 +65,7 @@ Comprehensive guide available in `references/prompt_engineering_patterns.md` cov
 
 ### 2. Llm Evaluation Frameworks
 
-Complete workflow documentation in `references/llm_evaluation_frameworks.md` including:
+Complete workflow documentation in `.senior-prompt-engineer/references/llm_evaluation_frameworks.md` including:
 
 - Step-by-step processes
 - Architecture design patterns
@@ -75,7 +75,7 @@ Complete workflow documentation in `references/llm_evaluation_frameworks.md` inc
 
 ### 3. Agentic System Design
 
-Technical reference guide in `references/agentic_system_design.md` with:
+Technical reference guide in `.senior-prompt-engineer/references/agentic_system_design.md` with:
 
 - System design principles
 - Implementation examples
@@ -177,8 +177,8 @@ python -m black src/
 python -m pylint src/
 
 # Training
-python scripts/train.py --config prod.yaml
-python scripts/evaluate.py --model best.pth
+python .senior-prompt-engineer/scripts/train.py --config prod.yaml
+python .senior-prompt-engineer/scripts/evaluate.py --model best.pth
 
 # Deployment
 docker build -t service:v1 .
@@ -187,15 +187,15 @@ helm upgrade service ./charts/
 
 # Monitoring
 kubectl logs -f deployment/service
-python scripts/health_check.py
+python .senior-prompt-engineer/scripts/health_check.py
 ```
 
 ## Resources
 
-- Advanced Patterns: `references/prompt_engineering_patterns.md`
-- Implementation Guide: `references/llm_evaluation_frameworks.md`
-- Technical Reference: `references/agentic_system_design.md`
-- Automation Scripts: `scripts/` directory
+- Advanced Patterns: `.senior-prompt-engineer/references/prompt_engineering_patterns.md`
+- Implementation Guide: `.senior-prompt-engineer/references/llm_evaluation_frameworks.md`
+- Technical Reference: `.senior-prompt-engineer/references/agentic_system_design.md`
+- Automation Scripts: `.senior-prompt-engineer/scripts/` directory
 
 ## Senior-Level Responsibilities
 

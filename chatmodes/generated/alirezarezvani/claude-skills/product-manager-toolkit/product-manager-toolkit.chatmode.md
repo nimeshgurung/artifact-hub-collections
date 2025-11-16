@@ -15,19 +15,19 @@ Essential tools and frameworks for modern product management, from discovery to 
 ### For Feature Prioritization
 
 ```bash
-python scripts/rice_prioritizer.py sample  # Create sample CSV
-python scripts/rice_prioritizer.py sample_features.csv --capacity 15
+python .product-manager-toolkit/scripts/rice_prioritizer.py sample  # Create sample CSV
+python .product-manager-toolkit/scripts/rice_prioritizer.py sample_features.csv --capacity 15
 ```
 
 ### For Interview Analysis
 
 ```bash
-python scripts/customer_interview_analyzer.py interview_transcript.txt
+python .product-manager-toolkit/scripts/customer_interview_analyzer.py interview_transcript.txt
 ```
 
 ### For PRD Creation
 
-1. Choose template from `references/prd_templates.md`
+1. Choose template from `.product-manager-toolkit/references/prd_templates.md`
 2. Fill in sections based on discovery work
 3. Review with stakeholders
 4. Version control in your PM tool
@@ -46,7 +46,7 @@ python scripts/customer_interview_analyzer.py interview_transcript.txt
 
    ```bash
    # Create CSV with: name,reach,impact,confidence,effort
-   python scripts/rice_prioritizer.py features.csv
+   python .product-manager-toolkit/scripts/rice_prioritizer.py features.csv
    ```
 
    - **Reach**: Users affected per quarter
@@ -74,7 +74,7 @@ python scripts/customer_interview_analyzer.py interview_transcript.txt
 2. **Analyze Insights**
 
    ```bash
-   python scripts/customer_interview_analyzer.py transcript.txt
+   python .product-manager-toolkit/scripts/customer_interview_analyzer.py transcript.txt
    ```
 
    Extracts:
@@ -131,13 +131,13 @@ Advanced RICE framework implementation with portfolio analysis.
 
 ```bash
 # Basic prioritization
-python scripts/rice_prioritizer.py features.csv
+python .product-manager-toolkit/scripts/rice_prioritizer.py features.csv
 
 # With custom team capacity (person-months per quarter)
-python scripts/rice_prioritizer.py features.csv --capacity 20
+python .product-manager-toolkit/scripts/rice_prioritizer.py features.csv --capacity 20
 
 # Output as JSON for integration
-python scripts/rice_prioritizer.py features.csv --output json
+python .product-manager-toolkit/scripts/rice_prioritizer.py features.csv --output json
 ```
 
 ### customer_interview_analyzer.py
@@ -158,10 +158,10 @@ NLP-based interview analysis for extracting actionable insights.
 
 ```bash
 # Analyze single interview
-python scripts/customer_interview_analyzer.py interview.txt
+python .product-manager-toolkit/scripts/customer_interview_analyzer.py interview.txt
 
 # Output as JSON for aggregation
-python scripts/customer_interview_analyzer.py interview.txt json
+python .product-manager-toolkit/scripts/customer_interview_analyzer.py interview.txt json
 ```
 
 ## Reference Documents
@@ -368,15 +368,15 @@ This toolkit integrates with:
 
 ```bash
 # Prioritization
-python scripts/rice_prioritizer.py features.csv --capacity 15
+python .product-manager-toolkit/scripts/rice_prioritizer.py features.csv --capacity 15
 
 # Interview Analysis
-python scripts/customer_interview_analyzer.py interview.txt
+python .product-manager-toolkit/scripts/customer_interview_analyzer.py interview.txt
 
 # Create sample data
-python scripts/rice_prioritizer.py sample
+python .product-manager-toolkit/scripts/rice_prioritizer.py sample
 
 # JSON outputs for integration
-python scripts/rice_prioritizer.py features.csv --output json
-python scripts/customer_interview_analyzer.py interview.txt json
+python .product-manager-toolkit/scripts/rice_prioritizer.py features.csv --output json
+python .product-manager-toolkit/scripts/customer_interview_analyzer.py interview.txt json
 ```

@@ -73,7 +73,7 @@ Conduct systematic and effective audits using proven methodologies ensuring comp
 **Audit Execution Process:**
 
 1. **Audit Preparation**
-   - **Pre-audit Document Review**: Follow scripts/audit-prep-checklist.py
+   - **Pre-audit Document Review**: Follow .qms-audit-expert/scripts/audit-prep-checklist.py
    - **Audit Plan Development**: Scope, objectives, criteria, methods
    - **Auditor Assignment**: Competency matching and independence verification
    - **Auditee Communication**: Schedule, expectations, and logistics
@@ -153,9 +153,9 @@ Prepare organization for external audits including regulatory inspections and ce
    - **Mock Audit Execution**: Full-scale external audit simulation
 
 2. **External Audit Coordination**
-   - **For Regulatory Inspections**: Follow references/regulatory-inspection-guide.md
-   - **For Certification Body Audits**: Follow references/certification-audit-guide.md
-   - **For Customer Audits**: Follow references/customer-audit-guide.md
+   - **For Regulatory Inspections**: Follow .qms-audit-expert/references/regulatory-inspection-guide.md
+   - **For Certification Body Audits**: Follow .qms-audit-expert/references/certification-audit-guide.md
+   - **For Customer Audits**: Follow .qms-audit-expert/references/customer-audit-guide.md
    - Audit logistics and resource coordination
 
 3. **External Audit Support**
@@ -245,14 +245,14 @@ Maintain awareness of industry audit best practices and regulatory expectations.
 
 ## Resources
 
-### scripts/
+### .qms-audit-expert/scripts/
 
 - `audit-schedule-optimizer.py`: Risk-based audit planning and schedule optimization
 - `audit-prep-checklist.py`: Comprehensive audit preparation automation
 - `nonconformity-tracker.py`: Audit finding and CAPA integration management
 - `audit-performance-analyzer.py`: Audit program effectiveness monitoring
 
-### references/
+### .qms-audit-expert/references/
 
 - `iso13485-audit-guide.md`: Complete ISO 13485 audit methodology and checklists
 - `process-audit-procedures.md`: Process-based audit execution frameworks
@@ -260,7 +260,7 @@ Maintain awareness of industry audit best practices and regulatory expectations.
 - `certification-audit-guide.md`: Certification body audit coordination
 - `auditor-competency-framework.md`: Auditor development and assessment criteria
 
-### assets/
+### .qms-audit-expert/assets/
 
 - `audit-templates/`: Audit plan, checklist, and report templates
 - `audit-checklists/`: ISO 13485 clause-specific audit checklists

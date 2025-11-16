@@ -128,9 +128,9 @@ Implement specialized data protection measures for healthcare data processing in
    - **Decision Point**: Determine appropriate legal basis for health data processing
 
 2. **Medical Device Data Protection**
-   - **For Connected Devices**: Follow references/device-data-protection.md
-   - **For Clinical Systems**: Follow references/clinical-data-protection.md
-   - **For Research Platforms**: Follow references/research-data-protection.md
+   - **For Connected Devices**: Follow .gdpr-dsgvo-expert/references/device-data-protection.md
+   - **For Clinical Systems**: Follow .gdpr-dsgvo-expert/references/clinical-data-protection.md
+   - **For Research Platforms**: Follow .gdpr-dsgvo-expert/references/research-data-protection.md
    - Cross-border health data transfer management
 
 3. **Healthcare Stakeholder Coordination**
@@ -276,14 +276,14 @@ Continuously improve privacy program through regulatory monitoring, best practic
 
 ## Resources
 
-### scripts/
+### .gdpr-dsgvo-expert/scripts/
 
 - `gdpr-compliance-checker.py`: Comprehensive GDPR compliance assessment and verification
 - `dpia-automation.py`: Data Protection Impact Assessment workflow automation
 - `data-subject-rights-tracker.py`: Individual rights request management and tracking
 - `privacy-audit-generator.py`: Automated privacy audit checklist and report generation
 
-### references/
+### .gdpr-dsgvo-expert/references/
 
 - `gdpr-implementation-guide.md`: Complete GDPR compliance implementation framework
 - `dsgvo-specific-requirements.md`: German DSGVO implementation and national requirements
@@ -291,7 +291,7 @@ Continuously improve privacy program through regulatory monitoring, best practic
 - `international-transfer-guide.md`: Chapter V international transfer compliance
 - `privacy-audit-methodology.md`: Comprehensive GDPR audit procedures and checklists
 
-### assets/
+### .gdpr-dsgvo-expert/assets/
 
 - `gdpr-templates/`: Privacy notice, consent, and data subject rights response templates
 - `dpia-tools/`: Data Protection Impact Assessment worksheets and frameworks

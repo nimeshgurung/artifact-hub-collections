@@ -1049,19 +1049,19 @@ Optional:
 
 ## Resources
 
-### references/
+### .marketing-demand-acquisition/references/
 
 - **hubspot-workflows.md** - Pre-built HubSpot workflow templates for lead scoring, nurture, assignment
 - **campaign-templates.md** - Ready-to-use campaign briefs for LinkedIn, Google, SEO
 - **international-playbooks.md** - Market-specific tactics for EU, US, Canada expansion
 - **attribution-guide.md** - Deep dive on multi-touch attribution setup and analysis
 
-### scripts/
+### .marketing-demand-acquisition/scripts/
 
 - **calculate_cac.py** - Calculate blended and channel-specific CAC
 - **experiment_calculator.py** - A/B test sample size and significance calculator
 
-### assets/
+### .marketing-demand-acquisition/assets/
 
 - **campaign-brief-template.docx** - Editable campaign planning document
 - **dashboard-template.xlsx** - Pre-configured performance dashboard

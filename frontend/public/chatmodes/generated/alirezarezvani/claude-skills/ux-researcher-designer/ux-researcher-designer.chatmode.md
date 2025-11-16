@@ -24,7 +24,7 @@ Comprehensive toolkit for user-centered research and experience design.
 
 Creates research-backed personas from user data and interviews.
 
-**Usage**: `python scripts/persona_generator.py [json]`
+**Usage**: `python .ux-researcher-designer/scripts/persona_generator.py [json]`
 
 **Features**:
 

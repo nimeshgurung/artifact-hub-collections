@@ -7,8 +7,14 @@
       "description": "Agile product ownership toolkit for Senior Product Owner including INVEST-compliant user story...",
       "category": "CI CD Pipeline",
       "difficulty": "introductory",
-      "tags": ["CI CD Pipeline"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "CI CD Pipeline"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -25,7 +31,7 @@
         "chatmode": "generated/alirezarezvani/claude-skills/agile-product-owner/agile-product-owner.chatmode.md"
       },
       "supportingFiles": [
-        "generated/alirezarezvani/claude-skills/agile-product-owner/scripts/user_story_generator.py"
+        "generated/alirezarezvani/claude-skills/.agile-product-owner/.agile-product-owner/scripts/user_story_generator.py"
       ],
       "slug": "generated/alirezarezvani/claude-skills/agile-product-owner"
     },
@@ -36,8 +42,14 @@
       "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit...",
       "category": "CI CD Pipeline",
       "difficulty": "introductory",
-      "tags": ["CI CD Pipeline"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "CI CD Pipeline"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Complete terms in LICENSE.txt",
@@ -62,8 +74,14 @@
       "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": ["AI Engineering"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "AI Engineering"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Complete terms in LICENSE.txt",
@@ -80,9 +98,9 @@
         "chatmode": "generated/anthropics/skills/artifacts-builder/artifacts-builder.chatmode.md"
       },
       "supportingFiles": [
-        "generated/anthropics/skills/artifacts-builder/scripts/bundle-artifact.sh",
-        "generated/anthropics/skills/artifacts-builder/scripts/init-artifact.sh",
-        "generated/anthropics/skills/artifacts-builder/scripts/shadcn-components.tar.gz"
+        "generated/anthropics/skills/.artifacts-builder/scripts/bundle-artifact.sh",
+        "generated/anthropics/skills/.artifacts-builder/scripts/init-artifact.sh",
+        "generated/anthropics/skills/.artifacts-builder/scripts/shadcn-components.tar.gz"
       ],
       "slug": "generated/anthropics/skills/artifacts-builder"
     },
@@ -93,8 +111,14 @@
       "description": "Use when creating or developing, before writing code or implementation plans - refines rough...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": ["AI Engineering"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "AI Engineering"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -119,8 +143,14 @@
       "description": "Executive leadership guidance for strategic decision-making, organizational development, and...",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": ["Product"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Product"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "MIT",
@@ -137,11 +167,11 @@
         "chatmode": "generated/alirezarezvani/claude-skills/ceo-advisor/ceo-advisor.chatmode.md"
       },
       "supportingFiles": [
-        "generated/alirezarezvani/claude-skills/ceo-advisor/references/board_governance_investor_relations.md",
-        "generated/alirezarezvani/claude-skills/ceo-advisor/references/executive_decision_framework.md",
-        "generated/alirezarezvani/claude-skills/ceo-advisor/references/leadership_organizational_culture.md",
-        "generated/alirezarezvani/claude-skills/ceo-advisor/scripts/financial_scenario_analyzer.py",
-        "generated/alirezarezvani/claude-skills/ceo-advisor/scripts/strategy_analyzer.py"
+        "generated/alirezarezvani/claude-skills/.ceo-advisor/references/board_governance_investor_relations.md",
+        "generated/alirezarezvani/claude-skills/.ceo-advisor/references/executive_decision_framework.md",
+        "generated/alirezarezvani/claude-skills/.ceo-advisor/references/leadership_organizational_culture.md",
+        "generated/alirezarezvani/claude-skills/.ceo-advisor/scripts/financial_scenario_analyzer.py",
+        "generated/alirezarezvani/claude-skills/.ceo-advisor/scripts/strategy_analyzer.py"
       ],
       "slug": "generated/alirezarezvani/claude-skills/ceo-advisor"
     },
@@ -152,8 +182,14 @@
       "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter...",
       "category": "Code Quality",
       "difficulty": "introductory",
-      "tags": ["Code Quality"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Code Quality"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Complete terms in LICENSE.txt",
@@ -178,8 +214,14 @@
       "description": "Create beautiful visual art in .png and .pdf documents using design philosophy.",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": ["Product"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Product"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Complete terms in LICENSE.txt",
@@ -204,8 +246,14 @@
       "description": "A set of resources to help me write all kinds of internal communications, using the formats that...",
       "category": "CI CD Pipeline",
       "difficulty": "introductory",
-      "tags": ["CI CD Pipeline"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "CI CD Pipeline"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Complete terms in LICENSE.txt",
@@ -222,10 +270,10 @@
         "chatmode": "generated/anthropics/skills/internal-comms/internal-comms.chatmode.md"
       },
       "supportingFiles": [
-        "generated/anthropics/skills/internal-comms/examples/3p-updates.md",
-        "generated/anthropics/skills/internal-comms/examples/company-newsletter.md",
-        "generated/anthropics/skills/internal-comms/examples/faq-answers.md",
-        "generated/anthropics/skills/internal-comms/examples/general-comms.md"
+        "generated/anthropics/skills/.internal-comms/examples/3p-updates.md",
+        "generated/anthropics/skills/.internal-comms/examples/company-newsletter.md",
+        "generated/anthropics/skills/.internal-comms/examples/faq-answers.md",
+        "generated/anthropics/skills/.internal-comms/examples/general-comms.md"
       ],
       "slug": "generated/anthropics/skills/internal-comms"
     },
@@ -236,8 +284,14 @@
       "description": "Use when starting any conversation - establishes mandatory workflows for finding and using...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": ["AI Engineering"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "AI Engineering"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -262,8 +316,14 @@
       "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback...",
       "category": "CI CD Pipeline",
       "difficulty": "introductory",
-      "tags": ["CI CD Pipeline"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "CI CD Pipeline"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -288,8 +348,14 @@
       "description": "Comprehensive code review skill for TypeScript, JavaScript, Python, Swift, Kotlin, Go.",
       "category": "Code Quality",
       "difficulty": "introductory",
-      "tags": ["Code Quality"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Code Quality"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -306,12 +372,12 @@
         "chatmode": "generated/alirezarezvani/claude-skills/code-reviewer/code-reviewer.chatmode.md"
       },
       "supportingFiles": [
-        "generated/alirezarezvani/claude-skills/code-reviewer/references/code_review_checklist.md",
-        "generated/alirezarezvani/claude-skills/code-reviewer/references/coding_standards.md",
-        "generated/alirezarezvani/claude-skills/code-reviewer/references/common_antipatterns.md",
-        "generated/alirezarezvani/claude-skills/code-reviewer/scripts/code_quality_checker.py",
-        "generated/alirezarezvani/claude-skills/code-reviewer/scripts/pr_analyzer.py",
-        "generated/alirezarezvani/claude-skills/code-reviewer/scripts/review_report_generator.py"
+        "generated/alirezarezvani/claude-skills/.code-reviewer/references/code_review_checklist.md",
+        "generated/alirezarezvani/claude-skills/.code-reviewer/references/coding_standards.md",
+        "generated/alirezarezvani/claude-skills/.code-reviewer/references/common_antipatterns.md",
+        "generated/alirezarezvani/claude-skills/.code-reviewer/scripts/code_quality_checker.py",
+        "generated/alirezarezvani/claude-skills/.code-reviewer/scripts/pr_analyzer.py",
+        "generated/alirezarezvani/claude-skills/.code-reviewer/scripts/review_report_generator.py"
       ],
       "slug": "generated/alirezarezvani/claude-skills/code-reviewer"
     },
@@ -322,8 +388,14 @@
       "description": "Use when tests have race conditions, timing dependencies, or inconsistent pass/fail behavior -...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": ["AI Engineering"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "AI Engineering"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -348,8 +420,14 @@
       "description": "Create SEO-optimized marketing content with consistent brand voice.",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": ["Product"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Product"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "MIT",
@@ -366,12 +444,12 @@
         "chatmode": "generated/alirezarezvani/claude-skills/content-creator/content-creator.chatmode.md"
       },
       "supportingFiles": [
-        "generated/alirezarezvani/claude-skills/content-creator/assets/content_calendar_template.md",
-        "generated/alirezarezvani/claude-skills/content-creator/references/brand_guidelines.md",
-        "generated/alirezarezvani/claude-skills/content-creator/references/content_frameworks.md",
-        "generated/alirezarezvani/claude-skills/content-creator/references/social_media_optimization.md",
-        "generated/alirezarezvani/claude-skills/content-creator/scripts/brand_voice_analyzer.py",
-        "generated/alirezarezvani/claude-skills/content-creator/scripts/seo_optimizer.py"
+        "generated/alirezarezvani/claude-skills/.content-creator/assets/content_calendar_template.md",
+        "generated/alirezarezvani/claude-skills/.content-creator/references/brand_guidelines.md",
+        "generated/alirezarezvani/claude-skills/.content-creator/references/content_frameworks.md",
+        "generated/alirezarezvani/claude-skills/.content-creator/references/social_media_optimization.md",
+        "generated/alirezarezvani/claude-skills/.content-creator/scripts/brand_voice_analyzer.py",
+        "generated/alirezarezvani/claude-skills/.content-creator/scripts/seo_optimizer.py"
       ],
       "slug": "generated/alirezarezvani/claude-skills/content-creator"
     },
@@ -382,8 +460,14 @@
       "description": "Technical leadership guidance for engineering teams, architecture decisions, and technology...",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": ["Product"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Product"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "MIT",
@@ -400,11 +484,11 @@
         "chatmode": "generated/alirezarezvani/claude-skills/cto-advisor/cto-advisor.chatmode.md"
       },
       "supportingFiles": [
-        "generated/alirezarezvani/claude-skills/cto-advisor/references/architecture_decision_records.md",
-        "generated/alirezarezvani/claude-skills/cto-advisor/references/engineering_metrics.md",
-        "generated/alirezarezvani/claude-skills/cto-advisor/references/technology_evaluation_framework.md",
-        "generated/alirezarezvani/claude-skills/cto-advisor/scripts/team_scaling_calculator.py",
-        "generated/alirezarezvani/claude-skills/cto-advisor/scripts/tech_debt_analyzer.py"
+        "generated/alirezarezvani/claude-skills/.cto-advisor/references/architecture_decision_records.md",
+        "generated/alirezarezvani/claude-skills/.cto-advisor/references/engineering_metrics.md",
+        "generated/alirezarezvani/claude-skills/.cto-advisor/references/technology_evaluation_framework.md",
+        "generated/alirezarezvani/claude-skills/.cto-advisor/scripts/team_scaling_calculator.py",
+        "generated/alirezarezvani/claude-skills/.cto-advisor/scripts/tech_debt_analyzer.py"
       ],
       "slug": "generated/alirezarezvani/claude-skills/cto-advisor"
     },
@@ -415,8 +499,14 @@
       "description": "Use when invalid data causes failures deep in execution, requiring validation at multiple system...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": ["AI Engineering"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "AI Engineering"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -441,8 +531,14 @@
       "description": "Use when facing 3+ independent failures that can be investigated without shared state or...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": ["AI Engineering"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "AI Engineering"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -467,8 +563,14 @@
       "description": "\"Comprehensive document creation, editing, and analysis with support for tracked changes,...",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": ["Product"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Product"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Proprietary. LICENSE.txt has complete terms",
@@ -485,16 +587,16 @@
         "chatmode": "generated/anthropics/skills/docx/docx.chatmode.md"
       },
       "supportingFiles": [
-        "generated/anthropics/skills/docx/docx-js.md",
-        "generated/anthropics/skills/docx/ooxml.md",
-        "generated/anthropics/skills/docx/scripts/__init__.py",
-        "generated/anthropics/skills/docx/scripts/document.py",
-        "generated/anthropics/skills/docx/scripts/templates/comments.xml",
-        "generated/anthropics/skills/docx/scripts/templates/commentsExtended.xml",
-        "generated/anthropics/skills/docx/scripts/templates/commentsExtensible.xml",
-        "generated/anthropics/skills/docx/scripts/templates/commentsIds.xml",
-        "generated/anthropics/skills/docx/scripts/templates/people.xml",
-        "generated/anthropics/skills/docx/scripts/utilities.py"
+        "generated/anthropics/skills/.docx/docx-js.md",
+        "generated/anthropics/skills/.docx/ooxml.md",
+        "generated/anthropics/skills/.docx/scripts/__init__.py",
+        "generated/anthropics/skills/.docx/scripts/document.py",
+        "generated/anthropics/skills/.docx/scripts/templates/comments.xml",
+        "generated/anthropics/skills/.docx/scripts/templates/commentsExtended.xml",
+        "generated/anthropics/skills/.docx/scripts/templates/commentsExtensible.xml",
+        "generated/anthropics/skills/.docx/scripts/templates/commentsIds.xml",
+        "generated/anthropics/skills/.docx/scripts/templates/people.xml",
+        "generated/anthropics/skills/.docx/scripts/utilities.py"
       ],
       "slug": "generated/anthropics/skills/docx"
     },
@@ -505,8 +607,14 @@
       "description": "Use when partner provides a complete implementation plan to execute in controlled batches with...",
       "category": "Code Quality",
       "difficulty": "introductory",
-      "tags": ["Code Quality"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Code Quality"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -531,8 +639,14 @@
       "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the...",
       "category": "Testing",
       "difficulty": "introductory",
-      "tags": ["Testing"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Testing"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -557,8 +671,14 @@
       "description": "Replace with description of the skill and when Claude should use it.",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": ["Product"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Product"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -583,8 +703,14 @@
       "description": "Multi-channel demand generation, paid media optimization, SEO strategy, and partnership programs...",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": ["Product"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Product"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "MIT",
@@ -601,7 +727,7 @@
         "chatmode": "generated/alirezarezvani/claude-skills/marketing-demand-acquisition/marketing-demand-acquisition.chatmode.md"
       },
       "supportingFiles": [
-        "generated/alirezarezvani/claude-skills/marketing-demand-acquisition/scripts/calculate_cac.py"
+        "generated/alirezarezvani/claude-skills/.marketing-demand-acquisition/scripts/calculate_cac.py"
       ],
       "slug": "generated/alirezarezvani/claude-skills/marketing-demand-acquisition"
     },
@@ -612,8 +738,14 @@
       "description": "Product marketing, positioning, GTM strategy, and competitive intelligence.",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": ["Product"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Product"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "MIT",
@@ -638,8 +770,14 @@
       "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": ["AI Engineering"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "AI Engineering"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Complete terms in LICENSE.txt",
@@ -656,13 +794,13 @@
         "chatmode": "generated/anthropics/skills/mcp-builder/mcp-builder.chatmode.md"
       },
       "supportingFiles": [
-        "generated/anthropics/skills/mcp-builder/reference/evaluation.md",
-        "generated/anthropics/skills/mcp-builder/reference/mcp_best_practices.md",
-        "generated/anthropics/skills/mcp-builder/reference/node_mcp_server.md",
-        "generated/anthropics/skills/mcp-builder/reference/python_mcp_server.md",
-        "generated/anthropics/skills/mcp-builder/scripts/connections.py",
-        "generated/anthropics/skills/mcp-builder/scripts/evaluation.py",
-        "generated/anthropics/skills/mcp-builder/scripts/requirements.txt"
+        "generated/anthropics/skills/.mcp-builder/reference/evaluation.md",
+        "generated/anthropics/skills/.mcp-builder/reference/mcp_best_practices.md",
+        "generated/anthropics/skills/.mcp-builder/reference/node_mcp_server.md",
+        "generated/anthropics/skills/.mcp-builder/reference/python_mcp_server.md",
+        "generated/anthropics/skills/.mcp-builder/scripts/connections.py",
+        "generated/anthropics/skills/.mcp-builder/scripts/evaluation.py",
+        "generated/anthropics/skills/.mcp-builder/scripts/requirements.txt"
       ],
       "slug": "generated/anthropics/skills/mcp-builder"
     },
@@ -673,8 +811,14 @@
       "description": "Comprehensive PDF manipulation toolkit for extracting text and tables, creating new PDFs,...",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": ["Product"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Product"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Proprietary. LICENSE.txt has complete terms",
@@ -691,16 +835,16 @@
         "chatmode": "generated/anthropics/skills/pdf/pdf.chatmode.md"
       },
       "supportingFiles": [
-        "generated/anthropics/skills/pdf/forms.md",
-        "generated/anthropics/skills/pdf/reference.md",
-        "generated/anthropics/skills/pdf/scripts/check_bounding_boxes.py",
-        "generated/anthropics/skills/pdf/scripts/check_bounding_boxes_test.py",
-        "generated/anthropics/skills/pdf/scripts/check_fillable_fields.py",
-        "generated/anthropics/skills/pdf/scripts/convert_pdf_to_images.py",
-        "generated/anthropics/skills/pdf/scripts/create_validation_image.py",
-        "generated/anthropics/skills/pdf/scripts/extract_form_field_info.py",
-        "generated/anthropics/skills/pdf/scripts/fill_fillable_fields.py",
-        "generated/anthropics/skills/pdf/scripts/fill_pdf_form_with_annotations.py"
+        "generated/anthropics/skills/.pdf/forms.md",
+        "generated/anthropics/skills/.pdf/reference.md",
+        "generated/anthropics/skills/.pdf/scripts/check_bounding_boxes.py",
+        "generated/anthropics/skills/.pdf/scripts/check_bounding_boxes_test.py",
+        "generated/anthropics/skills/.pdf/scripts/check_fillable_fields.py",
+        "generated/anthropics/skills/.pdf/scripts/convert_pdf_to_images.py",
+        "generated/anthropics/skills/.pdf/scripts/create_validation_image.py",
+        "generated/anthropics/skills/.pdf/scripts/extract_form_field_info.py",
+        "generated/anthropics/skills/.pdf/scripts/fill_fillable_fields.py",
+        "generated/anthropics/skills/.pdf/scripts/fill_pdf_form_with_annotations.py"
       ],
       "slug": "generated/anthropics/skills/pdf"
     },
@@ -711,8 +855,14 @@
       "description": "\"Presentation creation, editing, and analysis. When Claude needs to work with presentations...",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": ["Product"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Product"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Proprietary. LICENSE.txt has complete terms",
@@ -729,13 +879,13 @@
         "chatmode": "generated/anthropics/skills/pptx/pptx.chatmode.md"
       },
       "supportingFiles": [
-        "generated/anthropics/skills/pptx/html2pptx.md",
-        "generated/anthropics/skills/pptx/ooxml.md",
-        "generated/anthropics/skills/pptx/scripts/html2pptx.js",
-        "generated/anthropics/skills/pptx/scripts/inventory.py",
-        "generated/anthropics/skills/pptx/scripts/rearrange.py",
-        "generated/anthropics/skills/pptx/scripts/replace.py",
-        "generated/anthropics/skills/pptx/scripts/thumbnail.py"
+        "generated/anthropics/skills/.pptx/html2pptx.md",
+        "generated/anthropics/skills/.pptx/ooxml.md",
+        "generated/anthropics/skills/.pptx/scripts/html2pptx.js",
+        "generated/anthropics/skills/.pptx/scripts/inventory.py",
+        "generated/anthropics/skills/.pptx/scripts/rearrange.py",
+        "generated/anthropics/skills/.pptx/scripts/replace.py",
+        "generated/anthropics/skills/.pptx/scripts/thumbnail.py"
       ],
       "slug": "generated/anthropics/skills/pptx"
     },
@@ -746,8 +896,14 @@
       "description": "Comprehensive toolkit for product managers including RICE prioritization, customer interview...",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": ["Product"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Product"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -764,9 +920,9 @@
         "chatmode": "generated/alirezarezvani/claude-skills/product-manager-toolkit/product-manager-toolkit.chatmode.md"
       },
       "supportingFiles": [
-        "generated/alirezarezvani/claude-skills/product-manager-toolkit/references/prd_templates.md",
-        "generated/alirezarezvani/claude-skills/product-manager-toolkit/scripts/customer_interview_analyzer.py",
-        "generated/alirezarezvani/claude-skills/product-manager-toolkit/scripts/rice_prioritizer.py"
+        "generated/alirezarezvani/claude-skills/.product-manager-toolkit/references/prd_templates.md",
+        "generated/alirezarezvani/claude-skills/.product-manager-toolkit/scripts/customer_interview_analyzer.py",
+        "generated/alirezarezvani/claude-skills/.product-manager-toolkit/scripts/rice_prioritizer.py"
       ],
       "slug": "generated/alirezarezvani/claude-skills/product-manager-toolkit"
     },
@@ -777,8 +933,14 @@
       "description": "Strategic product leadership toolkit for Head of Product including OKR cascade generation, market...",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": ["Product"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Product"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -795,7 +957,7 @@
         "chatmode": "generated/alirezarezvani/claude-skills/product-strategist/product-strategist.chatmode.md"
       },
       "supportingFiles": [
-        "generated/alirezarezvani/claude-skills/product-strategist/scripts/okr_cascade_generator.py"
+        "generated/alirezarezvani/claude-skills/.product-strategist/scripts/okr_cascade_generator.py"
       ],
       "slug": "generated/alirezarezvani/claude-skills/product-strategist"
     },
@@ -806,8 +968,14 @@
       "description": "Use when completing tasks, implementing major features, or before merging to verify work meets...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": ["AI Engineering"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "AI Engineering"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -823,7 +991,9 @@
         "metadata": "generated/obra/superpowers/requesting-code-review/metadata.json",
         "chatmode": "generated/obra/superpowers/requesting-code-review/requesting-code-review.chatmode.md"
       },
-      "supportingFiles": ["generated/obra/superpowers/requesting-code-review/code-reviewer.md"],
+      "supportingFiles": [
+        "generated/obra/superpowers/.requesting-code-review/code-reviewer.md"
+      ],
       "slug": "generated/obra/superpowers/requesting-code-review"
     },
     {
@@ -833,8 +1003,14 @@
       "description": "\"Comprehensive spreadsheet creation, editing, and analysis with support for formulas, formatting,...",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": ["Product"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Product"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Proprietary. LICENSE.txt has complete terms",
@@ -859,8 +1035,14 @@
       "description": "Use when errors occur deep in execution and you need to trace back to find the original trigger -...",
       "category": "CI CD Pipeline",
       "difficulty": "introductory",
-      "tags": ["CI CD Pipeline"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "CI CD Pipeline"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -885,8 +1067,14 @@
       "description": "Comprehensive software architecture skill for designing scalable, maintainable systems using...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": ["AI Engineering"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "AI Engineering"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -903,12 +1091,12 @@
         "chatmode": "generated/alirezarezvani/claude-skills/senior-architect/senior-architect.chatmode.md"
       },
       "supportingFiles": [
-        "generated/alirezarezvani/claude-skills/senior-architect/references/architecture_patterns.md",
-        "generated/alirezarezvani/claude-skills/senior-architect/references/system_design_workflows.md",
-        "generated/alirezarezvani/claude-skills/senior-architect/references/tech_decision_guide.md",
-        "generated/alirezarezvani/claude-skills/senior-architect/scripts/architecture_diagram_generator.py",
-        "generated/alirezarezvani/claude-skills/senior-architect/scripts/dependency_analyzer.py",
-        "generated/alirezarezvani/claude-skills/senior-architect/scripts/project_architect.py"
+        "generated/alirezarezvani/claude-skills/.senior-architect/references/architecture_patterns.md",
+        "generated/alirezarezvani/claude-skills/.senior-architect/references/system_design_workflows.md",
+        "generated/alirezarezvani/claude-skills/.senior-architect/references/tech_decision_guide.md",
+        "generated/alirezarezvani/claude-skills/.senior-architect/scripts/architecture_diagram_generator.py",
+        "generated/alirezarezvani/claude-skills/.senior-architect/scripts/dependency_analyzer.py",
+        "generated/alirezarezvani/claude-skills/.senior-architect/scripts/project_architect.py"
       ],
       "slug": "generated/alirezarezvani/claude-skills/senior-architect"
     },
@@ -919,8 +1107,14 @@
       "description": "Comprehensive backend development skill for building scalable backend systems using NodeJS,...",
       "category": "Code Quality",
       "difficulty": "introductory",
-      "tags": ["Code Quality"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Code Quality"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -937,12 +1131,12 @@
         "chatmode": "generated/alirezarezvani/claude-skills/senior-backend/senior-backend.chatmode.md"
       },
       "supportingFiles": [
-        "generated/alirezarezvani/claude-skills/senior-backend/references/api_design_patterns.md",
-        "generated/alirezarezvani/claude-skills/senior-backend/references/backend_security_practices.md",
-        "generated/alirezarezvani/claude-skills/senior-backend/references/database_optimization_guide.md",
-        "generated/alirezarezvani/claude-skills/senior-backend/scripts/api_load_tester.py",
-        "generated/alirezarezvani/claude-skills/senior-backend/scripts/api_scaffolder.py",
-        "generated/alirezarezvani/claude-skills/senior-backend/scripts/database_migration_tool.py"
+        "generated/alirezarezvani/claude-skills/.senior-backend/references/api_design_patterns.md",
+        "generated/alirezarezvani/claude-skills/.senior-backend/references/backend_security_practices.md",
+        "generated/alirezarezvani/claude-skills/.senior-backend/references/database_optimization_guide.md",
+        "generated/alirezarezvani/claude-skills/.senior-backend/scripts/api_load_tester.py",
+        "generated/alirezarezvani/claude-skills/.senior-backend/scripts/api_scaffolder.py",
+        "generated/alirezarezvani/claude-skills/.senior-backend/scripts/database_migration_tool.py"
       ],
       "slug": "generated/alirezarezvani/claude-skills/senior-backend"
     },
@@ -953,8 +1147,14 @@
       "description": "Senior CAPA Officer specialist for managing Corrective and Preventive Actions within Quality...",
       "category": "CI CD Pipeline",
       "difficulty": "introductory",
-      "tags": ["CI CD Pipeline"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "CI CD Pipeline"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -979,8 +1179,14 @@
       "description": "World-class computer vision skill for image/video processing, object detection, segmentation, and...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": ["AI Engineering"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "AI Engineering"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -997,12 +1203,12 @@
         "chatmode": "generated/alirezarezvani/claude-skills/senior-computer-vision/senior-computer-vision.chatmode.md"
       },
       "supportingFiles": [
-        "generated/alirezarezvani/claude-skills/senior-computer-vision/references/computer_vision_architectures.md",
-        "generated/alirezarezvani/claude-skills/senior-computer-vision/references/object_detection_optimization.md",
-        "generated/alirezarezvani/claude-skills/senior-computer-vision/references/production_vision_systems.md",
-        "generated/alirezarezvani/claude-skills/senior-computer-vision/scripts/dataset_pipeline_builder.py",
-        "generated/alirezarezvani/claude-skills/senior-computer-vision/scripts/inference_optimizer.py",
-        "generated/alirezarezvani/claude-skills/senior-computer-vision/scripts/vision_model_trainer.py"
+        "generated/alirezarezvani/claude-skills/.senior-computer-vision/references/computer_vision_architectures.md",
+        "generated/alirezarezvani/claude-skills/.senior-computer-vision/references/object_detection_optimization.md",
+        "generated/alirezarezvani/claude-skills/.senior-computer-vision/references/production_vision_systems.md",
+        "generated/alirezarezvani/claude-skills/.senior-computer-vision/scripts/dataset_pipeline_builder.py",
+        "generated/alirezarezvani/claude-skills/.senior-computer-vision/scripts/inference_optimizer.py",
+        "generated/alirezarezvani/claude-skills/.senior-computer-vision/scripts/vision_model_trainer.py"
       ],
       "slug": "generated/alirezarezvani/claude-skills/senior-computer-vision"
     },
@@ -1013,8 +1219,14 @@
       "description": "World-class data engineering skill for building scalable data pipelines, ETL/ELT systems, and...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": ["AI Engineering"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "AI Engineering"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1031,12 +1243,12 @@
         "chatmode": "generated/alirezarezvani/claude-skills/senior-data-engineer/senior-data-engineer.chatmode.md"
       },
       "supportingFiles": [
-        "generated/alirezarezvani/claude-skills/senior-data-engineer/references/data_modeling_patterns.md",
-        "generated/alirezarezvani/claude-skills/senior-data-engineer/references/data_pipeline_architecture.md",
-        "generated/alirezarezvani/claude-skills/senior-data-engineer/references/dataops_best_practices.md",
-        "generated/alirezarezvani/claude-skills/senior-data-engineer/scripts/data_quality_validator.py",
-        "generated/alirezarezvani/claude-skills/senior-data-engineer/scripts/etl_performance_optimizer.py",
-        "generated/alirezarezvani/claude-skills/senior-data-engineer/scripts/pipeline_orchestrator.py"
+        "generated/alirezarezvani/claude-skills/.senior-data-engineer/references/data_modeling_patterns.md",
+        "generated/alirezarezvani/claude-skills/.senior-data-engineer/references/data_pipeline_architecture.md",
+        "generated/alirezarezvani/claude-skills/.senior-data-engineer/references/dataops_best_practices.md",
+        "generated/alirezarezvani/claude-skills/.senior-data-engineer/scripts/data_quality_validator.py",
+        "generated/alirezarezvani/claude-skills/.senior-data-engineer/scripts/etl_performance_optimizer.py",
+        "generated/alirezarezvani/claude-skills/.senior-data-engineer/scripts/pipeline_orchestrator.py"
       ],
       "slug": "generated/alirezarezvani/claude-skills/senior-data-engineer"
     },
@@ -1047,8 +1259,14 @@
       "description": "World-class data science skill for statistical modeling, experimentation, causal inference, and...",
       "category": "Testing",
       "difficulty": "introductory",
-      "tags": ["Testing"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Testing"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1065,12 +1283,12 @@
         "chatmode": "generated/alirezarezvani/claude-skills/senior-data-scientist/senior-data-scientist.chatmode.md"
       },
       "supportingFiles": [
-        "generated/alirezarezvani/claude-skills/senior-data-scientist/references/experiment_design_frameworks.md",
-        "generated/alirezarezvani/claude-skills/senior-data-scientist/references/feature_engineering_patterns.md",
-        "generated/alirezarezvani/claude-skills/senior-data-scientist/references/statistical_methods_advanced.md",
-        "generated/alirezarezvani/claude-skills/senior-data-scientist/scripts/experiment_designer.py",
-        "generated/alirezarezvani/claude-skills/senior-data-scientist/scripts/feature_engineering_pipeline.py",
-        "generated/alirezarezvani/claude-skills/senior-data-scientist/scripts/model_evaluation_suite.py"
+        "generated/alirezarezvani/claude-skills/.senior-data-scientist/references/experiment_design_frameworks.md",
+        "generated/alirezarezvani/claude-skills/.senior-data-scientist/references/feature_engineering_patterns.md",
+        "generated/alirezarezvani/claude-skills/.senior-data-scientist/references/statistical_methods_advanced.md",
+        "generated/alirezarezvani/claude-skills/.senior-data-scientist/scripts/experiment_designer.py",
+        "generated/alirezarezvani/claude-skills/.senior-data-scientist/scripts/feature_engineering_pipeline.py",
+        "generated/alirezarezvani/claude-skills/.senior-data-scientist/scripts/model_evaluation_suite.py"
       ],
       "slug": "generated/alirezarezvani/claude-skills/senior-data-scientist"
     },
@@ -1081,8 +1299,14 @@
       "description": "Comprehensive DevOps skill for CI/CD, infrastructure automation, containerization, and cloud...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": ["AI Engineering"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "AI Engineering"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1099,12 +1323,12 @@
         "chatmode": "generated/alirezarezvani/claude-skills/senior-devops/senior-devops.chatmode.md"
       },
       "supportingFiles": [
-        "generated/alirezarezvani/claude-skills/senior-devops/references/cicd_pipeline_guide.md",
-        "generated/alirezarezvani/claude-skills/senior-devops/references/deployment_strategies.md",
-        "generated/alirezarezvani/claude-skills/senior-devops/references/infrastructure_as_code.md",
-        "generated/alirezarezvani/claude-skills/senior-devops/scripts/deployment_manager.py",
-        "generated/alirezarezvani/claude-skills/senior-devops/scripts/pipeline_generator.py",
-        "generated/alirezarezvani/claude-skills/senior-devops/scripts/terraform_scaffolder.py"
+        "generated/alirezarezvani/claude-skills/.senior-devops/references/cicd_pipeline_guide.md",
+        "generated/alirezarezvani/claude-skills/.senior-devops/references/deployment_strategies.md",
+        "generated/alirezarezvani/claude-skills/.senior-devops/references/infrastructure_as_code.md",
+        "generated/alirezarezvani/claude-skills/.senior-devops/scripts/deployment_manager.py",
+        "generated/alirezarezvani/claude-skills/.senior-devops/scripts/pipeline_generator.py",
+        "generated/alirezarezvani/claude-skills/.senior-devops/scripts/terraform_scaffolder.py"
       ],
       "slug": "generated/alirezarezvani/claude-skills/senior-devops"
     },
@@ -1115,8 +1339,14 @@
       "description": "Senior FDA consultant and specialist for medical device companies including HIPAA compliance and...",
       "category": "CI CD Pipeline",
       "difficulty": "introductory",
-      "tags": ["CI CD Pipeline"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "CI CD Pipeline"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1141,8 +1371,14 @@
       "description": "Comprehensive frontend development skill for building modern, performant web applications using...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": ["AI Engineering"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "AI Engineering"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1159,12 +1395,12 @@
         "chatmode": "generated/alirezarezvani/claude-skills/senior-frontend/senior-frontend.chatmode.md"
       },
       "supportingFiles": [
-        "generated/alirezarezvani/claude-skills/senior-frontend/references/frontend_best_practices.md",
-        "generated/alirezarezvani/claude-skills/senior-frontend/references/nextjs_optimization_guide.md",
-        "generated/alirezarezvani/claude-skills/senior-frontend/references/react_patterns.md",
-        "generated/alirezarezvani/claude-skills/senior-frontend/scripts/bundle_analyzer.py",
-        "generated/alirezarezvani/claude-skills/senior-frontend/scripts/component_generator.py",
-        "generated/alirezarezvani/claude-skills/senior-frontend/scripts/frontend_scaffolder.py"
+        "generated/alirezarezvani/claude-skills/.senior-frontend/references/frontend_best_practices.md",
+        "generated/alirezarezvani/claude-skills/.senior-frontend/references/nextjs_optimization_guide.md",
+        "generated/alirezarezvani/claude-skills/.senior-frontend/references/react_patterns.md",
+        "generated/alirezarezvani/claude-skills/.senior-frontend/scripts/bundle_analyzer.py",
+        "generated/alirezarezvani/claude-skills/.senior-frontend/scripts/component_generator.py",
+        "generated/alirezarezvani/claude-skills/.senior-frontend/scripts/frontend_scaffolder.py"
       ],
       "slug": "generated/alirezarezvani/claude-skills/senior-frontend"
     },
@@ -1175,8 +1411,14 @@
       "description": "Comprehensive fullstack development skill for building complete web applications with React,...",
       "category": "Code Quality",
       "difficulty": "introductory",
-      "tags": ["Code Quality"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Code Quality"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1193,12 +1435,12 @@
         "chatmode": "generated/alirezarezvani/claude-skills/senior-fullstack/senior-fullstack.chatmode.md"
       },
       "supportingFiles": [
-        "generated/alirezarezvani/claude-skills/senior-fullstack/references/architecture_patterns.md",
-        "generated/alirezarezvani/claude-skills/senior-fullstack/references/development_workflows.md",
-        "generated/alirezarezvani/claude-skills/senior-fullstack/references/tech_stack_guide.md",
-        "generated/alirezarezvani/claude-skills/senior-fullstack/scripts/code_quality_analyzer.py",
-        "generated/alirezarezvani/claude-skills/senior-fullstack/scripts/fullstack_scaffolder.py",
-        "generated/alirezarezvani/claude-skills/senior-fullstack/scripts/project_scaffolder.py"
+        "generated/alirezarezvani/claude-skills/.senior-fullstack/references/architecture_patterns.md",
+        "generated/alirezarezvani/claude-skills/.senior-fullstack/references/development_workflows.md",
+        "generated/alirezarezvani/claude-skills/.senior-fullstack/references/tech_stack_guide.md",
+        "generated/alirezarezvani/claude-skills/.senior-fullstack/scripts/code_quality_analyzer.py",
+        "generated/alirezarezvani/claude-skills/.senior-fullstack/scripts/fullstack_scaffolder.py",
+        "generated/alirezarezvani/claude-skills/.senior-fullstack/scripts/project_scaffolder.py"
       ],
       "slug": "generated/alirezarezvani/claude-skills/senior-fullstack"
     },
@@ -1209,8 +1451,14 @@
       "description": "Senior GDPR/DSGVO expert and internal/external auditor for data protection compliance.",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": ["Product"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Product"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1235,8 +1483,14 @@
       "description": "Senior Information Security Manager specializing in ISO 27001 and ISO 27002 implementation for...",
       "category": "CI CD Pipeline",
       "difficulty": "introductory",
-      "tags": ["CI CD Pipeline"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "CI CD Pipeline"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1261,8 +1515,14 @@
       "description": "Senior ISMS Audit Expert for internal and external information security management system...",
       "category": "Testing",
       "difficulty": "introductory",
-      "tags": ["Testing"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Testing"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1287,8 +1547,14 @@
       "description": "EU MDR 2017/745 regulation specialist and consultant for medical device requirement management.",
       "category": "CI CD Pipeline",
       "difficulty": "introductory",
-      "tags": ["CI CD Pipeline"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "CI CD Pipeline"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1313,8 +1579,14 @@
       "description": "World-class ML engineering skill for productionizing ML models, MLOps, and building scalable ML...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": ["AI Engineering"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "AI Engineering"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1331,12 +1603,12 @@
         "chatmode": "generated/alirezarezvani/claude-skills/senior-ml-engineer/senior-ml-engineer.chatmode.md"
       },
       "supportingFiles": [
-        "generated/alirezarezvani/claude-skills/senior-ml-engineer/references/llm_integration_guide.md",
-        "generated/alirezarezvani/claude-skills/senior-ml-engineer/references/mlops_production_patterns.md",
-        "generated/alirezarezvani/claude-skills/senior-ml-engineer/references/rag_system_architecture.md",
-        "generated/alirezarezvani/claude-skills/senior-ml-engineer/scripts/ml_monitoring_suite.py",
-        "generated/alirezarezvani/claude-skills/senior-ml-engineer/scripts/model_deployment_pipeline.py",
-        "generated/alirezarezvani/claude-skills/senior-ml-engineer/scripts/rag_system_builder.py"
+        "generated/alirezarezvani/claude-skills/.senior-ml-engineer/references/llm_integration_guide.md",
+        "generated/alirezarezvani/claude-skills/.senior-ml-engineer/references/mlops_production_patterns.md",
+        "generated/alirezarezvani/claude-skills/.senior-ml-engineer/references/rag_system_architecture.md",
+        "generated/alirezarezvani/claude-skills/.senior-ml-engineer/scripts/ml_monitoring_suite.py",
+        "generated/alirezarezvani/claude-skills/.senior-ml-engineer/scripts/model_deployment_pipeline.py",
+        "generated/alirezarezvani/claude-skills/.senior-ml-engineer/scripts/rag_system_builder.py"
       ],
       "slug": "generated/alirezarezvani/claude-skills/senior-ml-engineer"
     },
@@ -1347,8 +1619,14 @@
       "description": "World-class prompt engineering skill for LLM optimization, prompt patterns, structured outputs,...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": ["AI Engineering"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "AI Engineering"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1365,12 +1643,12 @@
         "chatmode": "generated/alirezarezvani/claude-skills/senior-prompt-engineer/senior-prompt-engineer.chatmode.md"
       },
       "supportingFiles": [
-        "generated/alirezarezvani/claude-skills/senior-prompt-engineer/references/agentic_system_design.md",
-        "generated/alirezarezvani/claude-skills/senior-prompt-engineer/references/llm_evaluation_frameworks.md",
-        "generated/alirezarezvani/claude-skills/senior-prompt-engineer/references/prompt_engineering_patterns.md",
-        "generated/alirezarezvani/claude-skills/senior-prompt-engineer/scripts/agent_orchestrator.py",
-        "generated/alirezarezvani/claude-skills/senior-prompt-engineer/scripts/prompt_optimizer.py",
-        "generated/alirezarezvani/claude-skills/senior-prompt-engineer/scripts/rag_evaluator.py"
+        "generated/alirezarezvani/claude-skills/.senior-prompt-engineer/references/agentic_system_design.md",
+        "generated/alirezarezvani/claude-skills/.senior-prompt-engineer/references/llm_evaluation_frameworks.md",
+        "generated/alirezarezvani/claude-skills/.senior-prompt-engineer/references/prompt_engineering_patterns.md",
+        "generated/alirezarezvani/claude-skills/.senior-prompt-engineer/scripts/agent_orchestrator.py",
+        "generated/alirezarezvani/claude-skills/.senior-prompt-engineer/scripts/prompt_optimizer.py",
+        "generated/alirezarezvani/claude-skills/.senior-prompt-engineer/scripts/rag_evaluator.py"
       ],
       "slug": "generated/alirezarezvani/claude-skills/senior-prompt-engineer"
     },
@@ -1381,8 +1659,14 @@
       "description": "Comprehensive QA and testing skill for quality assurance, test automation, and testing strategies...",
       "category": "Testing",
       "difficulty": "introductory",
-      "tags": ["Testing"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Testing"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1399,12 +1683,12 @@
         "chatmode": "generated/alirezarezvani/claude-skills/senior-qa/senior-qa.chatmode.md"
       },
       "supportingFiles": [
-        "generated/alirezarezvani/claude-skills/senior-qa/references/qa_best_practices.md",
-        "generated/alirezarezvani/claude-skills/senior-qa/references/test_automation_patterns.md",
-        "generated/alirezarezvani/claude-skills/senior-qa/references/testing_strategies.md",
-        "generated/alirezarezvani/claude-skills/senior-qa/scripts/coverage_analyzer.py",
-        "generated/alirezarezvani/claude-skills/senior-qa/scripts/e2e_test_scaffolder.py",
-        "generated/alirezarezvani/claude-skills/senior-qa/scripts/test_suite_generator.py"
+        "generated/alirezarezvani/claude-skills/.senior-qa/references/qa_best_practices.md",
+        "generated/alirezarezvani/claude-skills/.senior-qa/references/test_automation_patterns.md",
+        "generated/alirezarezvani/claude-skills/.senior-qa/references/testing_strategies.md",
+        "generated/alirezarezvani/claude-skills/.senior-qa/scripts/coverage_analyzer.py",
+        "generated/alirezarezvani/claude-skills/.senior-qa/scripts/e2e_test_scaffolder.py",
+        "generated/alirezarezvani/claude-skills/.senior-qa/scripts/test_suite_generator.py"
       ],
       "slug": "generated/alirezarezvani/claude-skills/senior-qa"
     },
@@ -1415,8 +1699,14 @@
       "description": "Senior QMS Audit Expert for internal and external quality management system auditing.",
       "category": "Code Quality",
       "difficulty": "introductory",
-      "tags": ["Code Quality"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Code Quality"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1441,8 +1731,14 @@
       "description": "Senior Quality Documentation Manager for comprehensive documentation control and regulatory...",
       "category": "Code Quality",
       "difficulty": "introductory",
-      "tags": ["Code Quality"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Code Quality"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1467,8 +1763,14 @@
       "description": "ISO 13485 Quality Management System specialist for medical device companies.",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": ["AI Engineering"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "AI Engineering"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1493,8 +1795,14 @@
       "description": "Senior Quality Manager Responsible Person (QMR) for HealthTech and MedTech companies.",
       "category": "Code Quality",
       "difficulty": "introductory",
-      "tags": ["Code Quality"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Code Quality"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1519,8 +1827,14 @@
       "description": "Senior Regulatory Affairs Manager expertise for HealthTech and MedTech companies.",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": ["AI Engineering"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "AI Engineering"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1537,9 +1851,9 @@
         "chatmode": "generated/alirezarezvani/claude-skills/regulatory-affairs-head/regulatory-affairs-head.chatmode.md"
       },
       "supportingFiles": [
-        "generated/alirezarezvani/claude-skills/regulatory-affairs-head/references/eu-mdr-submission-guide.md",
-        "generated/alirezarezvani/claude-skills/regulatory-affairs-head/references/fda-submission-guide.md",
-        "generated/alirezarezvani/claude-skills/regulatory-affairs-head/scripts/regulatory_tracker.py"
+        "generated/alirezarezvani/claude-skills/.regulatory-affairs-head/references/eu-mdr-submission-guide.md",
+        "generated/alirezarezvani/claude-skills/.regulatory-affairs-head/references/fda-submission-guide.md",
+        "generated/alirezarezvani/claude-skills/.regulatory-affairs-head/scripts/regulatory_tracker.py"
       ],
       "slug": "generated/alirezarezvani/claude-skills/regulatory-affairs-head"
     },
@@ -1550,8 +1864,14 @@
       "description": "Senior Risk Management specialist for medical device companies implementing ISO 14971 risk...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": ["AI Engineering"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "AI Engineering"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1576,8 +1896,14 @@
       "description": "Comprehensive SecOps skill for application security, vulnerability management, compliance, and...",
       "category": "Code Quality",
       "difficulty": "introductory",
-      "tags": ["Code Quality"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Code Quality"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1594,12 +1920,12 @@
         "chatmode": "generated/alirezarezvani/claude-skills/senior-secops/senior-secops.chatmode.md"
       },
       "supportingFiles": [
-        "generated/alirezarezvani/claude-skills/senior-secops/references/compliance_requirements.md",
-        "generated/alirezarezvani/claude-skills/senior-secops/references/security_standards.md",
-        "generated/alirezarezvani/claude-skills/senior-secops/references/vulnerability_management_guide.md",
-        "generated/alirezarezvani/claude-skills/senior-secops/scripts/compliance_checker.py",
-        "generated/alirezarezvani/claude-skills/senior-secops/scripts/security_scanner.py",
-        "generated/alirezarezvani/claude-skills/senior-secops/scripts/vulnerability_assessor.py"
+        "generated/alirezarezvani/claude-skills/.senior-secops/references/compliance_requirements.md",
+        "generated/alirezarezvani/claude-skills/.senior-secops/references/security_standards.md",
+        "generated/alirezarezvani/claude-skills/.senior-secops/references/vulnerability_management_guide.md",
+        "generated/alirezarezvani/claude-skills/.senior-secops/scripts/compliance_checker.py",
+        "generated/alirezarezvani/claude-skills/.senior-secops/scripts/security_scanner.py",
+        "generated/alirezarezvani/claude-skills/.senior-secops/scripts/vulnerability_assessor.py"
       ],
       "slug": "generated/alirezarezvani/claude-skills/senior-secops"
     },
@@ -1610,8 +1936,14 @@
       "description": "Comprehensive security engineering skill for application security, penetration testing, security...",
       "category": "Testing",
       "difficulty": "introductory",
-      "tags": ["Testing"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Testing"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1628,12 +1960,12 @@
         "chatmode": "generated/alirezarezvani/claude-skills/senior-security/senior-security.chatmode.md"
       },
       "supportingFiles": [
-        "generated/alirezarezvani/claude-skills/senior-security/references/cryptography_implementation.md",
-        "generated/alirezarezvani/claude-skills/senior-security/references/penetration_testing_guide.md",
-        "generated/alirezarezvani/claude-skills/senior-security/references/security_architecture_patterns.md",
-        "generated/alirezarezvani/claude-skills/senior-security/scripts/pentest_automator.py",
-        "generated/alirezarezvani/claude-skills/senior-security/scripts/security_auditor.py",
-        "generated/alirezarezvani/claude-skills/senior-security/scripts/threat_modeler.py"
+        "generated/alirezarezvani/claude-skills/.senior-security/references/cryptography_implementation.md",
+        "generated/alirezarezvani/claude-skills/.senior-security/references/penetration_testing_guide.md",
+        "generated/alirezarezvani/claude-skills/.senior-security/references/security_architecture_patterns.md",
+        "generated/alirezarezvani/claude-skills/.senior-security/scripts/pentest_automator.py",
+        "generated/alirezarezvani/claude-skills/.senior-security/scripts/security_auditor.py",
+        "generated/alirezarezvani/claude-skills/.senior-security/scripts/threat_modeler.py"
       ],
       "slug": "generated/alirezarezvani/claude-skills/senior-security"
     },
@@ -1644,8 +1976,14 @@
       "description": "Use when you've developed a broadly useful skill and want to contribute it upstream via pull...",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": ["Product"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Product"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1670,8 +2008,14 @@
       "description": "Guide for creating effective skills. This skill should be used when users want to create a new...",
       "category": "CI CD Pipeline",
       "difficulty": "introductory",
-      "tags": ["CI CD Pipeline"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "CI CD Pipeline"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Complete terms in LICENSE.txt",
@@ -1688,8 +2032,8 @@
         "chatmode": "generated/anthropics/skills/skill-creator/skill-creator.chatmode.md"
       },
       "supportingFiles": [
-        "generated/anthropics/skills/skill-creator/scripts/package_skill.py",
-        "generated/anthropics/skills/skill-creator/scripts/quick_validate.py"
+        "generated/anthropics/skills/.skill-creator/scripts/package_skill.py",
+        "generated/anthropics/skills/.skill-creator/scripts/quick_validate.py"
       ],
       "slug": "generated/anthropics/skills/skill-creator"
     },
@@ -1700,8 +2044,14 @@
       "description": "Toolkit for creating animated GIFs optimized for Slack, with validators for size constraints and...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": ["AI Engineering"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "AI Engineering"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Complete terms in LICENSE.txt",
@@ -1717,7 +2067,9 @@
         "metadata": "generated/anthropics/skills/slack-gif-creator/metadata.json",
         "chatmode": "generated/anthropics/skills/slack-gif-creator/slack-gif-creator.chatmode.md"
       },
-      "supportingFiles": ["generated/anthropics/skills/slack-gif-creator/requirements.txt"],
+      "supportingFiles": [
+        "generated/anthropics/skills/.slack-gif-creator/requirements.txt"
+      ],
       "slug": "generated/anthropics/skills/slack-gif-creator"
     },
     {
@@ -1727,8 +2079,14 @@
       "description": "Use when executing implementation plans with independent tasks in the current session -...",
       "category": "Code Quality",
       "difficulty": "introductory",
-      "tags": ["Code Quality"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Code Quality"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1753,8 +2111,14 @@
       "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes -...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": ["AI Engineering"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "AI Engineering"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1771,11 +2135,11 @@
         "chatmode": "generated/obra/superpowers/systematic-debugging/systematic-debugging.chatmode.md"
       },
       "supportingFiles": [
-        "generated/obra/superpowers/systematic-debugging/CREATION-LOG.md",
-        "generated/obra/superpowers/systematic-debugging/test-academic.md",
-        "generated/obra/superpowers/systematic-debugging/test-pressure-1.md",
-        "generated/obra/superpowers/systematic-debugging/test-pressure-2.md",
-        "generated/obra/superpowers/systematic-debugging/test-pressure-3.md"
+        "generated/obra/superpowers/.systematic-debugging/CREATION-LOG.md",
+        "generated/obra/superpowers/.systematic-debugging/test-academic.md",
+        "generated/obra/superpowers/.systematic-debugging/test-pressure-1.md",
+        "generated/obra/superpowers/.systematic-debugging/test-pressure-2.md",
+        "generated/obra/superpowers/.systematic-debugging/test-pressure-3.md"
       ],
       "slug": "generated/obra/superpowers/systematic-debugging"
     },
@@ -1786,8 +2150,14 @@
       "description": "Use when implementing any feature or bugfix, before writing implementation code - write the test...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": ["AI Engineering"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "AI Engineering"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1812,8 +2182,14 @@
       "description": "Use when writing or changing tests, adding mocks, or tempted to add test-only methods to...",
       "category": "Testing",
       "difficulty": "introductory",
-      "tags": ["Testing"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Testing"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1838,8 +2214,14 @@
       "description": "Use when creating or editing skills, before deployment, to verify they work under pressure and...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": ["AI Engineering"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "AI Engineering"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1856,7 +2238,7 @@
         "chatmode": "generated/obra/superpowers/testing-skills-with-subagents/testing-skills-with-subagents.chatmode.md"
       },
       "supportingFiles": [
-        "generated/obra/superpowers/testing-skills-with-subagents/examples/CLAUDE_MD_TESTING.md"
+        "generated/obra/superpowers/.testing-skills-with-subagents/examples/CLAUDE_MD_TESTING.md"
       ],
       "slug": "generated/obra/superpowers/testing-skills-with-subagents"
     },
@@ -1867,8 +2249,14 @@
       "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": ["AI Engineering"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "AI Engineering"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Complete terms in LICENSE.txt",
@@ -1893,8 +2281,14 @@
       "description": "UI design system toolkit for Senior UI Designer including design token generation, component...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": ["AI Engineering"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "AI Engineering"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1911,7 +2305,7 @@
         "chatmode": "generated/alirezarezvani/claude-skills/ui-design-system/ui-design-system.chatmode.md"
       },
       "supportingFiles": [
-        "generated/alirezarezvani/claude-skills/ui-design-system/scripts/design_token_generator.py"
+        "generated/alirezarezvani/claude-skills/.ui-design-system/scripts/design_token_generator.py"
       ],
       "slug": "generated/alirezarezvani/claude-skills/ui-design-system"
     },
@@ -1922,8 +2316,14 @@
       "description": "Use when starting feature work that needs isolation from current workspace or before executing...",
       "category": "Product",
       "difficulty": "introductory",
-      "tags": ["Product"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Product"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1948,8 +2348,14 @@
       "description": "UX research and design toolkit for Senior UX Designer/Researcher including data-driven persona...",
       "category": "Testing",
       "difficulty": "introductory",
-      "tags": ["Testing"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Testing"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -1966,7 +2372,7 @@
         "chatmode": "generated/alirezarezvani/claude-skills/ux-researcher-designer/ux-researcher-designer.chatmode.md"
       },
       "supportingFiles": [
-        "generated/alirezarezvani/claude-skills/ux-researcher-designer/scripts/persona_generator.py"
+        "generated/alirezarezvani/claude-skills/.ux-researcher-designer/scripts/persona_generator.py"
       ],
       "slug": "generated/alirezarezvani/claude-skills/ux-researcher-designer"
     },
@@ -1977,8 +2383,14 @@
       "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs -...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": ["AI Engineering"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "AI Engineering"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -2003,8 +2415,14 @@
       "description": "Toolkit for interacting with and testing local web applications using Playwright.",
       "category": "Testing",
       "difficulty": "introductory",
-      "tags": ["Testing"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "Testing"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Complete terms in LICENSE.txt",
@@ -2021,10 +2439,10 @@
         "chatmode": "generated/anthropics/skills/webapp-testing/webapp-testing.chatmode.md"
       },
       "supportingFiles": [
-        "generated/anthropics/skills/webapp-testing/examples/console_logging.py",
-        "generated/anthropics/skills/webapp-testing/examples/element_discovery.py",
-        "generated/anthropics/skills/webapp-testing/examples/static_html_automation.py",
-        "generated/anthropics/skills/webapp-testing/scripts/with_server.py"
+        "generated/anthropics/skills/.webapp-testing/examples/console_logging.py",
+        "generated/anthropics/skills/.webapp-testing/examples/element_discovery.py",
+        "generated/anthropics/skills/.webapp-testing/examples/static_html_automation.py",
+        "generated/anthropics/skills/.webapp-testing/scripts/with_server.py"
       ],
       "slug": "generated/anthropics/skills/webapp-testing"
     },
@@ -2035,8 +2453,14 @@
       "description": "Use when design is complete and you need detailed implementation tasks for engineers with zero...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": ["AI Engineering"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "AI Engineering"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -2061,8 +2485,14 @@
       "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment...",
       "category": "AI Engineering",
       "difficulty": "introductory",
-      "tags": ["AI Engineering"],
-      "tools": ["edit/editFile", "search", "runCommands"],
+      "tags": [
+        "AI Engineering"
+      ],
+      "tools": [
+        "edit/editFile",
+        "search",
+        "runCommands"
+      ],
       "model": "GPT-4o",
       "author": "Adapted from obra/superpowers",
       "license": "Unknown",
@@ -2079,8 +2509,8 @@
         "chatmode": "generated/obra/superpowers/writing-skills/writing-skills.chatmode.md"
       },
       "supportingFiles": [
-        "generated/obra/superpowers/writing-skills/anthropic-best-practices.md",
-        "generated/obra/superpowers/writing-skills/persuasion-principles.md"
+        "generated/obra/superpowers/.writing-skills/anthropic-best-practices.md",
+        "generated/obra/superpowers/.writing-skills/persuasion-principles.md"
       ],
       "slug": "generated/obra/superpowers/writing-skills"
     }

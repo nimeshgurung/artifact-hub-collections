@@ -219,14 +219,14 @@ Monitor and optimize quality costs ensuring cost-effective quality management.
 
 ## Resources
 
-### scripts/
+### .quality-manager-qmr/scripts/
 
 - `qmr-dashboard.py`: Comprehensive QMR performance monitoring and reporting
 - `regulatory-compliance-tracker.py`: Multi-jurisdictional compliance status monitoring
 - `quality-cost-analyzer.py`: Quality cost analysis and optimization tool
 - `management-review-automation.py`: Management review preparation and follow-up automation
 
-### references/
+### .quality-manager-qmr/references/
 
 - `qmr-responsibilities-matrix.md`: Comprehensive QMR responsibility framework
 - `regulatory-compliance-requirements.md`: Multi-jurisdictional regulatory requirement library
@@ -234,7 +234,7 @@ Monitor and optimize quality costs ensuring cost-effective quality management.
 - `quality-culture-development.md`: Quality culture assessment and development frameworks
 - `quality-kpi-library.md`: Comprehensive quality performance indicator definitions
 
-### assets/
+### .quality-manager-qmr/assets/
 
 - `qmr-templates/`: QMR reporting templates, quality policy templates, strategic planning tools
 - `compliance-dashboards/`: Regulatory compliance monitoring dashboards

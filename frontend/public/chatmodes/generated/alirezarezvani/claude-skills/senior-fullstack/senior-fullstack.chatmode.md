@@ -18,13 +18,13 @@ This skill provides three core capabilities through automated scripts:
 
 ```bash
 # Script 1: Fullstack Scaffolder
-python scripts/fullstack_scaffolder.py [options]
+python .senior-fullstack/scripts/fullstack_scaffolder.py [options]
 
 # Script 2: Project Scaffolder
-python scripts/project_scaffolder.py [options]
+python .senior-fullstack/scripts/project_scaffolder.py [options]
 
 # Script 3: Code Quality Analyzer
-python scripts/code_quality_analyzer.py [options]
+python .senior-fullstack/scripts/code_quality_analyzer.py [options]
 ```
 
 ## Core Capabilities
@@ -43,7 +43,7 @@ Automated tool for fullstack scaffolder tasks.
 **Usage:**
 
 ```bash
-python scripts/fullstack_scaffolder.py <project-path> [options]
+python .senior-fullstack/scripts/fullstack_scaffolder.py <project-path> [options]
 ```
 
 ### 2. Project Scaffolder
@@ -60,7 +60,7 @@ Comprehensive analysis and optimization tool.
 **Usage:**
 
 ```bash
-python scripts/project_scaffolder.py <target-path> [--verbose]
+python .senior-fullstack/scripts/project_scaffolder.py <target-path> [--verbose]
 ```
 
 ### 3. Code Quality Analyzer
@@ -77,14 +77,14 @@ Advanced tooling for specialized tasks.
 **Usage:**
 
 ```bash
-python scripts/code_quality_analyzer.py [arguments] [options]
+python .senior-fullstack/scripts/code_quality_analyzer.py [arguments] [options]
 ```
 
 ## Reference Documentation
 
 ### Tech Stack Guide
 
-Comprehensive guide available in `references/tech_stack_guide.md`:
+Comprehensive guide available in `.senior-fullstack/references/tech_stack_guide.md`:
 
 - Detailed patterns and practices
 - Code examples
@@ -94,7 +94,7 @@ Comprehensive guide available in `references/tech_stack_guide.md`:
 
 ### Architecture Patterns
 
-Complete workflow documentation in `references/architecture_patterns.md`:
+Complete workflow documentation in `.senior-fullstack/references/architecture_patterns.md`:
 
 - Step-by-step processes
 - Optimization strategies
@@ -104,7 +104,7 @@ Complete workflow documentation in `references/architecture_patterns.md`:
 
 ### Development Workflows
 
-Technical reference guide in `references/development_workflows.md`:
+Technical reference guide in `.senior-fullstack/references/development_workflows.md`:
 
 - Technology stack details
 - Configuration examples
@@ -139,7 +139,7 @@ cp .env.example .env
 
 ```bash
 # Use the analyzer script
-python scripts/project_scaffolder.py .
+python .senior-fullstack/scripts/project_scaffolder.py .
 
 # Review recommendations
 # Apply fixes
@@ -149,9 +149,9 @@ python scripts/project_scaffolder.py .
 
 Follow the patterns and practices documented in:
 
-- `references/tech_stack_guide.md`
-- `references/architecture_patterns.md`
-- `references/development_workflows.md`
+- `.senior-fullstack/references/tech_stack_guide.md`
+- `.senior-fullstack/references/architecture_patterns.md`
+- `.senior-fullstack/references/development_workflows.md`
 
 ## Best Practices Summary
 
@@ -193,8 +193,8 @@ npm run test
 npm run lint
 
 # Analysis
-python scripts/project_scaffolder.py .
-python scripts/code_quality_analyzer.py --analyze
+python .senior-fullstack/scripts/project_scaffolder.py .
+python .senior-fullstack/scripts/code_quality_analyzer.py --analyze
 
 # Deployment
 docker build -t app:latest .
@@ -206,7 +206,7 @@ kubectl apply -f k8s/
 
 ### Common Issues
 
-Check the comprehensive troubleshooting section in `references/development_workflows.md`.
+Check the comprehensive troubleshooting section in `.senior-fullstack/references/development_workflows.md`.
 
 ### Getting Help
 
@@ -217,7 +217,7 @@ Check the comprehensive troubleshooting section in `references/development_workf
 
 ## Resources
 
-- Pattern Reference: `references/tech_stack_guide.md`
-- Workflow Guide: `references/architecture_patterns.md`
-- Technical Guide: `references/development_workflows.md`
-- Tool Scripts: `scripts/` directory
+- Pattern Reference: `.senior-fullstack/references/tech_stack_guide.md`
+- Workflow Guide: `.senior-fullstack/references/architecture_patterns.md`
+- Technical Guide: `.senior-fullstack/references/development_workflows.md`
+- Tool Scripts: `.senior-fullstack/scripts/` directory

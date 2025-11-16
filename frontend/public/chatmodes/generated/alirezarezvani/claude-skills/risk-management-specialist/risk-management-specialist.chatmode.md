@@ -234,14 +234,14 @@ Integrate risk management with clinical evaluation and post-market surveillance 
 
 ## Resources
 
-### scripts/
+### .risk-management-specialist/scripts/
 
 - `risk-assessment-automation.py`: Automated risk analysis workflow and documentation
 - `risk-matrix-calculator.py`: Risk estimation and evaluation automation
 - `risk-control-tracker.py`: Risk control implementation and verification tracking
 - `post-production-risk-monitor.py`: Post-market risk information analysis
 
-### references/
+### .risk-management-specialist/references/
 
 - `iso14971-implementation-guide.md`: Complete ISO 14971 implementation framework
 - `software-risk-management.md`: IEC 62304 integration with risk management
@@ -249,7 +249,7 @@ Integrate risk management with clinical evaluation and post-market surveillance 
 - `use-error-risk-analysis.md`: Human factors risk management methodologies
 - `risk-acceptability-criteria.md`: Risk acceptability frameworks and examples
 
-### assets/
+### .risk-management-specialist/assets/
 
 - `risk-templates/`: Risk management plan, risk analysis, and risk control templates
 - `risk-matrices/`: Standardized risk estimation and evaluation matrices

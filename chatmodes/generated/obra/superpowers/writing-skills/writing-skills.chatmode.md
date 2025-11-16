@@ -376,7 +376,7 @@ pptx/
   SKILL.md       # Overview + workflows
   pptxgenjs.md   # 600 lines API reference
   ooxml.md       # 500 lines XML structure
-  scripts/       # Executable tools
+  .writing-skills/scripts/       # Executable tools
 ```
 
 When: Reference material too large for inline

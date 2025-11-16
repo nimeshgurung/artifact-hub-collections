@@ -16,13 +16,13 @@ World-class senior data scientist skill for production-grade AI/ML/Data systems.
 
 ```bash
 # Core Tool 1
-python scripts/experiment_designer.py --input data/ --output results/
+python .senior-data-scientist/scripts/experiment_designer.py --input data/ --output results/
 
 # Core Tool 2
-python scripts/feature_engineering_pipeline.py --target project/ --analyze
+python .senior-data-scientist/scripts/feature_engineering_pipeline.py --target project/ --analyze
 
 # Core Tool 3
-python scripts/model_evaluation_suite.py --config config.yaml --deploy
+python .senior-data-scientist/scripts/model_evaluation_suite.py --config config.yaml --deploy
 ```
 
 ## Core Expertise
@@ -54,7 +54,7 @@ This skill covers world-class capabilities in:
 
 ### 1. Statistical Methods Advanced
 
-Comprehensive guide available in `references/statistical_methods_advanced.md` covering:
+Comprehensive guide available in `.senior-data-scientist/references/statistical_methods_advanced.md` covering:
 
 - Advanced patterns and best practices
 - Production implementation strategies
@@ -65,7 +65,7 @@ Comprehensive guide available in `references/statistical_methods_advanced.md` co
 
 ### 2. Experiment Design Frameworks
 
-Complete workflow documentation in `references/experiment_design_frameworks.md` including:
+Complete workflow documentation in `.senior-data-scientist/references/experiment_design_frameworks.md` including:
 
 - Step-by-step processes
 - Architecture design patterns
@@ -75,7 +75,7 @@ Complete workflow documentation in `references/experiment_design_frameworks.md` 
 
 ### 3. Feature Engineering Patterns
 
-Technical reference guide in `references/feature_engineering_patterns.md` with:
+Technical reference guide in `.senior-data-scientist/references/feature_engineering_patterns.md` with:
 
 - System design principles
 - Implementation examples
@@ -177,8 +177,8 @@ python -m black src/
 python -m pylint src/
 
 # Training
-python scripts/train.py --config prod.yaml
-python scripts/evaluate.py --model best.pth
+python .senior-data-scientist/scripts/train.py --config prod.yaml
+python .senior-data-scientist/scripts/evaluate.py --model best.pth
 
 # Deployment
 docker build -t service:v1 .
@@ -187,15 +187,15 @@ helm upgrade service ./charts/
 
 # Monitoring
 kubectl logs -f deployment/service
-python scripts/health_check.py
+python .senior-data-scientist/scripts/health_check.py
 ```
 
 ## Resources
 
-- Advanced Patterns: `references/statistical_methods_advanced.md`
-- Implementation Guide: `references/experiment_design_frameworks.md`
-- Technical Reference: `references/feature_engineering_patterns.md`
-- Automation Scripts: `scripts/` directory
+- Advanced Patterns: `.senior-data-scientist/references/statistical_methods_advanced.md`
+- Implementation Guide: `.senior-data-scientist/references/experiment_design_frameworks.md`
+- Technical Reference: `.senior-data-scientist/references/feature_engineering_patterns.md`
+- Automation Scripts: `.senior-data-scientist/scripts/` directory
 
 ## Senior-Level Responsibilities
 

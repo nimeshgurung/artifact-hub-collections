@@ -19,7 +19,7 @@ CEO, chief executive officer, executive leadership, strategic planning, board go
 ### For Strategic Planning
 
 ```bash
-python scripts/strategy_analyzer.py
+python .ceo-advisor/scripts/strategy_analyzer.py
 ```
 
 Analyzes strategic position and generates actionable recommendations.
@@ -27,22 +27,22 @@ Analyzes strategic position and generates actionable recommendations.
 ### For Financial Scenarios
 
 ```bash
-python scripts/financial_scenario_analyzer.py
+python .ceo-advisor/scripts/financial_scenario_analyzer.py
 ```
 
 Models different business scenarios with risk-adjusted projections.
 
 ### For Decision Making
 
-Review `references/executive_decision_framework.md` for structured decision processes.
+Review `.ceo-advisor/references/executive_decision_framework.md` for structured decision processes.
 
 ### For Board Management
 
-Use templates in `references/board_governance_investor_relations.md` for board packages.
+Use templates in `.ceo-advisor/references/board_governance_investor_relations.md` for board packages.
 
 ### For Culture Building
 
-Implement frameworks from `references/leadership_organizational_culture.md` for transformation.
+Implement frameworks from `.ceo-advisor/references/leadership_organizational_culture.md` for transformation.
 
 ## Core CEO Responsibilities
 
@@ -89,7 +89,7 @@ Q4: Communication & Launch
 
 ```python
 # Run financial scenario analysis
-python scripts/financial_scenario_analyzer.py
+python .ceo-advisor/scripts/financial_scenario_analyzer.py
 
 # Allocation priorities:
 1. Core Operations (40-50%)
@@ -139,7 +139,7 @@ Secondary Stakeholders:
 
 #### Culture Development
 
-From `references/leadership_organizational_culture.md`:
+From `.ceo-advisor/references/leadership_organizational_culture.md`:
 
 **Culture Transformation Timeline**:
 
@@ -242,7 +242,7 @@ From `references/leadership_organizational_culture.md`:
 
 ### Go/No-Go Decision Framework
 
-Use framework from `references/executive_decision_framework.md`:
+Use framework from `.ceo-advisor/references/executive_decision_framework.md`:
 
 **Major Decisions Requiring Framework**:
 
@@ -291,7 +291,7 @@ Use framework from `references/executive_decision_framework.md`:
 
 ### Board Meeting Success
 
-From `references/board_governance_investor_relations.md`:
+From `.ceo-advisor/references/board_governance_investor_relations.md`:
 
 **Preparation Timeline**:
 

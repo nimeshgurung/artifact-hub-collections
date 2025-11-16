@@ -68,9 +68,9 @@ Apply systematic root cause analysis techniques ensuring thorough problem invest
    - **Decision Point**: Select appropriate RCA methodology
 
 2. **Data Collection and Analysis**
-   - **For Quality Issues**: Follow references/quality-investigation-guide.md
-   - **For Safety Issues**: Follow references/safety-investigation-guide.md
-   - **For Process Issues**: Follow references/process-investigation-guide.md
+   - **For Quality Issues**: Follow .capa-officer/references/quality-investigation-guide.md
+   - **For Safety Issues**: Follow .capa-officer/references/safety-investigation-guide.md
+   - **For Process Issues**: Follow .capa-officer/references/process-investigation-guide.md
    - Evidence gathering and documentation
 
 3. **Root Cause Identification**
@@ -194,14 +194,14 @@ Ensure CAPA processes meet regulatory requirements and inspection readiness.
 
 ## Resources
 
-### scripts/
+### .capa-officer/scripts/
 
 - `capa-tracker.py`: Comprehensive CAPA management and tracking system
 - `rca-analysis-tool.py`: Root cause analysis methodology selection and documentation
 - `capa-metrics-dashboard.py`: CAPA performance monitoring and reporting
 - `trend-analysis-automation.py`: Automated trend identification and reporting
 
-### references/
+### .capa-officer/references/
 
 - `quality-investigation-guide.md`: Systematic quality issue investigation procedures
 - `safety-investigation-guide.md`: Safety incident investigation methodologies
@@ -209,7 +209,7 @@ Ensure CAPA processes meet regulatory requirements and inspection readiness.
 - `rca-methodologies.md`: Comprehensive root cause analysis technique library
 - `effectiveness-verification-guide.md`: CAPA effectiveness assessment procedures
 
-### assets/
+### .capa-officer/assets/
 
 - `capa-templates/`: CAPA form, investigation report, and action plan templates
 - `rca-tools/`: Root cause analysis worksheets and decision trees

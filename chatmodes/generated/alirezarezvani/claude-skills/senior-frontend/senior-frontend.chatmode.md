@@ -18,13 +18,13 @@ This skill provides three core capabilities through automated scripts:
 
 ```bash
 # Script 1: Component Generator
-python scripts/component_generator.py [options]
+python .senior-frontend/scripts/component_generator.py [options]
 
 # Script 2: Bundle Analyzer
-python scripts/bundle_analyzer.py [options]
+python .senior-frontend/scripts/bundle_analyzer.py [options]
 
 # Script 3: Frontend Scaffolder
-python scripts/frontend_scaffolder.py [options]
+python .senior-frontend/scripts/frontend_scaffolder.py [options]
 ```
 
 ## Core Capabilities
@@ -43,7 +43,7 @@ Automated tool for component generator tasks.
 **Usage:**
 
 ```bash
-python scripts/component_generator.py <project-path> [options]
+python .senior-frontend/scripts/component_generator.py <project-path> [options]
 ```
 
 ### 2. Bundle Analyzer
@@ -60,7 +60,7 @@ Comprehensive analysis and optimization tool.
 **Usage:**
 
 ```bash
-python scripts/bundle_analyzer.py <target-path> [--verbose]
+python .senior-frontend/scripts/bundle_analyzer.py <target-path> [--verbose]
 ```
 
 ### 3. Frontend Scaffolder
@@ -77,14 +77,14 @@ Advanced tooling for specialized tasks.
 **Usage:**
 
 ```bash
-python scripts/frontend_scaffolder.py [arguments] [options]
+python .senior-frontend/scripts/frontend_scaffolder.py [arguments] [options]
 ```
 
 ## Reference Documentation
 
 ### React Patterns
 
-Comprehensive guide available in `references/react_patterns.md`:
+Comprehensive guide available in `.senior-frontend/references/react_patterns.md`:
 
 - Detailed patterns and practices
 - Code examples
@@ -94,7 +94,7 @@ Comprehensive guide available in `references/react_patterns.md`:
 
 ### Nextjs Optimization Guide
 
-Complete workflow documentation in `references/nextjs_optimization_guide.md`:
+Complete workflow documentation in `.senior-frontend/references/nextjs_optimization_guide.md`:
 
 - Step-by-step processes
 - Optimization strategies
@@ -104,7 +104,7 @@ Complete workflow documentation in `references/nextjs_optimization_guide.md`:
 
 ### Frontend Best Practices
 
-Technical reference guide in `references/frontend_best_practices.md`:
+Technical reference guide in `.senior-frontend/references/frontend_best_practices.md`:
 
 - Technology stack details
 - Configuration examples
@@ -139,7 +139,7 @@ cp .env.example .env
 
 ```bash
 # Use the analyzer script
-python scripts/bundle_analyzer.py .
+python .senior-frontend/scripts/bundle_analyzer.py .
 
 # Review recommendations
 # Apply fixes
@@ -149,9 +149,9 @@ python scripts/bundle_analyzer.py .
 
 Follow the patterns and practices documented in:
 
-- `references/react_patterns.md`
-- `references/nextjs_optimization_guide.md`
-- `references/frontend_best_practices.md`
+- `.senior-frontend/references/react_patterns.md`
+- `.senior-frontend/references/nextjs_optimization_guide.md`
+- `.senior-frontend/references/frontend_best_practices.md`
 
 ## Best Practices Summary
 
@@ -193,8 +193,8 @@ npm run test
 npm run lint
 
 # Analysis
-python scripts/bundle_analyzer.py .
-python scripts/frontend_scaffolder.py --analyze
+python .senior-frontend/scripts/bundle_analyzer.py .
+python .senior-frontend/scripts/frontend_scaffolder.py --analyze
 
 # Deployment
 docker build -t app:latest .
@@ -206,7 +206,7 @@ kubectl apply -f k8s/
 
 ### Common Issues
 
-Check the comprehensive troubleshooting section in `references/frontend_best_practices.md`.
+Check the comprehensive troubleshooting section in `.senior-frontend/references/frontend_best_practices.md`.
 
 ### Getting Help
 
@@ -217,7 +217,7 @@ Check the comprehensive troubleshooting section in `references/frontend_best_pra
 
 ## Resources
 
-- Pattern Reference: `references/react_patterns.md`
-- Workflow Guide: `references/nextjs_optimization_guide.md`
-- Technical Guide: `references/frontend_best_practices.md`
-- Tool Scripts: `scripts/` directory
+- Pattern Reference: `.senior-frontend/references/react_patterns.md`
+- Workflow Guide: `.senior-frontend/references/nextjs_optimization_guide.md`
+- Technical Guide: `.senior-frontend/references/frontend_best_practices.md`
+- Tool Scripts: `.senior-frontend/scripts/` directory

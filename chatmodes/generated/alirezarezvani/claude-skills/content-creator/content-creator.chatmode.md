@@ -18,24 +18,24 @@ content creation, blog posts, SEO, brand voice, social media, content calendar, 
 
 ### For Brand Voice Development
 
-1. Run `scripts/brand_voice_analyzer.py` on existing content to establish baseline
-2. Review `references/brand_guidelines.md` to select voice attributes
+1. Run `.content-creator/scripts/brand_voice_analyzer.py` on existing content to establish baseline
+2. Review `.content-creator/references/brand_guidelines.md` to select voice attributes
 3. Apply chosen voice consistently across all content
 
 ### For Blog Content Creation
 
-1. Choose template from `references/content_frameworks.md`
+1. Choose template from `.content-creator/references/content_frameworks.md`
 2. Research keywords for topic
 3. Write content following template structure
-4. Run `scripts/seo_optimizer.py [file] [primary-keyword]` to optimize
+4. Run `.content-creator/scripts/seo_optimizer.py [file] [primary-keyword]` to optimize
 5. Apply recommendations before publishing
 
 ### For Social Media Content
 
-1. Review platform best practices in `references/social_media_optimization.md`
-2. Use appropriate template from `references/content_frameworks.md`
+1. Review platform best practices in `.content-creator/references/social_media_optimization.md`
+2. Use appropriate template from `.content-creator/references/content_frameworks.md`
 3. Optimize based on platform-specific guidelines
-4. Schedule using `assets/content_calendar_template.md`
+4. Schedule using `.content-creator/assets/content_calendar_template.md`
 
 ## Core Workflows
 
@@ -45,10 +45,10 @@ When creating content for a new brand or client:
 
 1. **Analyze Existing Content** (if available)
    ```bash
-   python scripts/brand_voice_analyzer.py existing_content.txt
+   python .content-creator/scripts/brand_voice_analyzer.py existing_content.txt
    ```
 2. **Define Voice Attributes**
-   - Review brand personality archetypes in `references/brand_guidelines.md`
+   - Review brand personality archetypes in `.content-creator/references/brand_guidelines.md`
    - Select primary and secondary archetypes
    - Choose 3-5 tone attributes
    - Document in brand guidelines
@@ -66,14 +66,14 @@ When creating content for a new brand or client:
    - List 10-15 LSI keywords
 
 2. **Content Structure**
-   - Use blog template from `references/content_frameworks.md`
+   - Use blog template from `.content-creator/references/content_frameworks.md`
    - Include keyword in title, first paragraph, and 2-3 H2s
    - Aim for 1,500-2,500 words for comprehensive coverage
 
 3. **Optimization Check**
 
    ```bash
-   python scripts/seo_optimizer.py blog_post.md "primary keyword" "secondary,keywords,list"
+   python .content-creator/scripts/seo_optimizer.py blog_post.md "primary keyword" "secondary,keywords,list"
    ```
 
 4. **Apply SEO Recommendations**
@@ -86,11 +86,11 @@ When creating content for a new brand or client:
 
 1. **Platform Selection**
    - Identify primary platforms based on audience
-   - Review platform-specific guidelines in `references/social_media_optimization.md`
+   - Review platform-specific guidelines in `.content-creator/references/social_media_optimization.md`
 
 2. **Content Adaptation**
    - Start with blog post or core message
-   - Use repurposing matrix from `references/content_frameworks.md`
+   - Use repurposing matrix from `.content-creator/references/content_frameworks.md`
    - Adapt for each platform following templates
 
 3. **Optimization Checklist**
@@ -103,7 +103,7 @@ When creating content for a new brand or client:
 ### Content Calendar Planning
 
 1. **Monthly Planning**
-   - Copy `assets/content_calendar_template.md`
+   - Copy `.content-creator/assets/content_calendar_template.md`
    - Set monthly goals and KPIs
    - Identify key campaigns/themes
 
@@ -123,7 +123,7 @@ When creating content for a new brand or client:
 
 Analyzes text content for voice characteristics, readability, and consistency.
 
-**Usage**: `python scripts/brand_voice_analyzer.py <file> [json|text]`
+**Usage**: `python .content-creator/scripts/brand_voice_analyzer.py <file> [json|text]`
 
 **Returns**:
 
@@ -136,7 +136,7 @@ Analyzes text content for voice characteristics, readability, and consistency.
 
 Analyzes content for SEO optimization and provides actionable recommendations.
 
-**Usage**: `python scripts/seo_optimizer.py <file> [primary_keyword] [secondary_keywords]`
+**Usage**: `python .content-creator/scripts/seo_optimizer.py <file> [primary_keyword] [secondary_keywords]`
 
 **Returns**:
 
@@ -150,21 +150,21 @@ Analyzes content for SEO optimization and provides actionable recommendations.
 
 ### When to Use Each Reference
 
-**references/brand_guidelines.md**
+**.content-creator/references/brand_guidelines.md**
 
 - Setting up new brand voice
 - Ensuring consistency across content
 - Training new team members
 - Resolving voice/tone questions
 
-**references/content_frameworks.md**
+**.content-creator/references/content_frameworks.md**
 
 - Starting any new content piece
 - Structuring different content types
 - Creating content templates
 - Planning content repurposing
 
-**references/social_media_optimization.md**
+**.content-creator/references/social_media_optimization.md**
 
 - Platform-specific optimization
 - Hashtag strategy development
@@ -247,14 +247,14 @@ This skill works best with:
 
 ```bash
 # Analyze brand voice
-python scripts/brand_voice_analyzer.py content.txt
+python .content-creator/scripts/brand_voice_analyzer.py content.txt
 
 # Optimize for SEO
-python scripts/seo_optimizer.py article.md "main keyword"
+python .content-creator/scripts/seo_optimizer.py article.md "main keyword"
 
 # Check content against brand guidelines
-grep -f references/brand_guidelines.md content.txt
+grep -f .content-creator/references/brand_guidelines.md content.txt
 
 # Create monthly calendar
-cp assets/content_calendar_template.md this_month_calendar.md
+cp .content-creator/assets/content_calendar_template.md this_month_calendar.md
 ```

@@ -27,7 +27,7 @@ Design and implement comprehensive quality management systems aligned with ISO 1
 2. **QMS Design and Documentation**
    - **Quality Manual** development per ISO 13485 clause 4.2.2
    - **Process documentation** creation and mapping
-   - **Procedure development** following references/iso13485-procedures.md
+   - **Procedure development** following .quality-manager-qms-iso13485/references/iso13485-procedures.md
    - **Work instruction** standardization
 
 3. **Process Implementation**
@@ -99,9 +99,9 @@ Design and execute comprehensive internal audit programs ensuring QMS effectiven
    - **Decision Point**: Determine audit frequency based on process criticality
 
 2. **Audit Execution**
-   - **For Process Audits**: Follow scripts/audit-checklists/process-audit.py
-   - **For System Audits**: Follow scripts/audit-checklists/system-audit.py
-   - **For Product Audits**: Follow scripts/audit-checklists/product-audit.py
+   - **For Process Audits**: Follow .quality-manager-qms-iso13485/scripts/audit-checklists/process-audit.py
+   - **For System Audits**: Follow .quality-manager-qms-iso13485/scripts/audit-checklists/system-audit.py
+   - **For Product Audits**: Follow .quality-manager-qms-iso13485/scripts/audit-checklists/product-audit.py
 
 3. **Audit Follow-up**
    - Nonconformity management and CAPA initiation
@@ -167,7 +167,7 @@ Monitor these critical quality metrics:
 **Improvement Methodology:**
 
 1. **Data Collection and Analysis**
-2. **Root Cause Analysis** using references/root-cause-analysis-tools.md
+2. **Root Cause Analysis** using .quality-manager-qms-iso13485/references/root-cause-analysis-tools.md
 3. **Improvement Planning** and resource allocation
 4. **Implementation and Monitoring**
 5. **Effectiveness Verification** and standardization
@@ -190,14 +190,14 @@ Monitor these critical quality metrics:
 
 ## Resources
 
-### scripts/
+### .quality-manager-qms-iso13485/scripts/
 
 - `qms-performance-dashboard.py`: Automated QMS metrics tracking and reporting
 - `document-control-audit.py`: Document control compliance verification
 - `management-review-prep.py`: Management review input compilation automation
 - `audit-checklists/`: Comprehensive internal audit checklist generators
 
-### references/
+### .quality-manager-qms-iso13485/references/
 
 - `iso13485-procedures.md`: Standard operating procedures templates
 - `design-control-templates.md`: Design control documentation templates
@@ -205,7 +205,7 @@ Monitor these critical quality metrics:
 - `supplier-qualification-criteria.md`: Supplier assessment frameworks
 - `root-cause-analysis-tools.md`: Problem-solving methodologies
 
-### assets/
+### .quality-manager-qms-iso13485/assets/
 
 - `qms-templates/`: Quality manual, procedure, and work instruction templates
 - `audit-forms/`: Internal audit report and checklist templates

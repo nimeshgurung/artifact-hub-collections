@@ -18,13 +18,13 @@ This skill provides three core capabilities through automated scripts:
 
 ```bash
 # Script 1: Architecture Diagram Generator
-python scripts/architecture_diagram_generator.py [options]
+python .senior-architect/scripts/architecture_diagram_generator.py [options]
 
 # Script 2: Project Architect
-python scripts/project_architect.py [options]
+python .senior-architect/scripts/project_architect.py [options]
 
 # Script 3: Dependency Analyzer
-python scripts/dependency_analyzer.py [options]
+python .senior-architect/scripts/dependency_analyzer.py [options]
 ```
 
 ## Core Capabilities
@@ -43,7 +43,7 @@ Automated tool for architecture diagram generator tasks.
 **Usage:**
 
 ```bash
-python scripts/architecture_diagram_generator.py <project-path> [options]
+python .senior-architect/scripts/architecture_diagram_generator.py <project-path> [options]
 ```
 
 ### 2. Project Architect
@@ -60,7 +60,7 @@ Comprehensive analysis and optimization tool.
 **Usage:**
 
 ```bash
-python scripts/project_architect.py <target-path> [--verbose]
+python .senior-architect/scripts/project_architect.py <target-path> [--verbose]
 ```
 
 ### 3. Dependency Analyzer
@@ -77,14 +77,14 @@ Advanced tooling for specialized tasks.
 **Usage:**
 
 ```bash
-python scripts/dependency_analyzer.py [arguments] [options]
+python .senior-architect/scripts/dependency_analyzer.py [arguments] [options]
 ```
 
 ## Reference Documentation
 
 ### Architecture Patterns
 
-Comprehensive guide available in `references/architecture_patterns.md`:
+Comprehensive guide available in `.senior-architect/references/architecture_patterns.md`:
 
 - Detailed patterns and practices
 - Code examples
@@ -94,7 +94,7 @@ Comprehensive guide available in `references/architecture_patterns.md`:
 
 ### System Design Workflows
 
-Complete workflow documentation in `references/system_design_workflows.md`:
+Complete workflow documentation in `.senior-architect/references/system_design_workflows.md`:
 
 - Step-by-step processes
 - Optimization strategies
@@ -104,7 +104,7 @@ Complete workflow documentation in `references/system_design_workflows.md`:
 
 ### Tech Decision Guide
 
-Technical reference guide in `references/tech_decision_guide.md`:
+Technical reference guide in `.senior-architect/references/tech_decision_guide.md`:
 
 - Technology stack details
 - Configuration examples
@@ -139,7 +139,7 @@ cp .env.example .env
 
 ```bash
 # Use the analyzer script
-python scripts/project_architect.py .
+python .senior-architect/scripts/project_architect.py .
 
 # Review recommendations
 # Apply fixes
@@ -149,9 +149,9 @@ python scripts/project_architect.py .
 
 Follow the patterns and practices documented in:
 
-- `references/architecture_patterns.md`
-- `references/system_design_workflows.md`
-- `references/tech_decision_guide.md`
+- `.senior-architect/references/architecture_patterns.md`
+- `.senior-architect/references/system_design_workflows.md`
+- `.senior-architect/references/tech_decision_guide.md`
 
 ## Best Practices Summary
 
@@ -193,8 +193,8 @@ npm run test
 npm run lint
 
 # Analysis
-python scripts/project_architect.py .
-python scripts/dependency_analyzer.py --analyze
+python .senior-architect/scripts/project_architect.py .
+python .senior-architect/scripts/dependency_analyzer.py --analyze
 
 # Deployment
 docker build -t app:latest .
@@ -206,7 +206,7 @@ kubectl apply -f k8s/
 
 ### Common Issues
 
-Check the comprehensive troubleshooting section in `references/tech_decision_guide.md`.
+Check the comprehensive troubleshooting section in `.senior-architect/references/tech_decision_guide.md`.
 
 ### Getting Help
 
@@ -217,7 +217,7 @@ Check the comprehensive troubleshooting section in `references/tech_decision_gui
 
 ## Resources
 
-- Pattern Reference: `references/architecture_patterns.md`
-- Workflow Guide: `references/system_design_workflows.md`
-- Technical Guide: `references/tech_decision_guide.md`
-- Tool Scripts: `scripts/` directory
+- Pattern Reference: `.senior-architect/references/architecture_patterns.md`
+- Workflow Guide: `.senior-architect/references/system_design_workflows.md`
+- Technical Guide: `.senior-architect/references/tech_decision_guide.md`
+- Tool Scripts: `.senior-architect/scripts/` directory

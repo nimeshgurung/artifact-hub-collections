@@ -24,7 +24,7 @@ Strategic toolkit for Head of Product to drive vision, alignment, and organizati
 
 Automatically cascades company OKRs down to product and team levels with alignment tracking.
 
-**Usage**: `python scripts/okr_cascade_generator.py [strategy]`
+**Usage**: `python .product-strategist/scripts/okr_cascade_generator.py [strategy]`
 
 - Strategies: growth, retention, revenue, innovation, operational
 - Generates company → product → team OKR cascade

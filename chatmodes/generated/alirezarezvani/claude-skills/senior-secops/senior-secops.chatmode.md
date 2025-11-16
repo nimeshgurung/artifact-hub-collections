@@ -18,13 +18,13 @@ This skill provides three core capabilities through automated scripts:
 
 ```bash
 # Script 1: Security Scanner
-python scripts/security_scanner.py [options]
+python .senior-secops/scripts/security_scanner.py [options]
 
 # Script 2: Vulnerability Assessor
-python scripts/vulnerability_assessor.py [options]
+python .senior-secops/scripts/vulnerability_assessor.py [options]
 
 # Script 3: Compliance Checker
-python scripts/compliance_checker.py [options]
+python .senior-secops/scripts/compliance_checker.py [options]
 ```
 
 ## Core Capabilities
@@ -43,7 +43,7 @@ Automated tool for security scanner tasks.
 **Usage:**
 
 ```bash
-python scripts/security_scanner.py <project-path> [options]
+python .senior-secops/scripts/security_scanner.py <project-path> [options]
 ```
 
 ### 2. Vulnerability Assessor
@@ -60,7 +60,7 @@ Comprehensive analysis and optimization tool.
 **Usage:**
 
 ```bash
-python scripts/vulnerability_assessor.py <target-path> [--verbose]
+python .senior-secops/scripts/vulnerability_assessor.py <target-path> [--verbose]
 ```
 
 ### 3. Compliance Checker
@@ -77,14 +77,14 @@ Advanced tooling for specialized tasks.
 **Usage:**
 
 ```bash
-python scripts/compliance_checker.py [arguments] [options]
+python .senior-secops/scripts/compliance_checker.py [arguments] [options]
 ```
 
 ## Reference Documentation
 
 ### Security Standards
 
-Comprehensive guide available in `references/security_standards.md`:
+Comprehensive guide available in `.senior-secops/references/security_standards.md`:
 
 - Detailed patterns and practices
 - Code examples
@@ -94,7 +94,7 @@ Comprehensive guide available in `references/security_standards.md`:
 
 ### Vulnerability Management Guide
 
-Complete workflow documentation in `references/vulnerability_management_guide.md`:
+Complete workflow documentation in `.senior-secops/references/vulnerability_management_guide.md`:
 
 - Step-by-step processes
 - Optimization strategies
@@ -104,7 +104,7 @@ Complete workflow documentation in `references/vulnerability_management_guide.md
 
 ### Compliance Requirements
 
-Technical reference guide in `references/compliance_requirements.md`:
+Technical reference guide in `.senior-secops/references/compliance_requirements.md`:
 
 - Technology stack details
 - Configuration examples
@@ -139,7 +139,7 @@ cp .env.example .env
 
 ```bash
 # Use the analyzer script
-python scripts/vulnerability_assessor.py .
+python .senior-secops/scripts/vulnerability_assessor.py .
 
 # Review recommendations
 # Apply fixes
@@ -149,9 +149,9 @@ python scripts/vulnerability_assessor.py .
 
 Follow the patterns and practices documented in:
 
-- `references/security_standards.md`
-- `references/vulnerability_management_guide.md`
-- `references/compliance_requirements.md`
+- `.senior-secops/references/security_standards.md`
+- `.senior-secops/references/vulnerability_management_guide.md`
+- `.senior-secops/references/compliance_requirements.md`
 
 ## Best Practices Summary
 
@@ -193,8 +193,8 @@ npm run test
 npm run lint
 
 # Analysis
-python scripts/vulnerability_assessor.py .
-python scripts/compliance_checker.py --analyze
+python .senior-secops/scripts/vulnerability_assessor.py .
+python .senior-secops/scripts/compliance_checker.py --analyze
 
 # Deployment
 docker build -t app:latest .
@@ -206,7 +206,7 @@ kubectl apply -f k8s/
 
 ### Common Issues
 
-Check the comprehensive troubleshooting section in `references/compliance_requirements.md`.
+Check the comprehensive troubleshooting section in `.senior-secops/references/compliance_requirements.md`.
 
 ### Getting Help
 
@@ -217,7 +217,7 @@ Check the comprehensive troubleshooting section in `references/compliance_requir
 
 ## Resources
 
-- Pattern Reference: `references/security_standards.md`
-- Workflow Guide: `references/vulnerability_management_guide.md`
-- Technical Guide: `references/compliance_requirements.md`
-- Tool Scripts: `scripts/` directory
+- Pattern Reference: `.senior-secops/references/security_standards.md`
+- Workflow Guide: `.senior-secops/references/vulnerability_management_guide.md`
+- Technical Guide: `.senior-secops/references/compliance_requirements.md`
+- Tool Scripts: `.senior-secops/scripts/` directory

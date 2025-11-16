@@ -16,13 +16,13 @@ World-class senior data engineer skill for production-grade AI/ML/Data systems.
 
 ```bash
 # Core Tool 1
-python scripts/pipeline_orchestrator.py --input data/ --output results/
+python .senior-data-engineer/scripts/pipeline_orchestrator.py --input data/ --output results/
 
 # Core Tool 2
-python scripts/data_quality_validator.py --target project/ --analyze
+python .senior-data-engineer/scripts/data_quality_validator.py --target project/ --analyze
 
 # Core Tool 3
-python scripts/etl_performance_optimizer.py --config config.yaml --deploy
+python .senior-data-engineer/scripts/etl_performance_optimizer.py --config config.yaml --deploy
 ```
 
 ## Core Expertise
@@ -54,7 +54,7 @@ This skill covers world-class capabilities in:
 
 ### 1. Data Pipeline Architecture
 
-Comprehensive guide available in `references/data_pipeline_architecture.md` covering:
+Comprehensive guide available in `.senior-data-engineer/references/data_pipeline_architecture.md` covering:
 
 - Advanced patterns and best practices
 - Production implementation strategies
@@ -65,7 +65,7 @@ Comprehensive guide available in `references/data_pipeline_architecture.md` cove
 
 ### 2. Data Modeling Patterns
 
-Complete workflow documentation in `references/data_modeling_patterns.md` including:
+Complete workflow documentation in `.senior-data-engineer/references/data_modeling_patterns.md` including:
 
 - Step-by-step processes
 - Architecture design patterns
@@ -75,7 +75,7 @@ Complete workflow documentation in `references/data_modeling_patterns.md` includ
 
 ### 3. Dataops Best Practices
 
-Technical reference guide in `references/dataops_best_practices.md` with:
+Technical reference guide in `.senior-data-engineer/references/dataops_best_practices.md` with:
 
 - System design principles
 - Implementation examples
@@ -177,8 +177,8 @@ python -m black src/
 python -m pylint src/
 
 # Training
-python scripts/train.py --config prod.yaml
-python scripts/evaluate.py --model best.pth
+python .senior-data-engineer/scripts/train.py --config prod.yaml
+python .senior-data-engineer/scripts/evaluate.py --model best.pth
 
 # Deployment
 docker build -t service:v1 .
@@ -187,15 +187,15 @@ helm upgrade service ./charts/
 
 # Monitoring
 kubectl logs -f deployment/service
-python scripts/health_check.py
+python .senior-data-engineer/scripts/health_check.py
 ```
 
 ## Resources
 
-- Advanced Patterns: `references/data_pipeline_architecture.md`
-- Implementation Guide: `references/data_modeling_patterns.md`
-- Technical Reference: `references/dataops_best_practices.md`
-- Automation Scripts: `scripts/` directory
+- Advanced Patterns: `.senior-data-engineer/references/data_pipeline_architecture.md`
+- Implementation Guide: `.senior-data-engineer/references/data_modeling_patterns.md`
+- Technical Reference: `.senior-data-engineer/references/dataops_best_practices.md`
+- Automation Scripts: `.senior-data-engineer/scripts/` directory
 
 ## Senior-Level Responsibilities
 

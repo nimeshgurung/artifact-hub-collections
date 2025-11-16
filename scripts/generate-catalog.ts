@@ -55,7 +55,6 @@ interface CatalogArtifact {
   keywords?: string[];
   language?: string[];
   framework?: string[];
-  dependencies: string[];
   supportingFiles?: string[];
   metadata?: {
     lastUpdated: string;
@@ -123,7 +122,6 @@ function transformChatmodeToArtifact(chatmode: ChatmodeIndexEntry): CatalogArtif
     category: chatmode.category,
     tags: chatmode.tags,
     keywords: chatmode.tags,
-    dependencies: [],
     ...(supportingFiles && supportingFiles.length > 0 && { supportingFiles }),
     metadata: {
       lastUpdated: chatmode.updatedAt,

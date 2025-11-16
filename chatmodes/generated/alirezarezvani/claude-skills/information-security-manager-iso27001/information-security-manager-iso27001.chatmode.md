@@ -55,9 +55,9 @@ Conduct systematic information security risk assessments ensuring comprehensive 
    - **Decision Point**: Determine asset criticality and protection requirements
 
 2. **Threat and Vulnerability Analysis**
-   - **For Healthcare Data**: Follow references/healthcare-threat-modeling.md
-   - **For Medical Devices**: Follow references/device-security-assessment.md
-   - **For Cloud Services**: Follow references/cloud-security-evaluation.md
+   - **For Healthcare Data**: Follow .information-security-manager-iso27001/references/healthcare-threat-modeling.md
+   - **For Medical Devices**: Follow .information-security-manager-iso27001/references/device-security-assessment.md
+   - **For Cloud Services**: Follow .information-security-manager-iso27001/references/cloud-security-evaluation.md
    - Threat landscape analysis and modeling
 
 3. **Risk Analysis and Evaluation**
@@ -259,14 +259,14 @@ Ensure comprehensive compliance with healthcare security regulations and standar
 
 ## Resources
 
-### scripts/
+### .information-security-manager-iso27001/scripts/
 
 - `isms-performance-dashboard.py`: Comprehensive ISMS metrics monitoring and reporting
 - `security-risk-assessment.py`: Automated security risk assessment and documentation
 - `compliance-monitoring.py`: Regulatory and standard compliance tracking
 - `incident-response-automation.py`: Security incident workflow automation
 
-### references/
+### .information-security-manager-iso27001/references/
 
 - `iso27001-implementation-guide.md`: Complete ISO 27001 ISMS implementation framework
 - `iso27002-controls-library.md`: Comprehensive security controls implementation guidance
@@ -274,7 +274,7 @@ Ensure comprehensive compliance with healthcare security regulations and standar
 - `device-security-assessment.md`: Medical device cybersecurity evaluation frameworks
 - `cloud-security-evaluation.md`: Cloud service security assessment criteria
 
-### assets/
+### .information-security-manager-iso27001/assets/
 
 - `isms-templates/`: Information security policy, procedure, and documentation templates
 - `risk-assessment-tools/`: Security risk assessment worksheets and calculation tools

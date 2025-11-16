@@ -73,7 +73,7 @@ Conduct systematic ISMS audits using proven methodologies ensuring comprehensive
 **ISMS Audit Execution Process:**
 
 1. **Security Audit Preparation**
-   - **Pre-audit Security Review**: Follow scripts/security-audit-prep.py
+   - **Pre-audit Security Review**: Follow .isms-audit-expert/scripts/security-audit-prep.py
    - **Technical Assessment Planning**: Security testing scope and methods
    - **Security Auditor Assignment**: Technical competency and independence
    - **ISMS Documentation Review**: Policy, procedure, and control documentation
@@ -139,9 +139,9 @@ Integrate technical security assessments with ISMS auditing ensuring comprehensi
    - **Decision Point**: Determine technical testing scope based on risk and compliance
 
 2. **Penetration Testing Coordination**
-   - **For External Networks**: Follow references/external-pentest-guide.md
-   - **For Internal Systems**: Follow references/internal-pentest-guide.md
-   - **For Web Applications**: Follow references/webapp-security-testing.md
+   - **For External Networks**: Follow .isms-audit-expert/references/external-pentest-guide.md
+   - **For Internal Systems**: Follow .isms-audit-expert/references/internal-pentest-guide.md
+   - **For Web Applications**: Follow .isms-audit-expert/references/webapp-security-testing.md
    - Social engineering and phishing simulation
 
 3. **Security Control Verification**
@@ -288,14 +288,14 @@ Continuously improve ISMS audit program through methodology enhancement and tech
 
 ## Resources
 
-### scripts/
+### .isms-audit-expert/scripts/
 
 - `isms-audit-scheduler.py`: Risk-based ISMS audit planning and scheduling
 - `security-audit-prep.py`: Security audit preparation and checklist automation
 - `security-control-tester.py`: Automated security control verification testing
 - `compliance-reporting.py`: ISO 27001 and regulatory compliance reporting
 
-### references/
+### .isms-audit-expert/references/
 
 - `iso27001-audit-methodology.md`: Complete ISO 27001 audit framework and procedures
 - `security-control-testing-guide.md`: Technical security control assessment methodologies
@@ -303,7 +303,7 @@ Continuously improve ISMS audit program through methodology enhancement and tech
 - `cloud-security-audit-guide.md`: Cloud service security assessment frameworks
 - `regulatory-security-compliance.md`: Multi-jurisdictional security compliance requirements
 
-### assets/
+### .isms-audit-expert/assets/
 
 - `isms-audit-templates/`: ISMS audit plan, checklist, and report templates
 - `security-testing-tools/`: Security assessment and testing automation scripts

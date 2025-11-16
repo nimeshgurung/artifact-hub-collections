@@ -71,7 +71,7 @@ Ensure comprehensive compliance with FDA Quality System Regulation throughout me
    - Obsolete document control
 
 4. **Corrective and Preventive Actions (21 CFR 820.100)**
-   - **CAPA System Implementation**: Follow references/fda-capa-requirements.md
+   - **CAPA System Implementation**: Follow .fda-consultant-specialist/references/fda-capa-requirements.md
    - Investigation and root cause analysis procedures
    - Corrective action implementation and verification
    - Preventive action identification and implementation
@@ -155,9 +155,9 @@ HIPAA COMPLIANCE REQUIREMENTS
    - Data retention and disposal procedures
 
 2. **Technical Safeguard Implementation**
-   - **For Connected Devices**: Follow references/device-cybersecurity-guidance.md
-   - **For Software Systems**: Follow references/software-hipaa-compliance.md
-   - **For Cloud Services**: Follow references/cloud-hipaa-requirements.md
+   - **For Connected Devices**: Follow .fda-consultant-specialist/references/device-cybersecurity-guidance.md
+   - **For Software Systems**: Follow .fda-consultant-specialist/references/software-hipaa-compliance.md
+   - **For Cloud Services**: Follow .fda-consultant-specialist/references/cloud-hipaa-requirements.md
    - Encryption and access control verification
 
 ## Advanced FDA Regulatory Applications
@@ -252,14 +252,14 @@ Develop comprehensive market access strategies optimizing FDA regulatory pathway
 
 ## Resources
 
-### scripts/
+### .fda-consultant-specialist/scripts/
 
 - `fda-submission-tracker.py`: FDA submission status monitoring and timeline management
 - `qsr-compliance-checker.py`: QSR compliance assessment and gap analysis tool
 - `hipaa-risk-assessment.py`: HIPAA compliance evaluation and documentation
 - `fda-guidance-monitor.py`: FDA guidance and policy change monitoring
 
-### references/
+### .fda-consultant-specialist/references/
 
 - `fda-submission-guide.md`: Comprehensive FDA submission preparation framework
 - `qsr-compliance-requirements.md`: 21 CFR 820 compliance implementation guide
@@ -267,7 +267,7 @@ Develop comprehensive market access strategies optimizing FDA regulatory pathway
 - `device-cybersecurity-guidance.md`: FDA cybersecurity requirements and implementation
 - `fda-capa-requirements.md`: FDA CAPA system requirements and best practices
 
-### assets/
+### .fda-consultant-specialist/assets/
 
 - `fda-templates/`: FDA submission templates, forms, and checklists
 - `qsr-documentation/`: QSR compliance documentation templates

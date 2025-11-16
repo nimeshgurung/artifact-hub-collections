@@ -1237,19 +1237,19 @@ Headcount: +1 PMM, +1 Content Marketer
 
 ## Resources
 
-### references/
+### .marketing-strategy-pmm/references/
 
 - **positioning-frameworks.md** - Detailed guide on April Dunford, Geoffrey Moore positioning methods
 - **launch-checklists.md** - Tier 1/2/3 launch checklists and templates
 - **international-gtm.md** - Market-by-market expansion playbooks (US, UK, DACH, France, Canada)
 - **messaging-templates.md** - Ready-to-use messaging frameworks for different personas
 
-### scripts/
+### .marketing-strategy-pmm/scripts/
 
 - **competitor_tracker.py** - Track competitor website/pricing changes
 - **win_loss_analyzer.py** - Analyze win/loss interview data for trends
 
-### assets/
+### .marketing-strategy-pmm/assets/
 
 - **sales-deck-template.pptx** - Editable master sales deck
 - **battlecard-template.docx** - Competitive battlecard template

@@ -18,13 +18,13 @@ This skill provides three core capabilities through automated scripts:
 
 ```bash
 # Script 1: Pipeline Generator
-python scripts/pipeline_generator.py [options]
+python .senior-devops/scripts/pipeline_generator.py [options]
 
 # Script 2: Terraform Scaffolder
-python scripts/terraform_scaffolder.py [options]
+python .senior-devops/scripts/terraform_scaffolder.py [options]
 
 # Script 3: Deployment Manager
-python scripts/deployment_manager.py [options]
+python .senior-devops/scripts/deployment_manager.py [options]
 ```
 
 ## Core Capabilities
@@ -43,7 +43,7 @@ Automated tool for pipeline generator tasks.
 **Usage:**
 
 ```bash
-python scripts/pipeline_generator.py <project-path> [options]
+python .senior-devops/scripts/pipeline_generator.py <project-path> [options]
 ```
 
 ### 2. Terraform Scaffolder
@@ -60,7 +60,7 @@ Comprehensive analysis and optimization tool.
 **Usage:**
 
 ```bash
-python scripts/terraform_scaffolder.py <target-path> [--verbose]
+python .senior-devops/scripts/terraform_scaffolder.py <target-path> [--verbose]
 ```
 
 ### 3. Deployment Manager
@@ -77,14 +77,14 @@ Advanced tooling for specialized tasks.
 **Usage:**
 
 ```bash
-python scripts/deployment_manager.py [arguments] [options]
+python .senior-devops/scripts/deployment_manager.py [arguments] [options]
 ```
 
 ## Reference Documentation
 
 ### Cicd Pipeline Guide
 
-Comprehensive guide available in `references/cicd_pipeline_guide.md`:
+Comprehensive guide available in `.senior-devops/references/cicd_pipeline_guide.md`:
 
 - Detailed patterns and practices
 - Code examples
@@ -94,7 +94,7 @@ Comprehensive guide available in `references/cicd_pipeline_guide.md`:
 
 ### Infrastructure As Code
 
-Complete workflow documentation in `references/infrastructure_as_code.md`:
+Complete workflow documentation in `.senior-devops/references/infrastructure_as_code.md`:
 
 - Step-by-step processes
 - Optimization strategies
@@ -104,7 +104,7 @@ Complete workflow documentation in `references/infrastructure_as_code.md`:
 
 ### Deployment Strategies
 
-Technical reference guide in `references/deployment_strategies.md`:
+Technical reference guide in `.senior-devops/references/deployment_strategies.md`:
 
 - Technology stack details
 - Configuration examples
@@ -139,7 +139,7 @@ cp .env.example .env
 
 ```bash
 # Use the analyzer script
-python scripts/terraform_scaffolder.py .
+python .senior-devops/scripts/terraform_scaffolder.py .
 
 # Review recommendations
 # Apply fixes
@@ -149,9 +149,9 @@ python scripts/terraform_scaffolder.py .
 
 Follow the patterns and practices documented in:
 
-- `references/cicd_pipeline_guide.md`
-- `references/infrastructure_as_code.md`
-- `references/deployment_strategies.md`
+- `.senior-devops/references/cicd_pipeline_guide.md`
+- `.senior-devops/references/infrastructure_as_code.md`
+- `.senior-devops/references/deployment_strategies.md`
 
 ## Best Practices Summary
 
@@ -193,8 +193,8 @@ npm run test
 npm run lint
 
 # Analysis
-python scripts/terraform_scaffolder.py .
-python scripts/deployment_manager.py --analyze
+python .senior-devops/scripts/terraform_scaffolder.py .
+python .senior-devops/scripts/deployment_manager.py --analyze
 
 # Deployment
 docker build -t app:latest .
@@ -206,7 +206,7 @@ kubectl apply -f k8s/
 
 ### Common Issues
 
-Check the comprehensive troubleshooting section in `references/deployment_strategies.md`.
+Check the comprehensive troubleshooting section in `.senior-devops/references/deployment_strategies.md`.
 
 ### Getting Help
 
@@ -217,7 +217,7 @@ Check the comprehensive troubleshooting section in `references/deployment_strate
 
 ## Resources
 
-- Pattern Reference: `references/cicd_pipeline_guide.md`
-- Workflow Guide: `references/infrastructure_as_code.md`
-- Technical Guide: `references/deployment_strategies.md`
-- Tool Scripts: `scripts/` directory
+- Pattern Reference: `.senior-devops/references/cicd_pipeline_guide.md`
+- Workflow Guide: `.senior-devops/references/infrastructure_as_code.md`
+- Technical Guide: `.senior-devops/references/deployment_strategies.md`
+- Tool Scripts: `.senior-devops/scripts/` directory

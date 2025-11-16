@@ -18,13 +18,13 @@ This skill provides three core capabilities through automated scripts:
 
 ```bash
 # Script 1: Threat Modeler
-python scripts/threat_modeler.py [options]
+python .senior-security/scripts/threat_modeler.py [options]
 
 # Script 2: Security Auditor
-python scripts/security_auditor.py [options]
+python .senior-security/scripts/security_auditor.py [options]
 
 # Script 3: Pentest Automator
-python scripts/pentest_automator.py [options]
+python .senior-security/scripts/pentest_automator.py [options]
 ```
 
 ## Core Capabilities
@@ -43,7 +43,7 @@ Automated tool for threat modeler tasks.
 **Usage:**
 
 ```bash
-python scripts/threat_modeler.py <project-path> [options]
+python .senior-security/scripts/threat_modeler.py <project-path> [options]
 ```
 
 ### 2. Security Auditor
@@ -60,7 +60,7 @@ Comprehensive analysis and optimization tool.
 **Usage:**
 
 ```bash
-python scripts/security_auditor.py <target-path> [--verbose]
+python .senior-security/scripts/security_auditor.py <target-path> [--verbose]
 ```
 
 ### 3. Pentest Automator
@@ -77,14 +77,14 @@ Advanced tooling for specialized tasks.
 **Usage:**
 
 ```bash
-python scripts/pentest_automator.py [arguments] [options]
+python .senior-security/scripts/pentest_automator.py [arguments] [options]
 ```
 
 ## Reference Documentation
 
 ### Security Architecture Patterns
 
-Comprehensive guide available in `references/security_architecture_patterns.md`:
+Comprehensive guide available in `.senior-security/references/security_architecture_patterns.md`:
 
 - Detailed patterns and practices
 - Code examples
@@ -94,7 +94,7 @@ Comprehensive guide available in `references/security_architecture_patterns.md`:
 
 ### Penetration Testing Guide
 
-Complete workflow documentation in `references/penetration_testing_guide.md`:
+Complete workflow documentation in `.senior-security/references/penetration_testing_guide.md`:
 
 - Step-by-step processes
 - Optimization strategies
@@ -104,7 +104,7 @@ Complete workflow documentation in `references/penetration_testing_guide.md`:
 
 ### Cryptography Implementation
 
-Technical reference guide in `references/cryptography_implementation.md`:
+Technical reference guide in `.senior-security/references/cryptography_implementation.md`:
 
 - Technology stack details
 - Configuration examples
@@ -139,7 +139,7 @@ cp .env.example .env
 
 ```bash
 # Use the analyzer script
-python scripts/security_auditor.py .
+python .senior-security/scripts/security_auditor.py .
 
 # Review recommendations
 # Apply fixes
@@ -149,9 +149,9 @@ python scripts/security_auditor.py .
 
 Follow the patterns and practices documented in:
 
-- `references/security_architecture_patterns.md`
-- `references/penetration_testing_guide.md`
-- `references/cryptography_implementation.md`
+- `.senior-security/references/security_architecture_patterns.md`
+- `.senior-security/references/penetration_testing_guide.md`
+- `.senior-security/references/cryptography_implementation.md`
 
 ## Best Practices Summary
 
@@ -193,8 +193,8 @@ npm run test
 npm run lint
 
 # Analysis
-python scripts/security_auditor.py .
-python scripts/pentest_automator.py --analyze
+python .senior-security/scripts/security_auditor.py .
+python .senior-security/scripts/pentest_automator.py --analyze
 
 # Deployment
 docker build -t app:latest .
@@ -206,7 +206,7 @@ kubectl apply -f k8s/
 
 ### Common Issues
 
-Check the comprehensive troubleshooting section in `references/cryptography_implementation.md`.
+Check the comprehensive troubleshooting section in `.senior-security/references/cryptography_implementation.md`.
 
 ### Getting Help
 
@@ -217,7 +217,7 @@ Check the comprehensive troubleshooting section in `references/cryptography_impl
 
 ## Resources
 
-- Pattern Reference: `references/security_architecture_patterns.md`
-- Workflow Guide: `references/penetration_testing_guide.md`
-- Technical Guide: `references/cryptography_implementation.md`
-- Tool Scripts: `scripts/` directory
+- Pattern Reference: `.senior-security/references/security_architecture_patterns.md`
+- Workflow Guide: `.senior-security/references/penetration_testing_guide.md`
+- Technical Guide: `.senior-security/references/cryptography_implementation.md`
+- Tool Scripts: `.senior-security/scripts/` directory

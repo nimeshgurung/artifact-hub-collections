@@ -16,13 +16,13 @@ World-class senior computer vision engineer skill for production-grade AI/ML/Dat
 
 ```bash
 # Core Tool 1
-python scripts/vision_model_trainer.py --input data/ --output results/
+python .senior-computer-vision/scripts/vision_model_trainer.py --input data/ --output results/
 
 # Core Tool 2
-python scripts/inference_optimizer.py --target project/ --analyze
+python .senior-computer-vision/scripts/inference_optimizer.py --target project/ --analyze
 
 # Core Tool 3
-python scripts/dataset_pipeline_builder.py --config config.yaml --deploy
+python .senior-computer-vision/scripts/dataset_pipeline_builder.py --config config.yaml --deploy
 ```
 
 ## Core Expertise
@@ -54,7 +54,7 @@ This skill covers world-class capabilities in:
 
 ### 1. Computer Vision Architectures
 
-Comprehensive guide available in `references/computer_vision_architectures.md` covering:
+Comprehensive guide available in `.senior-computer-vision/references/computer_vision_architectures.md` covering:
 
 - Advanced patterns and best practices
 - Production implementation strategies
@@ -65,7 +65,7 @@ Comprehensive guide available in `references/computer_vision_architectures.md` c
 
 ### 2. Object Detection Optimization
 
-Complete workflow documentation in `references/object_detection_optimization.md` including:
+Complete workflow documentation in `.senior-computer-vision/references/object_detection_optimization.md` including:
 
 - Step-by-step processes
 - Architecture design patterns
@@ -75,7 +75,7 @@ Complete workflow documentation in `references/object_detection_optimization.md`
 
 ### 3. Production Vision Systems
 
-Technical reference guide in `references/production_vision_systems.md` with:
+Technical reference guide in `.senior-computer-vision/references/production_vision_systems.md` with:
 
 - System design principles
 - Implementation examples
@@ -177,8 +177,8 @@ python -m black src/
 python -m pylint src/
 
 # Training
-python scripts/train.py --config prod.yaml
-python scripts/evaluate.py --model best.pth
+python .senior-computer-vision/scripts/train.py --config prod.yaml
+python .senior-computer-vision/scripts/evaluate.py --model best.pth
 
 # Deployment
 docker build -t service:v1 .
@@ -187,15 +187,15 @@ helm upgrade service ./charts/
 
 # Monitoring
 kubectl logs -f deployment/service
-python scripts/health_check.py
+python .senior-computer-vision/scripts/health_check.py
 ```
 
 ## Resources
 
-- Advanced Patterns: `references/computer_vision_architectures.md`
-- Implementation Guide: `references/object_detection_optimization.md`
-- Technical Reference: `references/production_vision_systems.md`
-- Automation Scripts: `scripts/` directory
+- Advanced Patterns: `.senior-computer-vision/references/computer_vision_architectures.md`
+- Implementation Guide: `.senior-computer-vision/references/object_detection_optimization.md`
+- Technical Reference: `.senior-computer-vision/references/production_vision_systems.md`
+- Automation Scripts: `.senior-computer-vision/scripts/` directory
 
 ## Senior-Level Responsibilities
 

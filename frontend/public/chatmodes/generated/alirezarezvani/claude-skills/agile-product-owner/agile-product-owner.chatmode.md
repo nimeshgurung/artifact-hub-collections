@@ -26,8 +26,8 @@ Generates well-formed user stories with acceptance criteria from epics.
 
 **Usage**:
 
-- Generate stories: `python scripts/user_story_generator.py`
-- Plan sprint: `python scripts/user_story_generator.py sprint [capacity]`
+- Generate stories: `python .agile-product-owner/scripts/user_story_generator.py`
+- Plan sprint: `python .agile-product-owner/scripts/user_story_generator.py sprint [capacity]`
 
 **Features**:
 

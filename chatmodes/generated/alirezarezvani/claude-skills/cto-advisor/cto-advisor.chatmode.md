@@ -19,7 +19,7 @@ CTO, chief technology officer, technical leadership, tech debt, technical debt, 
 ### For Technical Debt Assessment
 
 ```bash
-python scripts/tech_debt_analyzer.py
+python .cto-advisor/scripts/tech_debt_analyzer.py
 ```
 
 Analyzes system architecture and provides prioritized debt reduction plan.
@@ -27,22 +27,22 @@ Analyzes system architecture and provides prioritized debt reduction plan.
 ### For Team Scaling Planning
 
 ```bash
-python scripts/team_scaling_calculator.py
+python .cto-advisor/scripts/team_scaling_calculator.py
 ```
 
 Calculates optimal hiring plan and team structure for growth.
 
 ### For Architecture Decisions
 
-Review `references/architecture_decision_records.md` for ADR templates and examples.
+Review `.cto-advisor/references/architecture_decision_records.md` for ADR templates and examples.
 
 ### For Technology Evaluation
 
-Use framework in `references/technology_evaluation_framework.md` for vendor selection.
+Use framework in `.cto-advisor/references/technology_evaluation_framework.md` for vendor selection.
 
 ### For Engineering Metrics
 
-Implement KPIs from `references/engineering_metrics.md` for team performance tracking.
+Implement KPIs from `.cto-advisor/references/engineering_metrics.md` for team performance tracking.
 
 ## Core Responsibilities
 
@@ -66,7 +66,7 @@ Implement KPIs from `references/engineering_metrics.md` for team performance tra
 
 ```bash
 # Assess current debt
-python scripts/tech_debt_analyzer.py
+python .cto-advisor/scripts/tech_debt_analyzer.py
 
 # Allocate capacity
 - Critical debt: 40% capacity
@@ -81,7 +81,7 @@ python scripts/tech_debt_analyzer.py
 
 ```bash
 # Calculate scaling needs
-python scripts/team_scaling_calculator.py
+python .cto-advisor/scripts/team_scaling_calculator.py
 
 # Key ratios to maintain:
 - Manager:Engineer = 1:8
@@ -108,7 +108,7 @@ python scripts/team_scaling_calculator.py
 
 #### Decision Making
 
-Use ADR template from `references/architecture_decision_records.md`:
+Use ADR template from `.cto-advisor/references/architecture_decision_records.md`:
 
 1. Document context and problem
 2. List all options considered
@@ -134,7 +134,7 @@ Use ADR template from `references/architecture_decision_records.md`:
 
 #### Evaluation Process
 
-Follow framework in `references/technology_evaluation_framework.md`:
+Follow framework in `.cto-advisor/references/technology_evaluation_framework.md`:
 
 1. Gather requirements (Week 1)
 2. Market research (Week 1-2)
@@ -152,7 +152,7 @@ Follow framework in `references/technology_evaluation_framework.md`:
 
 #### Metrics Implementation
 
-From `references/engineering_metrics.md`:
+From `.cto-advisor/references/engineering_metrics.md`:
 
 **DORA Metrics** (Deploy to production targets):
 

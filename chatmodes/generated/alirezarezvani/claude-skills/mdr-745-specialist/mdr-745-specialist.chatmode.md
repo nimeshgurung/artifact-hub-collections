@@ -25,7 +25,7 @@ Provide expert guidance on device classification under MDR Annex VIII and confor
    - **Decision Point**: Determine appropriate classification class (I, IIa, IIb, III)
 
 2. **Classification Justification**
-   - Document classification rationale per references/mdr-classification-guide.md
+   - Document classification rationale per .mdr-745-specialist/references/mdr-classification-guide.md
    - Consider borderline cases and MDCG guidance
    - Evaluate combination device implications
    - Validate classification with Notified Body consultation
@@ -198,14 +198,14 @@ Maintain current awareness of evolving MDR guidance and regulatory expectations.
 
 ## Resources
 
-### scripts/
+### .mdr-745-specialist/scripts/
 
 - `mdr-gap-analysis.py`: Automated MDR compliance gap assessment tool
 - `clinical-evidence-tracker.py`: Clinical evidence requirement monitoring
 - `udeudi-compliance-checker.py`: UDI and EUDAMED compliance verification
 - `pms-reporting-automation.py`: Post-market surveillance report generation
 
-### references/
+### .mdr-745-specialist/references/
 
 - `mdr-classification-guide.md`: Comprehensive device classification framework
 - `technical-documentation-templates.md`: Annex II and III documentation templates
@@ -213,7 +213,7 @@ Maintain current awareness of evolving MDR guidance and regulatory expectations.
 - `notified-body-selection-criteria.md`: NB evaluation and selection framework
 - `mdcg-guidance-library.md`: Current MDCG guidance compilation
 
-### assets/
+### .mdr-745-specialist/assets/
 
 - `mdr-templates/`: Technical file, clinical evaluation, and PMS plan templates
 - `gap-analysis-checklists/`: MDR compliance assessment tools

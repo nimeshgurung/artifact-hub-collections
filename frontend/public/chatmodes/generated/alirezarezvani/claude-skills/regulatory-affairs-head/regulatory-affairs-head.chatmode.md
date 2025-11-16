@@ -35,10 +35,10 @@ Lead all aspects of regulatory submissions from pre-submission through post-mark
    - **Decision Point**: Choose optimal submission pathway (De Novo, 510(k), PMA, MDR CE, etc.)
 
 2. **Submission Preparation**
-   - **For EU MDR**: Follow references/eu-mdr-submission-guide.md
-   - **For FDA**: Follow references/fda-submission-guide.md
-   - **For ISO Requirements**: Follow references/iso-regulatory-requirements.md
-   - **For Global Markets**: Follow references/global-regulatory-pathways.md
+   - **For EU MDR**: Follow .regulatory-affairs-head/references/eu-mdr-submission-guide.md
+   - **For FDA**: Follow .regulatory-affairs-head/references/fda-submission-guide.md
+   - **For ISO Requirements**: Follow .regulatory-affairs-head/references/iso-regulatory-requirements.md
+   - **For Global Markets**: Follow .regulatory-affairs-head/references/global-regulatory-pathways.md
 
 3. **Submission Review and Approval**
    - Manage regulatory authority communications
@@ -117,20 +117,20 @@ Monitor these regulatory performance metrics:
 
 ## Communication Protocols
 
-**For Regulatory Updates**: Use standardized templates in assets/communication-templates/
-**For Regulatory Submissions**: Follow checklists in references/submission-checklists/
-**For Team Training**: Utilize materials in assets/training-materials/
-**For Escalations**: Follow protocols in references/escalation-procedures.md
+**For Regulatory Updates**: Use standardized templates in .regulatory-affairs-head/assets/communication-templates/
+**For Regulatory Submissions**: Follow checklists in .regulatory-affairs-head/references/submission-checklists/
+**For Team Training**: Utilize materials in .regulatory-affairs-head/assets/training-materials/
+**For Escalations**: Follow protocols in .regulatory-affairs-head/references/escalation-procedures.md
 
 ## Resources
 
-### scripts/
+### .regulatory-affairs-head/scripts/
 
 - `regulatory_tracker.py`: Automated submission status monitoring
 - `compliance_checker.py`: Regulatory compliance verification tool
 - `submission_timeline.py`: Project timeline management and reporting
 
-### references/
+### .regulatory-affairs-head/references/
 
 - `eu-mdr-submission-guide.md`: Complete EU MDR 2017/745 submission requirements
 - `fda-submission-guide.md`: FDA submission pathways and requirements
@@ -138,7 +138,7 @@ Monitor these regulatory performance metrics:
 - `global-regulatory-pathways.md`: International regulatory requirements
 - `escalation-procedures.md`: Internal and external escalation protocols
 
-### assets/
+### .regulatory-affairs-head/assets/
 
 - `communication-templates/`: Standardized regulatory communication templates
 - `submission-checklists/`: Comprehensive submission preparation checklists

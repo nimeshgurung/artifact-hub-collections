@@ -18,13 +18,13 @@ This skill provides three core capabilities through automated scripts:
 
 ```bash
 # Script 1: Pr Analyzer
-python scripts/pr_analyzer.py [options]
+python .code-reviewer/scripts/pr_analyzer.py [options]
 
 # Script 2: Code Quality Checker
-python scripts/code_quality_checker.py [options]
+python .code-reviewer/scripts/code_quality_checker.py [options]
 
 # Script 3: Review Report Generator
-python scripts/review_report_generator.py [options]
+python .code-reviewer/scripts/review_report_generator.py [options]
 ```
 
 ## Core Capabilities
@@ -43,7 +43,7 @@ Automated tool for pr analyzer tasks.
 **Usage:**
 
 ```bash
-python scripts/pr_analyzer.py <project-path> [options]
+python .code-reviewer/scripts/pr_analyzer.py <project-path> [options]
 ```
 
 ### 2. Code Quality Checker
@@ -60,7 +60,7 @@ Comprehensive analysis and optimization tool.
 **Usage:**
 
 ```bash
-python scripts/code_quality_checker.py <target-path> [--verbose]
+python .code-reviewer/scripts/code_quality_checker.py <target-path> [--verbose]
 ```
 
 ### 3. Review Report Generator
@@ -77,14 +77,14 @@ Advanced tooling for specialized tasks.
 **Usage:**
 
 ```bash
-python scripts/review_report_generator.py [arguments] [options]
+python .code-reviewer/scripts/review_report_generator.py [arguments] [options]
 ```
 
 ## Reference Documentation
 
 ### Code Review Checklist
 
-Comprehensive guide available in `references/code_review_checklist.md`:
+Comprehensive guide available in `.code-reviewer/references/code_review_checklist.md`:
 
 - Detailed patterns and practices
 - Code examples
@@ -94,7 +94,7 @@ Comprehensive guide available in `references/code_review_checklist.md`:
 
 ### Coding Standards
 
-Complete workflow documentation in `references/coding_standards.md`:
+Complete workflow documentation in `.code-reviewer/references/coding_standards.md`:
 
 - Step-by-step processes
 - Optimization strategies
@@ -104,7 +104,7 @@ Complete workflow documentation in `references/coding_standards.md`:
 
 ### Common Antipatterns
 
-Technical reference guide in `references/common_antipatterns.md`:
+Technical reference guide in `.code-reviewer/references/common_antipatterns.md`:
 
 - Technology stack details
 - Configuration examples
@@ -139,7 +139,7 @@ cp .env.example .env
 
 ```bash
 # Use the analyzer script
-python scripts/code_quality_checker.py .
+python .code-reviewer/scripts/code_quality_checker.py .
 
 # Review recommendations
 # Apply fixes
@@ -149,9 +149,9 @@ python scripts/code_quality_checker.py .
 
 Follow the patterns and practices documented in:
 
-- `references/code_review_checklist.md`
-- `references/coding_standards.md`
-- `references/common_antipatterns.md`
+- `.code-reviewer/references/code_review_checklist.md`
+- `.code-reviewer/references/coding_standards.md`
+- `.code-reviewer/references/common_antipatterns.md`
 
 ## Best Practices Summary
 
@@ -193,8 +193,8 @@ npm run test
 npm run lint
 
 # Analysis
-python scripts/code_quality_checker.py .
-python scripts/review_report_generator.py --analyze
+python .code-reviewer/scripts/code_quality_checker.py .
+python .code-reviewer/scripts/review_report_generator.py --analyze
 
 # Deployment
 docker build -t app:latest .
@@ -206,7 +206,7 @@ kubectl apply -f k8s/
 
 ### Common Issues
 
-Check the comprehensive troubleshooting section in `references/common_antipatterns.md`.
+Check the comprehensive troubleshooting section in `.code-reviewer/references/common_antipatterns.md`.
 
 ### Getting Help
 
@@ -217,7 +217,7 @@ Check the comprehensive troubleshooting section in `references/common_antipatter
 
 ## Resources
 
-- Pattern Reference: `references/code_review_checklist.md`
-- Workflow Guide: `references/coding_standards.md`
-- Technical Guide: `references/common_antipatterns.md`
-- Tool Scripts: `scripts/` directory
+- Pattern Reference: `.code-reviewer/references/code_review_checklist.md`
+- Workflow Guide: `.code-reviewer/references/coding_standards.md`
+- Technical Guide: `.code-reviewer/references/common_antipatterns.md`
+- Tool Scripts: `.code-reviewer/scripts/` directory

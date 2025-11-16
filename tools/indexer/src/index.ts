@@ -36,6 +36,15 @@ export interface ChatmodeIndexDocument {
   readonly chatmodes: readonly IndexedChatmode[];
 }
 
+const SUPPORTING_DIRECTORY_NAMES = [
+  'scripts',
+  'reference',
+  'references',
+  'resources',
+  'examples',
+  'assets',
+];
+
 export async function generateChatmodeIndex(
   options: GenerateChatmodeIndexOptions,
 ): Promise<ChatmodeIndexDocument> {
@@ -92,7 +101,7 @@ async function buildIndexEntry(metadataPath: string, root: string): Promise<Inde
   parseChatmodeDocument(chatmodeContent);
 
   // Discover supporting files (scripts, references, etc.)
-  const supportingFiles = await discoverSupportingFiles(chatmodeDir, root);
+  const supportingFiles = await discoverSupportingFiles(metadata.id, chatmodeDir, root);
 
   const slug = toPosix(relative(root, chatmodeDir));
 
@@ -120,40 +129,63 @@ async function buildIndexEntry(metadataPath: string, root: string): Promise<Inde
   };
 }
 
-async function discoverSupportingFiles(chatmodeDir: string, root: string): Promise<string[]> {
-  const files: string[] = [];
-  const supportingDirs = ['scripts', 'reference', 'references', 'resources', 'examples', 'assets'];
+async function discoverSupportingFiles(
+  chatmodeId: string,
+  chatmodeDir: string,
+  root: string,
+): Promise<string[]> {
+  const collected = new Set<string>();
+  const siblingHiddenDir = join(dirname(chatmodeDir), `.${chatmodeId}`);
 
-  try {
-    const entries = await readdir(chatmodeDir, { withFileTypes: true });
-
-    for (const entry of entries) {
-      const fullPath = join(chatmodeDir, entry.name);
-
-      // Skip metadata.json and .chatmode.md files (already tracked)
-      if (entry.name === 'metadata.json' || entry.name.endsWith('.chatmode.md')) {
-        continue;
-      }
-
-      if (entry.isDirectory()) {
-        // Only include known supporting directories
-        if (supportingDirs.includes(entry.name.toLowerCase())) {
-          const dirFiles = await collectFilesRecursively(fullPath, root);
-          files.push(...dirFiles);
-        }
-      } else if (entry.isFile()) {
-        // Include standalone supporting files (like code-reviewer.md)
-        const ext = entry.name.split('.').pop()?.toLowerCase();
-        if (ext && ['md', 'py', 'js', 'ts', 'yaml', 'yml', 'json', 'xml', 'txt'].includes(ext)) {
-          files.push(toPosix(relative(root, fullPath)));
-        }
-      }
+  const addFiles = (filePaths: readonly string[]): void => {
+    for (const file of filePaths) {
+      collected.add(file);
     }
-  } catch {
-    // If we can't read the directory, return empty array
+  };
+
+  const directoriesToScan = [
+    { path: chatmodeDir, mode: 'inline' as const },
+    { path: siblingHiddenDir, mode: 'hidden' as const },
+  ];
+
+  for (const directory of directoriesToScan) {
+    if (directory.mode === 'hidden') {
+      const hiddenFiles = await collectFilesRecursively(directory.path, root);
+      addFiles(hiddenFiles);
+      continue;
+    }
+
+    try {
+      const entries = await readdir(directory.path, { withFileTypes: true });
+
+      for (const entry of entries) {
+        const fullPath = join(directory.path, entry.name);
+
+        if (entry.name === 'metadata.json' || entry.name.endsWith('.chatmode.md')) {
+          continue;
+        }
+
+        if (entry.isDirectory()) {
+          const normalized = entry.name.toLowerCase();
+          const isSupported = SUPPORTING_DIRECTORY_NAMES.includes(normalized);
+
+          if (isSupported) {
+            const dirFiles = await collectFilesRecursively(fullPath, root);
+            addFiles(dirFiles);
+          }
+        } else if (entry.isFile()) {
+          const ext = entry.name.split('.').pop()?.toLowerCase();
+          if (ext && ['md', 'py', 'js', 'ts', 'yaml', 'yml', 'json', 'xml', 'txt'].includes(ext)) {
+            addFiles([toPosix(relative(root, fullPath))]);
+          }
+        }
+      }
+    } catch {
+      // Ignore errors when the inline directory can't be read
+    }
   }
 
-  return files.sort();
+  return Array.from(collected).sort();
 }
 
 async function collectFilesRecursively(dir: string, root: string): Promise<string[]> {
@@ -182,3 +214,4 @@ async function collectFilesRecursively(dir: string, root: string): Promise<strin
 function toPosix(path: string): string {
   return path.replace(/\\/gu, '/');
 }
+

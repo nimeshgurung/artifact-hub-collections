@@ -16,13 +16,13 @@ World-class senior ml/ai engineer skill for production-grade AI/ML/Data systems.
 
 ```bash
 # Core Tool 1
-python scripts/model_deployment_pipeline.py --input data/ --output results/
+python .senior-ml-engineer/scripts/model_deployment_pipeline.py --input data/ --output results/
 
 # Core Tool 2
-python scripts/rag_system_builder.py --target project/ --analyze
+python .senior-ml-engineer/scripts/rag_system_builder.py --target project/ --analyze
 
 # Core Tool 3
-python scripts/ml_monitoring_suite.py --config config.yaml --deploy
+python .senior-ml-engineer/scripts/ml_monitoring_suite.py --config config.yaml --deploy
 ```
 
 ## Core Expertise
@@ -54,7 +54,7 @@ This skill covers world-class capabilities in:
 
 ### 1. Mlops Production Patterns
 
-Comprehensive guide available in `references/mlops_production_patterns.md` covering:
+Comprehensive guide available in `.senior-ml-engineer/references/mlops_production_patterns.md` covering:
 
 - Advanced patterns and best practices
 - Production implementation strategies
@@ -65,7 +65,7 @@ Comprehensive guide available in `references/mlops_production_patterns.md` cover
 
 ### 2. Llm Integration Guide
 
-Complete workflow documentation in `references/llm_integration_guide.md` including:
+Complete workflow documentation in `.senior-ml-engineer/references/llm_integration_guide.md` including:
 
 - Step-by-step processes
 - Architecture design patterns
@@ -75,7 +75,7 @@ Complete workflow documentation in `references/llm_integration_guide.md` includi
 
 ### 3. Rag System Architecture
 
-Technical reference guide in `references/rag_system_architecture.md` with:
+Technical reference guide in `.senior-ml-engineer/references/rag_system_architecture.md` with:
 
 - System design principles
 - Implementation examples
@@ -177,8 +177,8 @@ python -m black src/
 python -m pylint src/
 
 # Training
-python scripts/train.py --config prod.yaml
-python scripts/evaluate.py --model best.pth
+python .senior-ml-engineer/scripts/train.py --config prod.yaml
+python .senior-ml-engineer/scripts/evaluate.py --model best.pth
 
 # Deployment
 docker build -t service:v1 .
@@ -187,15 +187,15 @@ helm upgrade service ./charts/
 
 # Monitoring
 kubectl logs -f deployment/service
-python scripts/health_check.py
+python .senior-ml-engineer/scripts/health_check.py
 ```
 
 ## Resources
 
-- Advanced Patterns: `references/mlops_production_patterns.md`
-- Implementation Guide: `references/llm_integration_guide.md`
-- Technical Reference: `references/rag_system_architecture.md`
-- Automation Scripts: `scripts/` directory
+- Advanced Patterns: `.senior-ml-engineer/references/mlops_production_patterns.md`
+- Implementation Guide: `.senior-ml-engineer/references/llm_integration_guide.md`
+- Technical Reference: `.senior-ml-engineer/references/rag_system_architecture.md`
+- Automation Scripts: `.senior-ml-engineer/scripts/` directory
 
 ## Senior-Level Responsibilities
 

@@ -120,9 +120,9 @@ Design and implement comprehensive electronic document management systems ensuri
    - **Decision Point**: Select DMS technology and implementation approach
 
 2. **System Design and Configuration**
-   - **For Document Storage**: Follow references/dms-storage-design.md
-   - **For Workflow Management**: Follow references/workflow-automation.md
-   - **For Integration**: Follow references/system-integration-guide.md
+   - **For Document Storage**: Follow .quality-documentation-manager/references/dms-storage-design.md
+   - **For Workflow Management**: Follow .quality-documentation-manager/references/workflow-automation.md
+   - **For Integration**: Follow .quality-documentation-manager/references/system-integration-guide.md
    - User interface design and experience optimization
 
 3. **System Validation and Deployment**
@@ -278,14 +278,14 @@ Implement industry best practices ensuring documentation excellence and regulato
 
 ## Resources
 
-### scripts/
+### .quality-documentation-manager/scripts/
 
 - `document-control-dashboard.py`: Comprehensive document management performance monitoring
 - `change-control-automation.py`: Document change workflow automation and tracking
 - `regulatory-doc-validator.py`: Regulatory documentation compliance verification
 - `dms-performance-monitor.py`: Document management system performance optimization
 
-### references/
+### .quality-documentation-manager/references/
 
 - `document-control-procedures.md`: Comprehensive document control implementation guide
 - `regulatory-documentation-standards.md`: Multi-jurisdictional documentation requirements
@@ -293,7 +293,7 @@ Implement industry best practices ensuring documentation excellence and regulato
 - `workflow-automation.md`: Document workflow optimization and automation
 - `21cfr11-compliance-guide.md`: Electronic signature and record compliance framework
 
-### assets/
+### .quality-documentation-manager/assets/
 
 - `document-templates/`: Standardized document templates and formats
 - `change-control-forms/`: Change request and approval documentation templates
