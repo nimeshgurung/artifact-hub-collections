@@ -135,7 +135,7 @@ To publish chatmodes for the extension, you need:
     "downloads": 1234,
     "rating": 4.8,
     "lastUpdated": "2025-11-13T19:42:37.219Z",
-    "tools": ["edit/editFile", "search", "runCommands"],
+    "tools": ["edit", "search", "runCommands"],
     "model": "GPT-4o"
   }
 }
@@ -148,7 +148,7 @@ To publish chatmodes for the extension, you need:
 ```markdown
 ---
 description: 'Concise description (under 100 chars recommended)'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 
@@ -170,13 +170,13 @@ Your chatmode instructions go here...
 Must use these exact names (VSCode chatmode standard):
 
 ```json
-["edit/editFile", "search", "runCommands"]
+["edit", "search", "runCommands"]
 ```
 
 **DO NOT USE:**
 
 - ❌ `"codebase"` → Use `"search"` instead
-- ❌ `"editFiles"` → Use `"edit/editFile"` (singular!)
+- ❌ `"editFiles"` → Use `"edit"` (singular!)
 - ❌ `"terminal"` → Use `"runCommands"` instead
 
 ### Valid Model Names
@@ -325,11 +325,11 @@ my-chatmodes-repo/
 ```yaml
 # WRONG - tools as YAML list
 tools:
-  - edit/editFile
+  - edit
   - search
 
 # CORRECT - tools as inline array
-tools: ["edit/editFile", "search", "runCommands"]
+tools: ["edit", "search", "runCommands"]
 ```
 
 ```yaml
@@ -397,7 +397,7 @@ Create `.chatmode.md` file with proper frontmatter:
 ```markdown
 ---
 description: 'Short description under 100 chars'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 
@@ -777,7 +777,7 @@ Before publishing your catalog:
 - [ ] All versions use semver (X.Y.Z)
 - [ ] All file paths are accessible via HTTP
 - [ ] Chatmode files have proper frontmatter
-- [ ] Tools use correct names: `edit/editFile`, `search`, `runCommands`
+- [ ] Tools use correct names: `edit`, `search`, `runCommands`
 - [ ] Model uses correct format: `GPT-4o`
 - [ ] Supporting files are listed in `supportingFiles` array
 - [ ] No placeholder files included

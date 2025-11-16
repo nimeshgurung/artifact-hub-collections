@@ -45,7 +45,7 @@ export interface ConvertedSkillResult {
 const DEFAULT_AUTHOR = 'Adapted from obra/superpowers';
 const DEFAULT_VERSION = '1.0.0';
 const DEFAULT_MODEL = 'GPT-4o';
-const DEFAULT_TOOLS = ['edit/editFile', 'search', 'runCommands'];
+const DEFAULT_TOOLS = ['edit', 'search', 'runCommands'];
 const DEFAULT_LICENSE = 'Unknown';
 
 export async function convertSkillDocument(

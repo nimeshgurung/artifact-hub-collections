@@ -1,6 +1,6 @@
 ---
 description: 'Comprehensive PDF manipulation toolkit for extracting text and tables, creating new PDFs,...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

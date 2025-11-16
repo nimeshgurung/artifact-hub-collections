@@ -1,6 +1,6 @@
 ---
 description: 'Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes -...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

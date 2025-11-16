@@ -434,7 +434,7 @@ function validateArtifacts(
 
     // Validate metadata.tools if present (chatmode-specific)
     if (artifact.type === 'chatmode' && artifact.metadata?.tools) {
-      const validTools = ['edit/editFile', 'search', 'runCommands'];
+      const validTools = ['edit', 'search', 'runCommands'];
       const tools = artifact.metadata.tools;
 
       if (!Array.isArray(tools)) {
@@ -456,7 +456,7 @@ function validateArtifacts(
           } else if (tool === 'editFiles') {
             errors.push({
               path: `${basePath}.metadata.tools[${toolIndex.toString()}]`,
-              message: 'Use "edit/editFile" (singular) instead of "editFiles"',
+              message: 'Use "edit" (singular) instead of "editFiles"',
               severity: 'error',
             });
           } else if (tool === 'terminal') {

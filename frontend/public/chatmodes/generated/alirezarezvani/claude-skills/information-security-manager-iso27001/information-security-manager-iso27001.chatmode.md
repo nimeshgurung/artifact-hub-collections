@@ -1,6 +1,6 @@
 ---
 description: 'Senior Information Security Manager specializing in ISO 27001 and ISO 27002 implementation for...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

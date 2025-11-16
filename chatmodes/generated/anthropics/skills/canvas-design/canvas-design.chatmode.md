@@ -1,6 +1,6 @@
 ---
 description: 'Create beautiful visual art in .png and .pdf documents using design philosophy.'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

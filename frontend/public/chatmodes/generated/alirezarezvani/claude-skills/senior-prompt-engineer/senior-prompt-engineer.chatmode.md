@@ -1,6 +1,6 @@
 ---
 description: 'World-class prompt engineering skill for LLM optimization, prompt patterns, structured outputs,...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

@@ -1,6 +1,6 @@
 ---
 description: '"Comprehensive spreadsheet creation, editing, and analysis with support for formulas, formatting,...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

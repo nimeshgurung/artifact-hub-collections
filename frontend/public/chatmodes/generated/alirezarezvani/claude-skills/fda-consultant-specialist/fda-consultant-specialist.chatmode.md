@@ -1,6 +1,6 @@
 ---
 description: 'Senior FDA consultant and specialist for medical device companies including HIPAA compliance and...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

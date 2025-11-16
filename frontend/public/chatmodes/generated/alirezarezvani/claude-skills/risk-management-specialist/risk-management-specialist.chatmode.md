@@ -1,6 +1,6 @@
 ---
 description: 'Senior Risk Management specialist for medical device companies implementing ISO 14971 risk...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

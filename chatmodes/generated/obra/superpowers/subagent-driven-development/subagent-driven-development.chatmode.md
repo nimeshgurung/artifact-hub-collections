@@ -1,6 +1,6 @@
 ---
 description: 'Use when executing implementation plans with independent tasks in the current session -...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

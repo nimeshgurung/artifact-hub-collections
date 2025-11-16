@@ -1,6 +1,6 @@
 ---
 description: 'Use when facing 3+ independent failures that can be investigated without shared state or...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

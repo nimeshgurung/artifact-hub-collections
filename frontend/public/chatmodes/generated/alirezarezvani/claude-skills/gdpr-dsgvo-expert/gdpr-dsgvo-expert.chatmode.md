@@ -1,6 +1,6 @@
 ---
 description: 'Senior GDPR/DSGVO expert and internal/external auditor for data protection compliance.'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

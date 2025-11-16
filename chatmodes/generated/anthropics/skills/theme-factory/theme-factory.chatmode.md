@@ -1,6 +1,6 @@
 ---
 description: 'Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

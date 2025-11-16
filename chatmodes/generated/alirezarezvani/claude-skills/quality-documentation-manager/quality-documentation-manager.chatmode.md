@@ -1,6 +1,6 @@
 ---
 description: 'Senior Quality Documentation Manager for comprehensive documentation control and regulatory...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

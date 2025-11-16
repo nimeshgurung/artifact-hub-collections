@@ -1,6 +1,6 @@
 ---
 description: 'Use when writing or changing tests, adding mocks, or tempted to add test-only methods to...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

@@ -1,6 +1,6 @@
 ---
 description: 'Use when creating or editing skills, before deployment, to verify they work under pressure and...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

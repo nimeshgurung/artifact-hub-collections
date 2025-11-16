@@ -1,6 +1,6 @@
 ---
 description: 'Comprehensive frontend development skill for building modern, performant web applications using...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

@@ -1,6 +1,6 @@
 ---
 description: 'Senior ISMS Audit Expert for internal and external information security management system...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

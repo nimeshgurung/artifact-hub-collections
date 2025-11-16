@@ -1,6 +1,6 @@
 ---
 description: 'A set of resources to help me write all kinds of internal communications, using the formats that...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

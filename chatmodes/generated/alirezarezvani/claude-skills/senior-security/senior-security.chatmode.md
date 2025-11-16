@@ -1,6 +1,6 @@
 ---
 description: 'Comprehensive security engineering skill for application security, penetration testing, security...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

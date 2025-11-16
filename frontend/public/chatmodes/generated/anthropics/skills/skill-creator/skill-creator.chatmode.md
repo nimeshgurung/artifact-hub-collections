@@ -1,6 +1,6 @@
 ---
 description: 'Guide for creating effective skills. This skill should be used when users want to create a new...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

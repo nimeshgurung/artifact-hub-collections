@@ -1,6 +1,6 @@
 ---
 description: 'Use when design is complete and you need detailed implementation tasks for engineers with zero...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

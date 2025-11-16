@@ -1,6 +1,6 @@
 ---
 description: 'Use when starting any conversation - establishes mandatory workflows for finding and using...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

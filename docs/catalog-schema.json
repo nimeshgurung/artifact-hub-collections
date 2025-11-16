@@ -308,7 +308,7 @@
                   "type": "string"
                 },
                 "description": "Tools available in chatmode",
-                "example": ["edit/editFile", "search", "runCommands"]
+                "example": ["edit", "search", "runCommands"]
               },
               "model": {
                 "type": "string",

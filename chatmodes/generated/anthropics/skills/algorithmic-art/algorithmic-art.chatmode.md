@@ -1,6 +1,6 @@
 ---
 description: 'Creating algorithmic art using p5.js with seeded randomness and interactive parameter...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

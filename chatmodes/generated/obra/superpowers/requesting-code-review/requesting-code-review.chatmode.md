@@ -1,6 +1,6 @@
 ---
 description: 'Use when completing tasks, implementing major features, or before merging to verify work meets...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

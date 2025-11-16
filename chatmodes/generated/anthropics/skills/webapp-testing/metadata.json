@@ -6,7 +6,7 @@
   "category": "Testing",
   "tags": ["Testing"],
   "difficulty": "introductory",
-  "tools": ["edit/editFile", "search", "runCommands"],
+  "tools": ["edit", "search", "runCommands"],
   "model": "GPT-4o",
   "author": "Adapted from obra/superpowers",
   "license": "Complete terms in LICENSE.txt",

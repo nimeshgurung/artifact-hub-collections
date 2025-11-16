@@ -1,6 +1,6 @@
 ---
 description: 'Executive leadership guidance for strategic decision-making, organizational development, and...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

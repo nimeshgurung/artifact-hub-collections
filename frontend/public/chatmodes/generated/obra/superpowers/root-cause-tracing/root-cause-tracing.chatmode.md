@@ -1,6 +1,6 @@
 ---
 description: 'Use when errors occur deep in execution and you need to trace back to find the original trigger -...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

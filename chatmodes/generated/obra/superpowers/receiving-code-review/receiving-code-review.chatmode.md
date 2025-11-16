@@ -1,6 +1,6 @@
 ---
 description: 'Use when receiving code review feedback, before implementing suggestions, especially if feedback...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

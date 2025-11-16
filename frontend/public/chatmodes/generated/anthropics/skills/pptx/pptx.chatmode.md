@@ -1,6 +1,6 @@
 ---
 description: '"Presentation creation, editing, and analysis. When Claude needs to work with presentations...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

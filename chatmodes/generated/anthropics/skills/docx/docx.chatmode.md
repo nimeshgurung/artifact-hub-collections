@@ -1,6 +1,6 @@
 ---
 description: '"Comprehensive document creation, editing, and analysis with support for tracked changes,...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

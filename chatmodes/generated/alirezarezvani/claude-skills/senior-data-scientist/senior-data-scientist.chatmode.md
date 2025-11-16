@@ -1,6 +1,6 @@
 ---
 description: 'World-class data science skill for statistical modeling, experimentation, causal inference, and...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

@@ -1,6 +1,6 @@
 ---
 description: 'Agile product ownership toolkit for Senior Product Owner including INVEST-compliant user story...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

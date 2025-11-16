@@ -1,6 +1,6 @@
 ---
 description: 'Senior CAPA Officer specialist for managing Corrective and Preventive Actions within Quality...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

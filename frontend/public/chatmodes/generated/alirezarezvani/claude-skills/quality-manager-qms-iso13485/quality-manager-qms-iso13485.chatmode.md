@@ -1,6 +1,6 @@
 ---
 description: 'ISO 13485 Quality Management System specialist for medical device companies.'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

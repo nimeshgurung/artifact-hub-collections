@@ -1,6 +1,6 @@
 ---
 description: 'Multi-channel demand generation, paid media optimization, SEO strategy, and partnership programs...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

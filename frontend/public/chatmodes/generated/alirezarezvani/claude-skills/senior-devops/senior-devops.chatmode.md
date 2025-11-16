@@ -1,6 +1,6 @@
 ---
 description: 'Comprehensive DevOps skill for CI/CD, infrastructure automation, containerization, and cloud...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

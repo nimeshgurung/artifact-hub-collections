@@ -1,6 +1,6 @@
 ---
 description: 'Toolkit for interacting with and testing local web applications using Playwright.'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

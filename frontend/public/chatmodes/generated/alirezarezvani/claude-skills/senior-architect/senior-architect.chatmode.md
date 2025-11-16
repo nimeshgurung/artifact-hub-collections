@@ -1,6 +1,6 @@
 ---
 description: 'Comprehensive software architecture skill for designing scalable, maintainable systems using...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

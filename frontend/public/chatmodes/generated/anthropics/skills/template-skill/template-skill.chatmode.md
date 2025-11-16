@@ -1,6 +1,6 @@
 ---
 description: 'Replace with description of the skill and when Claude should use it.'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

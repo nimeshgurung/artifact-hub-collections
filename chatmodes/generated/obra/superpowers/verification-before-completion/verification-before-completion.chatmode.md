@@ -1,6 +1,6 @@
 ---
 description: 'Use when about to claim work is complete, fixed, or passing, before committing or creating PRs -...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

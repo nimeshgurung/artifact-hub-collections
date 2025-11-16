@@ -56,7 +56,7 @@ For each chatmode:
 ```yaml
 ---
 description: 'Brief description (under 100 chars)'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 # Chatmode Title
@@ -66,7 +66,7 @@ Your instructions here...
 
 **IMPORTANT - Use exact tool names:**
 
-- ✅ `"edit/editFile"` (singular!)
+- ✅ `"edit"` (singular!)
 - ✅ `"search"`
 - ✅ `"runCommands"`
 - ❌ NOT `"editFiles"`, `"codebase"`, or `"terminal"`
@@ -140,7 +140,7 @@ tools:
   - terminal
 
 # CORRECT
-tools: ["edit/editFile", "search", "runCommands"]
+tools: ["edit", "search", "runCommands"]
 ```
 
 ### ❌ Wrong Array Format
@@ -148,11 +148,11 @@ tools: ["edit/editFile", "search", "runCommands"]
 ```yaml
 # WRONG - YAML list format
 tools:
-  - edit/editFile
+  - edit
   - search
 
 # CORRECT - Inline array
-tools: ["edit/editFile", "search", "runCommands"]
+tools: ["edit", "search", "runCommands"]
 ```
 
 ### ❌ Wrong Model Format

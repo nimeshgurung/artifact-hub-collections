@@ -1,6 +1,6 @@
 ---
 description: 'Comprehensive SecOps skill for application security, vulnerability management, compliance, and...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

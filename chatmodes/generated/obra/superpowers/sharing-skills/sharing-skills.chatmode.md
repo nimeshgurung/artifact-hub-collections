@@ -1,6 +1,6 @@
 ---
 description: "Use when you've developed a broadly useful skill and want to contribute it upstream via pull..."
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

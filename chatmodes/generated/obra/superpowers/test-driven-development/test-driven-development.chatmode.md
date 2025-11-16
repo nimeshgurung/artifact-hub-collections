@@ -1,6 +1,6 @@
 ---
 description: 'Use when implementing any feature or bugfix, before writing implementation code - write the test...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

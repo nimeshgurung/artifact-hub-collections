@@ -1,6 +1,6 @@
 ---
 description: 'Technical leadership guidance for engineering teams, architecture decisions, and technology...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

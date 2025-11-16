@@ -1,6 +1,6 @@
 ---
 description: 'Use when partner provides a complete implementation plan to execute in controlled batches with...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

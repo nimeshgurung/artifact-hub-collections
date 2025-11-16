@@ -1,6 +1,6 @@
 ---
 description: 'Use when starting feature work that needs isolation from current workspace or before executing...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

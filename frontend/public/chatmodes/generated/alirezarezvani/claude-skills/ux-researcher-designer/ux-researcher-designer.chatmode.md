@@ -1,6 +1,6 @@
 ---
 description: 'UX research and design toolkit for Senior UX Designer/Researcher including data-driven persona...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

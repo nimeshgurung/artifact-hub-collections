@@ -1,6 +1,6 @@
 ---
 description: 'Senior Regulatory Affairs Manager expertise for HealthTech and MedTech companies.'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

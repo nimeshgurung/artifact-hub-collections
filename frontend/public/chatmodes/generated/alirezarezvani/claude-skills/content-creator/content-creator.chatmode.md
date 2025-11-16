@@ -1,6 +1,6 @@
 ---
 description: 'Create SEO-optimized marketing content with consistent brand voice.'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

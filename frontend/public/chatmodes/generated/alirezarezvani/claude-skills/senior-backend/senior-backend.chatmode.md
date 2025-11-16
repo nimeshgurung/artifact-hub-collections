@@ -1,6 +1,6 @@
 ---
 description: 'Comprehensive backend development skill for building scalable backend systems using NodeJS,...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

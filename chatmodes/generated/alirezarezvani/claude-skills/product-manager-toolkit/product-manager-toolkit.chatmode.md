@@ -1,6 +1,6 @@
 ---
 description: 'Comprehensive toolkit for product managers including RICE prioritization, customer interview...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

@@ -1,6 +1,6 @@
 ---
 description: 'World-class computer vision skill for image/video processing, object detection, segmentation, and...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

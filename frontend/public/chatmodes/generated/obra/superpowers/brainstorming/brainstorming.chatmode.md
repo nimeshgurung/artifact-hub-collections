@@ -1,6 +1,6 @@
 ---
 description: 'Use when creating or developing, before writing code or implementation plans - refines rough...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

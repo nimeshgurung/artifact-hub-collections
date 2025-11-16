@@ -1,6 +1,6 @@
 ---
 description: 'Senior QMS Audit Expert for internal and external quality management system auditing.'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 

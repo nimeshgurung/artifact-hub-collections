@@ -1,6 +1,6 @@
 ---
 description: 'Use when implementation is complete, all tests pass, and you need to decide how to integrate the...'
-tools: ['edit/editFile', 'search', 'runCommands']
+tools: ['edit', 'search', 'runCommands']
 model: GPT-4o
 ---
 
