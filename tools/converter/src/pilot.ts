@@ -391,7 +391,9 @@ function buildChatmodeMetadata(
   const tools = options.tools ? [...options.tools] : [...DEFAULT_TOOLS];
   const description = normaliseDescription(parsed.metadata.description);
   const summary = buildOverview(parsed.metadata.description);
-  const category = mapCategory(parsed.metadata.category ?? 'general');
+  // Infer category from name and description if not provided
+  const inferenceText = `${name} ${parsed.metadata.description}`.toLowerCase();
+  const category = mapCategory(parsed.metadata.category ?? inferenceText);
   const tags = ensureTags(parsed.metadata.tags ?? [], id, category);
   const difficulty = mapDifficulty(category, tags);
   const sourceLink = parsed.metadata.source ?? fallbackSource ?? '';
@@ -569,6 +571,16 @@ function mapCategory(rawCategory: string): SkillCategory {
   const normalised = rawCategory.trim().toLowerCase();
 
   // Map to new 5-tag taxonomy for software engineering
+  // Check AI Engineering first since it's more specific
+  if (
+    normalised.includes('ai') ||
+    normalised.includes('ml') ||
+    normalised.includes('prompt') ||
+    normalised.includes('mcp') ||
+    normalised.includes('llm')
+  ) {
+    return 'AI Engineering';
+  }
   if (normalised.includes('test') || normalised.includes('qa')) {
     return 'Testing';
   }
@@ -590,15 +602,6 @@ function mapCategory(rawCategory: string): SkillCategory {
     normalised.includes('security')
   ) {
     return 'Code Quality';
-  }
-  if (
-    normalised.includes('ai') ||
-    normalised.includes('ml') ||
-    normalised.includes('prompt') ||
-    normalised.includes('mcp') ||
-    normalised.includes('llm')
-  ) {
-    return 'AI Engineering';
   }
   if (
     normalised.includes('product') ||

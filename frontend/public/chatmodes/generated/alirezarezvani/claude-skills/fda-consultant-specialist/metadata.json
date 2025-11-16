@@ -3,8 +3,8 @@
   "name": "Senior FDA Consultant and Specialist",
   "summary": "Senior FDA consultant and specialist for medical device companies including HIPAA compliance and requirement management.",
   "description": "Senior FDA consultant and specialist for medical device companies including HIPAA compliance and...",
-  "category": "Product",
-  "tags": ["Product"],
+  "category": "CI CD Pipeline",
+  "tags": ["CI CD Pipeline"],
   "difficulty": "introductory",
   "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
@@ -17,5 +17,5 @@
     "repository": "claude-skills",
     "path": "ra-qm-team/fda-consultant-specialist"
   },
-  "updatedAt": "2025-11-13T20:01:40.386Z"
+  "updatedAt": "2025-11-16T17:14:59.022Z"
 }

@@ -3,8 +3,8 @@
   "name": "Writing Skills",
   "summary": "Use when creating new skills, editing existing skills, or verifying skills work before deployment - applies TDD to process documentation by testing with...",
   "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment...",
-  "category": "Product",
-  "tags": ["Product"],
+  "category": "AI Engineering",
+  "tags": ["AI Engineering"],
   "difficulty": "introductory",
   "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
@@ -17,5 +17,5 @@
     "repository": "superpowers",
     "path": "skills/writing-skills"
   },
-  "updatedAt": "2025-11-13T20:01:40.859Z"
+  "updatedAt": "2025-11-16T17:14:59.178Z"
 }

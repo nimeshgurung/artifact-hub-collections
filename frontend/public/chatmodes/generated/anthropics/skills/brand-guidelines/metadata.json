@@ -3,8 +3,8 @@
   "name": "Anthropic Brand Styling",
   "summary": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel.",
   "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit...",
-  "category": "Product",
-  "tags": ["Product"],
+  "category": "CI CD Pipeline",
+  "tags": ["CI CD Pipeline"],
   "difficulty": "introductory",
   "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
@@ -17,5 +17,5 @@
     "repository": "skills",
     "path": "brand-guidelines"
   },
-  "updatedAt": "2025-11-13T20:01:40.476Z"
+  "updatedAt": "2025-11-16T17:14:59.072Z"
 }

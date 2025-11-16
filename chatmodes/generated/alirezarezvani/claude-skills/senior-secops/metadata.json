@@ -3,8 +3,8 @@
   "name": "Senior Secops",
   "summary": "Comprehensive SecOps skill for application security, vulnerability management, compliance, and secure development practices.",
   "description": "Comprehensive SecOps skill for application security, vulnerability management, compliance, and...",
-  "category": "Product",
-  "tags": ["Product"],
+  "category": "Code Quality",
+  "tags": ["Code Quality"],
   "difficulty": "introductory",
   "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
@@ -17,5 +17,5 @@
     "repository": "claude-skills",
     "path": "engineering-team/senior-secops"
   },
-  "updatedAt": "2025-11-13T20:01:40.231Z"
+  "updatedAt": "2025-11-16T17:14:58.973Z"
 }

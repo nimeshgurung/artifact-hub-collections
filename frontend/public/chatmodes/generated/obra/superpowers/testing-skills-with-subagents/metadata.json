@@ -3,8 +3,8 @@
   "name": "Testing Skills With Subagents",
   "summary": "Use when creating or editing skills, before deployment, to verify they work under pressure and resist rationalization - applies RED-GREEN-REFACTOR cycle to...",
   "description": "Use when creating or editing skills, before deployment, to verify they work under pressure and...",
-  "category": "Product",
-  "tags": ["Product"],
+  "category": "AI Engineering",
+  "tags": ["AI Engineering"],
   "difficulty": "introductory",
   "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
@@ -17,5 +17,5 @@
     "repository": "superpowers",
     "path": "skills/testing-skills-with-subagents"
   },
-  "updatedAt": "2025-11-13T20:01:40.825Z"
+  "updatedAt": "2025-11-16T17:14:59.169Z"
 }

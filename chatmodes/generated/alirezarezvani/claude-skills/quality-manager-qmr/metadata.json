@@ -3,8 +3,8 @@
   "name": "Senior Quality Manager Responsible Person (QMR)",
   "summary": "Senior Quality Manager Responsible Person (QMR) for HealthTech and MedTech companies.",
   "description": "Senior Quality Manager Responsible Person (QMR) for HealthTech and MedTech companies.",
-  "category": "Product",
-  "tags": ["Product"],
+  "category": "Code Quality",
+  "tags": ["Code Quality"],
   "difficulty": "introductory",
   "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
@@ -17,5 +17,5 @@
     "repository": "claude-skills",
     "path": "ra-qm-team/quality-manager-qmr"
   },
-  "updatedAt": "2025-11-13T20:01:40.432Z"
+  "updatedAt": "2025-11-16T17:14:59.044Z"
 }

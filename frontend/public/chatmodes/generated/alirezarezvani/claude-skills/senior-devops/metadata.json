@@ -3,8 +3,8 @@
   "name": "Senior Devops",
   "summary": "Comprehensive DevOps skill for CI/CD, infrastructure automation, containerization, and cloud platforms (AWS, GCP, Azure).",
   "description": "Comprehensive DevOps skill for CI/CD, infrastructure automation, containerization, and cloud...",
-  "category": "Product",
-  "tags": ["Product"],
+  "category": "AI Engineering",
+  "tags": ["AI Engineering"],
   "difficulty": "introductory",
   "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
@@ -17,5 +17,5 @@
     "repository": "claude-skills",
     "path": "engineering-team/senior-devops"
   },
-  "updatedAt": "2025-11-13T20:01:40.078Z"
+  "updatedAt": "2025-11-16T17:14:58.922Z"
 }

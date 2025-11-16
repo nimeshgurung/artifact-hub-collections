@@ -3,8 +3,8 @@
   "name": "UX Researcher & Designer",
   "summary": "UX research and design toolkit for Senior UX Designer/Researcher including data-driven persona generation, journey mapping, usability testing frameworks, and...",
   "description": "UX research and design toolkit for Senior UX Designer/Researcher including data-driven persona...",
-  "category": "Product",
-  "tags": ["Product"],
+  "category": "Testing",
+  "tags": ["Testing"],
   "difficulty": "introductory",
   "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
@@ -17,5 +17,5 @@
     "repository": "claude-skills",
     "path": "product-team/ux-researcher-designer"
   },
-  "updatedAt": "2025-11-13T20:01:40.320Z"
+  "updatedAt": "2025-11-16T17:14:59.017Z"
 }

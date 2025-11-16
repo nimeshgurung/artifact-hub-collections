@@ -3,8 +3,8 @@
   "name": "Skill Creator",
   "summary": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Claude's...",
   "description": "Guide for creating effective skills. This skill should be used when users want to create a new...",
-  "category": "Product",
-  "tags": ["Product"],
+  "category": "CI CD Pipeline",
+  "tags": ["CI CD Pipeline"],
   "difficulty": "introductory",
   "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
@@ -17,5 +17,5 @@
     "repository": "skills",
     "path": "skill-creator"
   },
-  "updatedAt": "2025-11-13T20:01:40.624Z"
+  "updatedAt": "2025-11-16T17:14:59.128Z"
 }

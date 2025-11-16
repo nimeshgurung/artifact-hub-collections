@@ -3,8 +3,8 @@
   "name": "Senior QMS Audit Expert",
   "summary": "Senior QMS Audit Expert for internal and external quality management system auditing.",
   "description": "Senior QMS Audit Expert for internal and external quality management system auditing.",
-  "category": "Product",
-  "tags": ["Product"],
+  "category": "Code Quality",
+  "tags": ["Code Quality"],
   "difficulty": "introductory",
   "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
@@ -17,5 +17,5 @@
     "repository": "claude-skills",
     "path": "ra-qm-team/qms-audit-expert"
   },
-  "updatedAt": "2025-11-13T20:01:40.419Z"
+  "updatedAt": "2025-11-16T17:14:59.036Z"
 }

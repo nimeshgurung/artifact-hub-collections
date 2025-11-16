@@ -3,8 +3,8 @@
   "name": "Senior MDR 2017/745 Specialist and Consultant",
   "summary": "EU MDR 2017/745 regulation specialist and consultant for medical device requirement management.",
   "description": "EU MDR 2017/745 regulation specialist and consultant for medical device requirement management.",
-  "category": "Product",
-  "tags": ["Product"],
+  "category": "CI CD Pipeline",
+  "tags": ["CI CD Pipeline"],
   "difficulty": "introductory",
   "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
@@ -17,5 +17,5 @@
     "repository": "claude-skills",
     "path": "ra-qm-team/mdr-745-specialist"
   },
-  "updatedAt": "2025-11-13T20:01:40.413Z"
+  "updatedAt": "2025-11-16T17:14:59.033Z"
 }

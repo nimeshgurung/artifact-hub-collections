@@ -3,8 +3,8 @@
   "name": "MCP Server Development Guide",
   "summary": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools.",
   "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact...",
-  "category": "Product",
-  "tags": ["Product"],
+  "category": "AI Engineering",
+  "tags": ["AI Engineering"],
   "difficulty": "introductory",
   "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
@@ -17,5 +17,5 @@
     "repository": "skills",
     "path": "mcp-builder"
   },
-  "updatedAt": "2025-11-13T20:01:40.596Z"
+  "updatedAt": "2025-11-16T17:14:59.118Z"
 }

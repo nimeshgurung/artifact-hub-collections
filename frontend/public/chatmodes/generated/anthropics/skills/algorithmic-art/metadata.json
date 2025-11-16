@@ -3,8 +3,8 @@
   "name": "Chatmode Skill",
   "summary": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration.",
   "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter...",
-  "category": "Product",
-  "tags": ["Product"],
+  "category": "Code Quality",
+  "tags": ["Code Quality"],
   "difficulty": "introductory",
   "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
@@ -17,5 +17,5 @@
     "repository": "skills",
     "path": "algorithmic-art"
   },
-  "updatedAt": "2025-11-13T20:01:40.461Z"
+  "updatedAt": "2025-11-16T17:14:59.066Z"
 }

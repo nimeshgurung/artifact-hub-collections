@@ -3,8 +3,8 @@
   "name": "Senior Regulatory Affairs Manager (Head of Regulatory Affairs)",
   "summary": "Senior Regulatory Affairs Manager expertise for HealthTech and MedTech companies.",
   "description": "Senior Regulatory Affairs Manager expertise for HealthTech and MedTech companies.",
-  "category": "Product",
-  "tags": ["Product"],
+  "category": "AI Engineering",
+  "tags": ["AI Engineering"],
   "difficulty": "introductory",
   "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
@@ -17,5 +17,5 @@
     "repository": "claude-skills",
     "path": "ra-qm-team/regulatory-affairs-head"
   },
-  "updatedAt": "2025-11-13T20:01:40.444Z"
+  "updatedAt": "2025-11-16T17:14:59.055Z"
 }

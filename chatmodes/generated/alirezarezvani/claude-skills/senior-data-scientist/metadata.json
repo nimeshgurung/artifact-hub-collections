@@ -3,8 +3,8 @@
   "name": "Senior Data Scientist",
   "summary": "World-class data science skill for statistical modeling, experimentation, causal inference, and advanced analytics.",
   "description": "World-class data science skill for statistical modeling, experimentation, causal inference, and...",
-  "category": "Product",
-  "tags": ["Product"],
+  "category": "Testing",
+  "tags": ["Testing"],
   "difficulty": "introductory",
   "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
@@ -17,5 +17,5 @@
     "repository": "claude-skills",
     "path": "engineering-team/senior-data-scientist"
   },
-  "updatedAt": "2025-11-13T20:01:40.061Z"
+  "updatedAt": "2025-11-16T17:14:58.914Z"
 }

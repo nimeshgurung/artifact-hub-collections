@@ -3,8 +3,8 @@
   "name": "Senior Qa",
   "summary": "Comprehensive QA and testing skill for quality assurance, test automation, and testing strategies for ReactJS, NextJS, NodeJS applications.",
   "description": "Comprehensive QA and testing skill for quality assurance, test automation, and testing strategies...",
-  "category": "Product",
-  "tags": ["Product"],
+  "category": "Testing",
+  "tags": ["Testing"],
   "difficulty": "introductory",
   "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
@@ -17,5 +17,5 @@
     "repository": "claude-skills",
     "path": "engineering-team/senior-qa"
   },
-  "updatedAt": "2025-11-13T20:01:40.208Z"
+  "updatedAt": "2025-11-16T17:14:58.966Z"
 }

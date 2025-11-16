@@ -3,8 +3,8 @@
   "name": "Slack GIF Creator - Flexible Toolkit",
   "summary": "Toolkit for creating animated GIFs optimized for Slack, with validators for size constraints and composable animation primitives.",
   "description": "Toolkit for creating animated GIFs optimized for Slack, with validators for size constraints and...",
-  "category": "Product",
-  "tags": ["Product"],
+  "category": "AI Engineering",
+  "tags": ["AI Engineering"],
   "difficulty": "introductory",
   "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
@@ -17,5 +17,5 @@
     "repository": "skills",
     "path": "slack-gif-creator"
   },
-  "updatedAt": "2025-11-13T20:01:40.638Z"
+  "updatedAt": "2025-11-16T17:14:59.131Z"
 }

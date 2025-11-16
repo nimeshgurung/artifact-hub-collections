@@ -3,8 +3,8 @@
   "name": "Senior Security",
   "summary": "Comprehensive security engineering skill for application security, penetration testing, security architecture, and compliance auditing.",
   "description": "Comprehensive security engineering skill for application security, penetration testing, security...",
-  "category": "Product",
-  "tags": ["Product"],
+  "category": "Testing",
+  "tags": ["Testing"],
   "difficulty": "introductory",
   "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
@@ -17,5 +17,5 @@
     "repository": "claude-skills",
     "path": "engineering-team/senior-security"
   },
-  "updatedAt": "2025-11-13T20:01:40.253Z"
+  "updatedAt": "2025-11-16T17:14:58.980Z"
 }

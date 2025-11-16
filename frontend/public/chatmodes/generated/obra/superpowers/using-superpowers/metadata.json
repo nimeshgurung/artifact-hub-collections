@@ -3,8 +3,8 @@
   "name": "Chatmode Skill",
   "summary": "Use when starting any conversation - establishes mandatory workflows for finding and using skills, including using Skill tool before announcing usage,...",
   "description": "Use when starting any conversation - establishes mandatory workflows for finding and using...",
-  "category": "Product",
-  "tags": ["Product"],
+  "category": "AI Engineering",
+  "tags": ["AI Engineering"],
   "difficulty": "introductory",
   "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
@@ -17,5 +17,5 @@
     "repository": "superpowers",
     "path": "skills/using-superpowers"
   },
-  "updatedAt": "2025-11-13T20:01:40.839Z"
+  "updatedAt": "2025-11-16T17:14:59.173Z"
 }

@@ -3,8 +3,8 @@
   "name": "Writing Plans",
   "summary": "Use when design is complete and you need detailed implementation tasks for engineers with zero codebase context - creates comprehensive implementation plans...",
   "description": "Use when design is complete and you need detailed implementation tasks for engineers with zero...",
-  "category": "Product",
-  "tags": ["Product"],
+  "category": "AI Engineering",
+  "tags": ["AI Engineering"],
   "difficulty": "introductory",
   "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
@@ -17,5 +17,5 @@
     "repository": "superpowers",
     "path": "skills/writing-plans"
   },
-  "updatedAt": "2025-11-13T20:01:40.853Z"
+  "updatedAt": "2025-11-16T17:14:59.177Z"
 }

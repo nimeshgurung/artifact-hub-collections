@@ -3,8 +3,8 @@
   "name": "Brainstorming Ideas Into Designs",
   "summary": "Use when creating or developing, before writing code or implementation plans - refines rough ideas into fully-formed designs through collaborative...",
   "description": "Use when creating or developing, before writing code or implementation plans - refines rough...",
-  "category": "Product",
-  "tags": ["Product"],
+  "category": "AI Engineering",
+  "tags": ["AI Engineering"],
   "difficulty": "introductory",
   "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
@@ -17,5 +17,5 @@
     "repository": "superpowers",
     "path": "skills/brainstorming"
   },
-  "updatedAt": "2025-11-13T20:01:40.681Z"
+  "updatedAt": "2025-11-16T17:14:59.140Z"
 }

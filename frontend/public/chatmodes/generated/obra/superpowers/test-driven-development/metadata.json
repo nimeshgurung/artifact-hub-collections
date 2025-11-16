@@ -3,8 +3,8 @@
   "name": "Test-Driven Development (TDD)",
   "summary": "Use when implementing any feature or bugfix, before writing implementation code - write the test first, watch it fail, write minimal code to pass; ensures...",
   "description": "Use when implementing any feature or bugfix, before writing implementation code - write the test...",
-  "category": "Product",
-  "tags": ["Product"],
+  "category": "AI Engineering",
+  "tags": ["AI Engineering"],
   "difficulty": "introductory",
   "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
@@ -17,5 +17,5 @@
     "repository": "superpowers",
     "path": "skills/test-driven-development"
   },
-  "updatedAt": "2025-11-13T20:01:40.813Z"
+  "updatedAt": "2025-11-16T17:14:59.166Z"
 }

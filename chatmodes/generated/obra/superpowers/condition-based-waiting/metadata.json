@@ -3,8 +3,8 @@
   "name": "Condition-Based Waiting",
   "summary": "Use when tests have race conditions, timing dependencies, or inconsistent pass/fail behavior - replaces arbitrary timeouts with condition polling to wait for...",
   "description": "Use when tests have race conditions, timing dependencies, or inconsistent pass/fail behavior -...",
-  "category": "Product",
-  "tags": ["Product"],
+  "category": "AI Engineering",
+  "tags": ["AI Engineering"],
   "difficulty": "introductory",
   "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
@@ -17,5 +17,5 @@
     "repository": "superpowers",
     "path": "skills/condition-based-waiting"
   },
-  "updatedAt": "2025-11-13T20:01:40.686Z"
+  "updatedAt": "2025-11-16T17:14:59.142Z"
 }

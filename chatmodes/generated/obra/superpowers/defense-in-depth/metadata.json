@@ -3,8 +3,8 @@
   "name": "Defense-in-Depth Validation",
   "summary": "Use when invalid data causes failures deep in execution, requiring validation at multiple system layers - validates at every layer data passes through to...",
   "description": "Use when invalid data causes failures deep in execution, requiring validation at multiple system...",
-  "category": "Product",
-  "tags": ["Product"],
+  "category": "AI Engineering",
+  "tags": ["AI Engineering"],
   "difficulty": "introductory",
   "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
@@ -17,5 +17,5 @@
     "repository": "superpowers",
     "path": "skills/defense-in-depth"
   },
-  "updatedAt": "2025-11-13T20:01:40.690Z"
+  "updatedAt": "2025-11-16T17:14:59.144Z"
 }

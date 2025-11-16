@@ -3,8 +3,8 @@
   "name": "Systematic Debugging",
   "summary": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes - four-phase framework (root cause investigation, pattern...",
   "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes -...",
-  "category": "Product",
-  "tags": ["Product"],
+  "category": "AI Engineering",
+  "tags": ["AI Engineering"],
   "difficulty": "introductory",
   "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
@@ -17,5 +17,5 @@
     "repository": "superpowers",
     "path": "skills/systematic-debugging"
   },
-  "updatedAt": "2025-11-13T20:01:40.793Z"
+  "updatedAt": "2025-11-16T17:14:59.160Z"
 }

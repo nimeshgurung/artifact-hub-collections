@@ -3,8 +3,8 @@
   "name": "Dispatching Parallel Agents",
   "summary": "Use when facing 3+ independent failures that can be investigated without shared state or dependencies - dispatches multiple Claude agents to investigate and...",
   "description": "Use when facing 3+ independent failures that can be investigated without shared state or...",
-  "category": "Product",
-  "tags": ["Product"],
+  "category": "AI Engineering",
+  "tags": ["AI Engineering"],
   "difficulty": "introductory",
   "tools": ["edit/editFile", "search", "runCommands"],
   "model": "GPT-4o",
@@ -17,5 +17,5 @@
     "repository": "superpowers",
     "path": "skills/dispatching-parallel-agents"
   },
-  "updatedAt": "2025-11-13T20:01:40.693Z"
+  "updatedAt": "2025-11-16T17:14:59.145Z"
 }
